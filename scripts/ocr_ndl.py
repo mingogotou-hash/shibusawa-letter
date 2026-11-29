@@ -6,7 +6,7 @@
 import gzip, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
 UA = {"User-Agent": "shibusawa-letter-research/0.1 (non-commercial; GitHub Actions)"}
 OUT = "data/ndl"; os.makedirs(OUT, exist_ok=True)
-def get(url, wait=1.5, tries=4):
+def get(url, wait=float(os.environ.get("WAIT", "3")), tries=6):
     for k in range(tries):
         time.sleep(wait * (k + 1))
         try:
@@ -41,7 +41,7 @@ def ocr(pid):
     shutil.rmtree(img, ignore_errors=True); os.makedirs(img)
     for i, c in enumerate(canvases, 1):
         sid = c["images"][0]["resource"]["service"]["@id"]
-        open(f"{img}/{i:04d}.jpg", "wb").write(get(f"{sid}/full/full/0/default.jpg"))
+        open(f"{img}/{i:04d}.jpg", "wb").write(get(f"{sid}/full/2400,/0/default.jpg"))
     subprocess.run(["ndlocr-lite", "--sourcedir", img, "--output", txt], check=True)
     with gzip.open(out, "wt", encoding="utf-8") as f:
         for i in range(1, len(canvases) + 1):
