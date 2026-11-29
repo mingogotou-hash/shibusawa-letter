@@ -1,0 +1,811 @@
+[
+ {
+  "url": "https://dl.ndl.go.jp/pid/970987",
+  "status": 200,
+  "ctype": "text/html",
+  "bytes": 4298,
+  "head": "<!DOCTYPE html>\n<html lang=\"ja\">\n  <head>\n    <meta charset=\"utf-8\">\n    <script type=\"text/javascript\" src=\"/is-internet-explorer.js\"></script>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,viewport-fit=cover\">\n    "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/index-wPdjDc0s.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 202598,
+  "head": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"assets/TheDmsHeader-CXyM1IwN.js\",\"assets/_plugin-vue_export-helper-COxSsDZ0.js\",\"assets/vuex.esm-bundler-CQ4tcaY_.js\",\"assets/vue-router-B41TWYv_.js\",\"assets/router-C2tADRzK.js\",\"assets/mutations-types-CfJNl6ep.js\",\"assets/vue-i18n-D6MOQ-IW.j"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TheDmsHeader-CXyM1IwN.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3028,
+  "head": "import{$ as e,C as t,E as n,Rt as r,V as i,_ as a,a as o,b as s,bt as c,f as l,j as u,p as d,q as f,t as p,v as m,w as h,x as g}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as _}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as v,r as y}from\"./vue-router-B41TWYv_.js\";import{et as b}from\"./r"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/router-C2tADRzK.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1039688,
+  "head": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"assets/dist-es-CIgpGKvM.js\",\"assets/preload-helper-DjzSQ1t3.js\",\"assets/AppImgWrapper-BJXBXz0X.js\",\"assets/_plugin-vue_export-helper-COxSsDZ0.js\",\"assets/PlaceholderImage-CTzEdC2m.js\",\"assets/PlaceholderImage-Djj8hge5.css\",\"assets/AppImgWrapp"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Static-4G4kuQIh.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 576,
+  "head": "import{E as e,V as t,_ as n,j as r,q as i,t as a,y as o}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{r as s}from\"./vue-router-B41TWYv_.js\";import{t as c}from\"./IncludeHtmlViewer-9fA0DvG0.js\";r();var l=e({name:`StaticPage`,components:{IncludeHtmlViewer:c},props:{htmlName:{type:String,require:"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/IncludeHtmlViewer-9fA0DvG0.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2603,
+  "head": "import{$ as e,C as t,E as n,Nt as r,Q as i,Rt as a,V as o,Z as s,_ as c,b as l,bt as u,j as d,q as f,rt as p,st as m,t as h,v as g,w as _,x as v,y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as x}from\"./vue-router-B41TWYv_.js\";import{Z as"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ItemKeywordSearch-Chtt_TFB.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 7073,
+  "head": "import{$ as e,C as t,E as n,G as r,Rt as i,V as a,Z as o,_ as s,a as c,b as l,bt as u,f as d,j as f,m as p,ot as m,p as h,q as g,rt as _,st as v,t as y,v as b,w as x,x as S,y as C,z as w}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as T}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as E,r "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TextWithLeadingIcon-FvFKuzQF.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1976,
+  "head": "import{$ as e,E as t,J as n,K as r,Nt as i,V as a,_ as o,a as s,b as c,bt as l,et as u,j as d,q as f,s as p,t as m,v as h,x as g,y as _}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as v}from\"./DssIcon-BzJuqPkZ.js\";d();var y=t({name:`AppCheckbox`,props:{modelValue:{type:[String,Boolean,Arra"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/DssIcon-BzJuqPkZ.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 589,
+  "head": "import{E as e,Nt as t,V as n,_ as r,bt as i,j as a,t as o,x as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";a();var c=e({name:`DssIcon`,props:{icon:{type:String,required:!0},size:{type:String,required:!1},label:{type:String,required:!1,default:``}},setup(e){return{dssIconClass:r(()=>`dss-${e.icon"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/_plugin-vue_export-helper-COxSsDZ0.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 125851,
+  "head": "var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDescriptor,r=Object.getOwnPropertyNames,i=Object.getPrototypeOf,a=Object.prototype.hasOwnProperty,o=(e,t,n)=>()=>{if(n)throw n[0];try{return e&&(t=e(e=0)),t}catch(e){throw n=[e],e}},s=(e,t)=>()=>(t||(e((t={exports:{}}).exports,t),e=n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ButtonIcon-rvFZgXiI.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1318,
+  "head": "import{$ as e,E as t,Nt as n,Rt as r,V as i,b as a,bt as o,j as s,q as c,t as l,v as u,y as d}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as f,t as p}from\"./AppButton-WC7h-Ny-.js\";import{t as m}from\"./DssIcon-BzJuqPkZ.js\";s();var h=t({components:{DssIcon:m,AppButton:p},props:{text:{type:S"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppButton-WC7h-Ny-.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 760,
+  "head": "import{E as e,K as t,Nt as n,V as r,bt as i,j as a,t as o,x as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";var c=[`is-normal`,`is-accent`,`is-accent-sub`,`is-alert`,`is-none`];a();var l=e({name:`AppButton`,props:{styled:{type:String,default:`is-normal`,validator:e=>c.includes(e)},disabled:{type:"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/CloserController-B8Q4lrEL.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 44020,
+  "head": "import{Bt as e,E as t,K as n,Nt as r,Rt as i,V as a,Wt as o,_ as s,a as c,b as l,bt as u,f as d,j as f,p,q as m,rt as h,st as g,t as _,w as v,x as y,y as b}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{r as x}from\"./vue-router-B41TWYv_.js\";import{n as S}from\"./vue-i18n-D6MOQ-IW.js\";import{t a"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/vue-i18n-D6MOQ-IW.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 56582,
+  "head": "import{B as e,D as t,E as n,M as r,Z as i,_ as a,at as o,g as s,it as c,j as l,k as u,lt as d,m as f,nt as p,rt as m,st as h,tt as g,w as _,z as v}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";var y=typeof window<`u`,b=(e,t=!1)=>t?Symbol.for(e):Symbol(e),x=(e,t,n)=>S({l:e,k:t,s:n}),S=e=>JSON.stringi"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/vue-router-B41TWYv_.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 25050,
+  "head": "import{B as e,E as t,F as n,M as r,P as i,R as a,U as o,Z as s,_ as c,ct as l,ft as u,j as d,k as f,lt as p,ot as m,rt as h,st as ee}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";d();var g=typeof document<`u`;function te(e){return typeof e==`object`||`displayName`in e||`props`in e||`__vccOpts`in e}f"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AddonViewFullTextList-AaL2fJrt.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2806,
+  "head": "import{E as e,K as t,Nt as n,Rt as r,V as i,_ as a,a as o,bt as s,f as c,j as l,p as u,q as d,t as f,v as p,w as m,x as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./vue-i18n-D6MOQ-IW.js\";import{n as _}from\"./AppButton-WC7h-Ny-.js\";import{t as v}from\"./AppInput-CmraTSyo.js\";l("
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppInput-CmraTSyo.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1675,
+  "head": "import{D as e,E as t,Nt as n,V as r,a as i,bt as a,f as o,j as s,rt as c,st as l,t as u,x as d}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as f}from\"./AppButton-WC7h-Ny-.js\";s(),c();var p=t({name:`AppInput`,props:{modelValue:{type:[String,Number],default:``},placeholder:{type:String,defau"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/vuex.esm-bundler-CQ4tcaY_.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 13335,
+  "head": "import{M as e,Z as t,_ as n,j as r,ot as i,rt as a,tt as o}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";function s(){return c().__VUE_DEVTOOLS_GLOBAL_HOOK__}function c(){return typeof navigator<`u`&&typeof window<`u`?window:typeof globalThis<`u`?globalThis:{}}var l=typeof Proxy==`function`,u=`devto"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TextLinkWithArrow-DyBS89G8.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1043,
+  "head": "import{$ as e,E as t,J as n,K as r,Nt as i,V as a,b as o,bt as s,j as c,q as l,rt as u,st as d,t as f,v as p,y as m}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as h}from\"./DssIcon-BzJuqPkZ.js\";c(),u();var g=t({components:{DssIcon:h},props:{to:{type:Object,required:!1},href:{type:String,re"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AuthorCompletePage-ClBg6CxC.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1903,
+  "head": "import{$ as e,C as t,E as n,V as r,j as i,m as a,q as o,t as s,v as c,w as l,x as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as d}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as f}from\"./vue-router-B41TWYv_.js\";import{t as p}from\"./DssIcon-BzJuqPkZ.js\";import{t as m}from\"./ToPageTop-C"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ToPageTop-CpRbMa6B.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 759,
+  "head": "import{E as e,V as t,a as n,f as r,j as i,p as a,q as o,t as s,v as c,w as l,x as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as d}from\"./DssIcon-BzJuqPkZ.js\";i();var f=e({name:`ToPageTop`,components:{DssIcon:d},props:{},setup(){return{toPageTop(){window.scroll({top:0,behavior:`smooth`}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AuthorConfirmPage-C_Kzr02P.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3899,
+  "head": "import{$ as e,E as t,Nt as n,V as r,a as i,bt as a,f as o,j as s,m as c,p as l,q as u,rt as d,st as f,t as p,v as m,w as h,x as g}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as _}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as v}from\"./vue-router-B41TWYv_.js\";import{rt as y}from\"./router"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/StopSend-J4G1qykd.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2469,
+  "head": "import{$ as e,C as t,E as n,Ft as r,Rt as i,V as a,a as o,bt as s,f as c,j as l,m as u,p as d,q as f,rt as p,st as m,t as h,v as g,w as _,x as v,y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as x}from\"./vue-router-B41TWYv_.js\";import{t as"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ConfirmInput-BUsBf4xU.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 485,
+  "head": "import{E as e,Nt as t,Rt as n,V as r,bt as i,j as a,t as o,v as s,x as c}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";a();var l=e({name:`ConfirmInput`,components:{},props:{name:{type:String},value:{type:String},class:{type:String}},setup(e){return{props:e}}});i(),a();function u(e,i,a,o,l,u){return "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AuthorInputPage-RPgTokRO.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 6956,
+  "head": "import{$ as e,E as t,Nt as n,V as r,_ as i,a,bt as o,f as s,j as c,m as l,p as u,q as d,rt as f,st as p,t as m,v as h,w as g,x as _}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as v}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as y,r as b}from\"./vue-router-B41TWYv_.js\";import{rt as x}from"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/FormInput-DNoTN6d_.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2417,
+  "head": "import{$ as e,C as t,E as n,Ft as r,Nt as i,Rt as a,V as o,_ as s,b as c,bt as l,j as u,q as d,rt as f,st as p,t as m,v as h,x as g,y as _}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as v}from\"./AppInput-CmraTSyo.js\";import{t as y}from\"./TextAlert-6n4T6476.js\";import{t as b}from\"./AppText"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppTextarea-DWLubidv.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3420,
+  "head": "import{$ as e,C as t,E as n,G as r,K as i,Nt as a,Rt as o,V as s,_ as c,a as l,b as u,bt as d,c as f,et as p,f as m,j as h,m as g,p as _,q as v,t as y,u as b,v as x,x as S,y as C}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as w}from\"./AppButton-WC7h-Ny-.js\";h();var T=n({name:`AppRadioButt"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TextAlert-6n4T6476.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 490,
+  "head": "import{E as e,K as t,V as n,j as r,q as i,t as a,w as o,x as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as c}from\"./DssIcon-BzJuqPkZ.js\";r();var l=e({components:{DssIcon:c},props:{role:{type:String,default:`alert`}}});r();var u=[`role`];function d(e,r,a,c,l,d){let f=i(`DssIcon`);return"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AuthorDetailPage-hM8YJEuX.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 7901,
+  "head": "import{$ as e,C as t,E as n,G as r,Rt as i,V as a,Z as o,_ as s,a as c,bt as l,f as u,j as d,m as f,p,q as m,rt as h,st as g,t as _,v,w as y,x as b}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as x}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as S,r as C}from\"./vue-router-B41TWYv_.js\";imp"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/SideMenu-D8-vtjnS.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3753,
+  "head": "import{E as e,Nt as t,V as n,a as r,bt as i,f as a,j as o,p as s,rt as c,st as l,t as u,v as d,x as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as p,r as m}from\"./vue-router-B41TWYv_.js\";o(),c();var h=e({name:`SideMenu`,components:{},props:{},setup(){let e=p(),t=m().name,n=l(`openinq`);"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Table-D4xsjYZ8.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 651,
+  "head": "import{E as e,Ft as t,G as n,K as r,Nt as i,Rt as a,V as o,bt as s,j as c,m as l,t as u,v as d,x as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";c();var p=e({name:`Table`,components:{},props:{header:{type:Array},className:{type:String}},setup(e){return{props:e}}});c(),s();var m={class:`area-table"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppSelect-CW3Ip2zu.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 961,
+  "head": "import{E as e,G as t,Nt as n,Rt as r,V as i,_ as a,a as o,bt as s,et as c,j as l,l as u,m as d,t as f,x as p}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";l();var m=e({name:`AppSelect`,props:{modelValue:{type:[String,Number],required:!0},options:{type:Array,required:!0},styled:{type:String,default:`"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PublicSearchResultPage-DtwCmG9D.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 9244,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Rt as a,V as o,Z as s,_ as c,a as l,bt as u,f as d,j as f,m as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,z as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as w,o as T,r as E}from\"./"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PageNavigation-Czoj_xcI.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2927,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Rt as a,V as o,_ as s,a as c,b as l,bt as u,f as d,j as f,m as p,p as m,q as h,t as g,v as _,w as v,x as y,y as b}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as x}from\"./AppButton-WC7h-Ny-.js\";import{t as S}from\"./ButtonIcon-rvFZgXiI.js\";f();var "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppToggleSwitch-CSwemlWu.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 915,
+  "head": "import{E as e,Nt as t,V as n,a as r,bt as i,f as a,j as o,p as s,t as c,v as l,x as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";var d=(e,t,n)=>t.map(t=>({...t,name:n(`selector.${e}.${t.id||t.value}`),label:n(`selector.${e}.${t.id||t.value}`)}));o();var f=e({props:{modelValue:{type:Boolean,requir"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PublicSearchPage-Dr2kvUZR.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 10751,
+  "head": "import{C as e,E as t,S as n,V as r,a as i,f as a,j as o,p as s,q as c,t as l,v as u,w as d,x as f,z as p}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as m}from\"./vue-router-B41TWYv_.js\";import{t as h}from\"./ToPageTop-CpRbMa6B.js\";import{t as g}from\"./SideMenu-D8-vtjnS.js\";import{t as _}fro"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlineCompletePage-DAaFwhGQ.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3634,
+  "head": "import{$ as e,C as t,E as n,Rt as r,V as i,a,bt as o,f as s,j as c,p as l,q as u,t as d,v as f,w as p,x as m,z as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as _}from\"./vue-router-B41TWYv_.js\";import{t as v}from\"./AppButton-WC7h-Ny-.js"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Breadcrumb-DzROdPds.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 950,
+  "head": "import{C as e,E as t,G as n,Nt as r,Rt as i,V as a,b as o,bt as s,j as c,m as l,t as u,v as d,x as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";c();var p=t({name:`Breadcrumb`,components:{},props:{list:{type:Array},pageNum:{type:Number}},setup(){return{}}});c(),s();var m={class:`content-navigation"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlineConfirmPage-fl-rGYV0.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 9550,
+  "head": "import{$ as e,E as t,Nt as n,V as r,_ as i,a,bt as o,f as s,j as c,p as l,q as u,rt as d,st as f,t as p,v as m,w as h,x as g,z as _}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as v}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as y}from\"./vue-router-B41TWYv_.js\";import{rt as b}from\"./rout"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlineInputPage-BrJH0tn2.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 22234,
+  "head": "import{$ as e,C as t,E as n,Nt as r,V as i,Z as a,_ as o,a as s,b as c,bt as l,f as u,j as d,m as f,ot as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,y as S,z as ee}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as w}from\"./vue-ro"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlineAgreementPage-C1npDHtY.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 6769,
+  "head": "import{$ as e,C as t,E as n,S as r,V as i,a,f as o,j as s,p as c,q as l,t as u,v as d,w as f,x as p}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as m}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as h}from\"./vue-router-B41TWYv_.js\";import{t as g}from\"./AppButton-WC7h-Ny-.js\";import{t as _}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlinePage-MWmKj_5V.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 6405,
+  "head": "import{$ as e,C as t,E as n,V as r,a as i,f as a,j as o,p as s,q as c,t as l,v as u,w as d,x as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as p}from\"./vue-router-B41TWYv_.js\";import{t as m}from\"./AppButton-WC7h-Ny-.js\";import{t as h}from\"./DssIcon-BzJuqPkZ.js\";import{t as g}from\"./Text"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterItemPage-CnvuTBrk.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 5873,
+  "head": "import{$ as e,C as t,E as n,G as r,Rt as i,V as a,a as o,b as s,bt as c,f as l,j as u,m as d,p as f,q as p,rt as ee,st as m,t as h,v as g,w as _,x as v,y as te}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as y,r as b}from\"./vue-router-B41TWYv_.js\";import{et as x,rt as S}from\"./router-C2tAD"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/dmsUtils-_1MvY4Qo.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 411,
+  "head": "var e=e=>e===`successful`?`終了`:e===`processing`||e===`pending`?`処理中`:`確認事項あり`,t=e=>e?e.startsWith(`国立国会図書館内限定公開`)||e.startsWith(`れきおん参加館限定`)?`国立国会図書館内限定`:e.startsWith(`インターネット公開`)?`ログインな"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PlaceholderImage-CTzEdC2m.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 29749,
+  "head": "import{E as e,S as t,V as n,j as r,m as i,t as a,v as o,x as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";r();var c=e({props:{type:{type:String,default:`file`}}});r();var l=[`aria-label`],u={viewBox:`0 0 48 48`,fill:`none`,xmlns:`http://www.w3.org/2000/svg`},d={key:0,class:`fill`,\"data-cy\":`the-p"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterDetailPage-T0RPHBxA.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 7793,
+  "head": "import{C as e,E as t,G as n,Rt as r,V as i,a,b as o,bt as s,f as c,j as l,m as u,p as d,q as f,rt as p,st as m,t as h,v as g,w as _,x as v,y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as b,r as ee}from\"./vue-router-B41TWYv_.js\";import{et as x}from\"./router-C2tADRzK.js\";import{t as S}from"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterListPage-xzqA4BWY.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 9046,
+  "head": "import{C as e,E as t,G as n,Nt as r,Rt as i,V as a,_ as o,a as s,b as c,bt as l,f as u,j as d,m as f,p,q as m,rt as h,st as g,t as _,v,w as y,x as b,y as x,z as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as C,o as ee,r as w}from\"./vue-router-B41TWYv_.js\";import{et as T}from\"./router-C2"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterSelectPage-7tMyoQag.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3760,
+  "head": "import{$ as e,C as t,E as n,G as r,Rt as i,V as a,a as o,bt as s,f as c,j as l,m as u,p as d,q as f,rt as p,st as m,t as h,v as g,w as _,x as v,y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as x}from\"./vue-router-B41TWYv_.js\";import{et as"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterFileCompletePage-D49f_bGA.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1183,
+  "head": "import{$ as e,C as t,E as n,V as r,j as i,m as a,q as o,t as s,v as c,w as l,x as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as d}from\"./vue-router-B41TWYv_.js\";import{t as f}from\"./DssIcon-BzJuqPkZ.js\";import{t as p}from\"./Breadcrumb-DzROdPds.js\";import{t as m}from\"./OuterInputComplet"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterInputComplete-kOpaIc0H.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 943,
+  "head": "import{C as e,E as t,V as n,j as r,t as i,v as a,x as o,z as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as c}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{a as l,i as u}from\"./vue-router-B41TWYv_.js\";r();var d=t({name:`OuterInputComplete`,components:{},props:{},setup(){let e=c(),t=u(),n="
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterFileInputPage-DGKnA1md.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 6946,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Rt as a,V as o,_ as s,a as c,b as l,bt as u,f as d,j as f,m as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,y as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as w}from\"./vue-router-B41"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/InputImageFile-BtulcqrZ.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3892,
+  "head": "import{$ as e,E as t,G as n,K as r,Nt as i,Rt as a,V as o,_ as s,a as c,b as l,bt as u,f as d,j as f,m as p,ot as m,p as h,q as g,rt as _,st as v,t as y,v as b,w as x,x as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vue-i18n-D6MOQ-IW.js\";import{t as w}from\"./AppButton-WC7h-N"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/s3upload-DiHQiTSL.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1931,
+  "head": "import{E as e,Nt as t,Rt as n,V as r,a as i,b as a,bt as o,f as s,j as c,p as l,q as u,t as d,v as f,x as p,y as m}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{E as h,F as g,I as _,L as v,Q as y,R as b}from\"./router-C2tADRzK.js\";import{t as x}from\"./DssIcon-BzJuqPkZ.js\";import{t as S}from\"./"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterInputCompletePage-C2OeJLUS.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1798,
+  "head": "import{$ as e,C as t,E as n,V as r,j as i,m as a,q as o,t as s,v as c,w as l,x as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as d}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as f}from\"./vue-router-B41TWYv_.js\";import{t as p}from\"./DssIcon-BzJuqPkZ.js\";import{t as m}from\"./Breadcrumb-"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterInputConfirmPage-CKUgfaJz.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 5746,
+  "head": "import{$ as e,E as t,G as n,Rt as r,V as i,_ as a,a as o,b as s,bt as c,f as l,j as u,m as d,p as f,q as p,rt as m,st as h,t as g,v as _,w as v,x as y,z as b}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as x}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as S}from\"./vue-router-B41TWYv_.js\";"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterMetadataInputPage-CnjxVASA.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 13624,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Rt as a,V as o,Z as s,_ as c,a as l,b as u,bt as d,f,j as p,m,p as h,q as g,rt as _,st as v,t as y,v as b,w as x,x as S,y as C,z as ee}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as w}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as T}from\"./vue-"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterContentsInputPage-BlGOp8yL.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 186426,
+  "head": "import{$ as e,At as t,Bt as n,C as r,Ct as i,Dt as a,E as o,Et as s,G as c,Ht as l,It as u,L as d,Lt as f,Mt as p,Ot as m,Rt as h,St as g,Tt as _,Ut as v,V as y,Vt as b,Wt as x,_ as S,_t as C,a as w,bt as T,f as E,gt as D,ht as O,j as k,jt as ee,kt as A,m as te,mt as ne,o as re,p as ie,pt as ae,q as"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterOutputSelectPage-BKJkhwOx.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3525,
+  "head": "import{$ as e,C as t,E as n,V as r,a as i,f as a,j as o,m as s,p as c,q as l,rt as u,st as d,t as f,v as p,w as m,x as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as _}from\"./vue-router-B41TWYv_.js\";import{et as v}from\"./router-C2tADRzK"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterPasswordCompletePage-ND_P6IUa.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1408,
+  "head": "import{C as e,E as t,V as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l,z as u}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as d}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as f}from\"./vue-router-B41TWYv_.js\";import{t as p}from\"./DssIcon-BzJuqPkZ.js\";r();var m=t({name:`OuterPassword"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterPasswordEditPage-D9CK7f9_.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 825210,
+  "head": "import{$ as e,Bt as t,C as n,E as r,Ft as i,Nt as a,Rt as o,V as s,Wt as c,_ as l,a as u,b as d,bt as f,f as p,j as m,p as h,q as g,rt as _,st as v,t as y,v as b,w as x,x as S,y as C}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as w}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as T}from\"."
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterTopPage-DYH1JdIF.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2122,
+  "head": "import{$ as e,C as t,E as n,V as r,a as i,f as a,j as o,p as s,q as c,rt as l,st as u,t as d,v as f,w as p,x as m}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as h}from\"./vue-router-B41TWYv_.js\";import{et as g}from\"./router-C2tADRzK.js\";import{t as _}from\"./AppButton-WC7h-Ny-.js\";import{t "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ReLoginPage-JhfjPFja.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 962,
+  "head": "import{E as e,V as t,_ as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as u}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{gt as d}from\"./router-C2tADRzK.js\";import{t as f}from\"./OuterLoginForm-CyI3EWmm.js\";r();var p=e({components:{OuterLogin"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OuterLoginForm-CyI3EWmm.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 3167,
+  "head": "import{$ as e,C as t,E as n,Nt as r,Rt as i,V as a,a as o,b as s,bt as c,j as l,p as u,q as d,rt as f,st as p,t as m,v as h,w as g,x as _,y as v}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as y}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as b}from\"./vue-router-B41TWYv_.js\";import{at as "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/SupportVisualLoginPage-B4yXR7Nk.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1156,
+  "head": "import{E as e,V as t,_ as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as u}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{gt as d}from\"./router-C2tADRzK.js\";import{t as f}from\"./OuterLoginForm-CyI3EWmm.js\";import{t as p}from\"./IncludeHtmlVie"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/DoctorLoginPage-BLY4eOYy.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1149,
+  "head": "import{E as e,V as t,_ as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as u}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{gt as d}from\"./router-C2tADRzK.js\";import{t as f}from\"./OuterLoginForm-CyI3EWmm.js\";import{t as p}from\"./IncludeHtmlVie"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/OnlineLoginPage-BQv6cGdW.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1149,
+  "head": "import{E as e,V as t,_ as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as u}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{gt as d}from\"./router-C2tADRzK.js\";import{t as f}from\"./OuterLoginForm-CyI3EWmm.js\";import{t as p}from\"./IncludeHtmlVie"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/DmsMain-CI41ahvm.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 615,
+  "head": "import{E as e,L as t,V as n,_ as r,j as i,q as a,t as o,y as s}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{i as c,r as l}from\"./vue-router-B41TWYv_.js\";import{et as u}from\"./router-C2tADRzK.js\";import{n as d}from\"./vue-i18n-D6MOQ-IW.js\";i();var f=`https://dl.ndl.go.jp/dms/api`,p=e({name:`Dm"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ToolLoginPage-BsV1kBIl.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1170,
+  "head": "import{$ as e,C as t,E as n,Rt as r,V as i,_ as a,b as o,bt as s,j as c,q as l,t as u,v as d,x as f,y as p}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as m}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as h,r as g}from\"./vue-router-B41TWYv_.js\";import{t as _}from\"./mutations-types-CfJNl6e"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/mutations-types-CfJNl6ep.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 257,
+  "head": "var e=function(e){return e.SEARCH=`SEARCH`,e.DELETE_NOTIFICATION=`DELETE_NOTIFICATION`,e.LOGIN_NOTIFICATION=`LOGIN_NOTIFICATION`,e.LOGOUT_NOTIFICATION=`LOGOUT_NOTIFICATION`,e.SESSION_TIMEOUT_NOTIFICATION=`SESSION_TIMEOUT_NOTIFICATION`,e}({});export{e as t};"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/BuiltinLogin-bP82717A.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2823,
+  "head": "import{E as e,Rt as t,V as n,_ as r,a as i,bt as a,j as o,ot as s,p as c,q as l,rt as u,t as d,v as f,w as p,x as m,y as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as _,r as v}from\"./vue-router-B41TWYv_.js\";import{t as y}from\"./mutatio"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Authentication-Uh4ZjnpC.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 894,
+  "head": "var e={SIMPLE:`SIMPLE`,PROVISIONAL:`PROVISIONAL`,OFFICIAL:`OFFICIAL`},t={DIET_MEMBER:`DIET_MEMBER`,DIET_STAFF:`DIET_STAFF`,BRANCHLIB:`BRANCHLIB`,LIBRARY:`LIBRARY`,BRAILLE:`BRAILLE`,REGISTERED:`REGISTERED`,ONEDAY:`ONEDAY`,NDL_STAFF:`NDL_STAFF`,PHOTO:`PHOTO`,TEMPORARY_DUMMY:`TEMPORARY_DUMMY`,LIBTRANS:"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Collection-B0E9ekj4.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2392,
+  "head": "import{$ as e,E as t,G as n,Rt as r,V as i,_ as a,b as o,bt as s,j as c,m as l,q as u,t as d,v as f,w as p,x as m,y as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{n as _}from\"./vue-i18n-D6MOQ-IW.js\";import{t as v}from\"./toLocale-De5ajlsc."
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/toLocale-De5ajlsc.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 96,
+  "head": "var e=(e,t)=>{let n=t===`ja`?`ja-JP`:`en-US`;return Number(e).toLocaleString(n)};export{e as t};"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/StatisticsPage-BaYcm5Q4.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 89818,
+  "head": "import{$ as e,C as t,E as n,Ft as r,G as i,H as a,I as o,J as s,K as c,N as l,Nt as u,P as d,Q as f,Rt as p,V as m,W as ee,Z as h,_ as g,a as te,b as ne,bt as re,d as _,et as v,f as ie,j as y,m as b,p as x,q as S,rt as ae,st as C,t as oe,u as se,v as w,w as T,x as E,y as D,z as ce}from\"./_plugin-vue"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/SearchResultPage-BdAP1_pS.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 114999,
+  "head": "import{$ as e,C as t,E as n,G as r,J as i,Nt as a,Rt as o,V as s,Z as c,_ as l,a as u,b as d,bt as f,d as p,et as m,f as h,j as g,m as _,ot as v,p as y,q as b,rt as x,st as S,t as C,v as w,w as T,x as E,y as D}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as O}from\"./vuex.esm-bundler-CQ4tca"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TheSearchImageResultMain-CYfwcz04.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 17109,
+  "head": "import{$ as e,C as t,E as n,G as r,J as i,Nt as a,Q as o,Rt as s,V as c,Z as l,_ as u,a as d,b as f,bt as p,f as m,h,j as g,m as _,ot as v,p as y,q as b,rt as x,st as S,t as C,v as w,w as T,x as E,y as D,z as O}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as k}from\"./vuex.esm-bundler-CQ4tc"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ItemListView-BQTpg9zU.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 13121,
+  "head": "import{$ as e,C as t,E as n,G as r,J as i,K as a,Nt as o,Rt as s,V as c,_ as l,a as u,b as d,bt as f,f as p,j as m,m as h,p as g,q as _,rt as v,st as y,t as b,v as x,w as S,x as C,y as w}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as T}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as E}fr"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/subjectKanpoList-g85sg76q.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1555,
+  "head": "var e=[{id:1,value:`本号`},{id:2,value:`号外`},{id:3,value:`号外（物価版）`},{id:4,value:`附録`},{id:5,value:`附録（官報目録）`},{id:6,value:`附録（物価版目録）`}],t=[{id:1,value:`彙報`},{id:2,value:`伺指令`},{id:3,value:`外報`},{id:4,value:`閣令`},{id:5,value:"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ModalSheetMobile-C3idUd9h.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1996,
+  "head": "import{$ as e,B as t,E as n,K as r,Rt as i,V as a,Z as o,a as s,bt as c,d as l,et as u,f as d,j as f,m as p,n as m,ot as h,p as g,q as _,rt as v,t as y,v as b,w as x,x as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{a as C,o as w}from\"./CloserController-B8Q4lrEL.js\";import{t as T}from\"./Bu"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/SearchImage-YpOw1EEN.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 6731,
+  "head": "import{$ as e,C as t,E as n,G as r,K as i,Rt as a,V as o,_ as s,a as c,bt as l,f as u,j as d,m as f,ot as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,z as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as w,r as T}from\"./vue-rou"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/CollectionDetailPage-CjtN-Bo2.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 214384,
+  "head": "import{$ as e,C as t,E as n,G as r,J as i,Nt as a,Rt as o,V as s,Z as c,_ as l,a as u,b as d,bt as f,f as p,j as m,m as h,ot as g,p as _,q as v,rt as y,st as b,t as x,v as S,w as C,x as w,y as T,z as E}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as D}from\"./vuex.esm-bundler-CQ4tcaY_.js\";i"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/DetailedSearchFooter-BJESEsC6.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 9028,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Q as a,Rt as o,V as s,_ as c,a as l,b as u,bt as d,f,j as p,m,ot as h,p as g,q as _,rt as v,t as y,v as b,w as x,x as S,y as C}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{r as w}from\"./vue-router-B41TWYv_.js\";import{n as T}from\"./vue-i18n-D6MOQ-IW."
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/DetailSearchFormPage-C-VU1z6k.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 23512,
+  "head": "import{$ as e,C as t,E as n,Nt as r,Rt as i,V as a,Z as o,_ as s,a as c,b as l,bt as u,j as d,m as f,ot as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,y as S,z as C}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as w}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as T,r as E}from\"."
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/MyCollection-AtbYR4Et.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 31910,
+  "head": "import{$ as e,B as t,C as n,E as r,G as i,I as a,J as o,K as s,Nt as c,Rt as l,V as u,Z as d,_ as f,a as p,b as m,bt as h,d as g,et as _,f as v,h as y,j as b,m as x,ot as S,p as C,q as w,rt as T,st as E,t as D,v as O,w as k,x as A,y as j,z as M}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/TopPage-CuB-ygXk.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 27865,
+  "head": "import{$ as e,C as t,E as n,G as r,J as i,K as a,Nt as o,Rt as s,V as c,_ as l,a as u,b as d,bt as f,f as p,j as m,m as h,ot as g,p as _,q as v,rt as y,st as b,t as x,v as S,w as C,x as w,y as T,z as E}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as D}from\"./vuex.esm-bundler-CQ4tcaY_.js\";i"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppTag-Ds0Y-LPp.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2755,
+  "head": "import{$ as e,C as t,E as n,J as r,Nt as i,Rt as a,V as o,a as s,b as c,bt as l,f as u,j as d,p as f,q as p,t as m,y as h}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as g}from\"./AppButton-WC7h-Ny-.js\";import{t as _}from\"./DssIcon-BzJuqPkZ.js\";var v=(e,t,n,r,i,a=!0,o=!1)=>{let s=()=>{let t"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/Main-CBO4i4gn.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1080,
+  "head": "import{E as e,V as t,_ as n,j as r,m as i,q as a,t as o,v as s,w as c,x as l}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{r as u}from\"./vue-router-B41TWYv_.js\";import{n as d}from\"./vue-i18n-D6MOQ-IW.js\";import{t as f}from\"./ItemKeywordSearch-Chtt_TFB.js\";r();var p=e({name:`Main`,components:{"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PanelRelatedItems-Chx8mwFs.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 5280,
+  "head": "import{$ as e,C as t,E as n,G as r,Rt as i,V as a,Z as o,_ as s,a as c,bt as l,d as u,et as d,j as f,m as p,ot as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,y as S,z as C}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as w}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as T}from\"./vue-ro"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PanelDownload-B5gTpm2N.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 4741,
+  "head": "import{$ as e,C as t,E as n,Rt as r,V as i,Z as a,_ as o,a as s,b as c,bt as l,f as u,j as d,m as f,ot as p,p as m,q as h,rt as g,st as _,t as v,v as y,w as b,x,y as S}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as C}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as w}from\"./vue-router-B41"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/PanelIndex-C5Y1pTSO.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1215,
+  "head": "import{E as e,Q as t,V as n,a as r,d as i,et as a,j as o,q as s,rt as c,st as l,t as u,w as d,x as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as p}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as m}from\"./vue-router-B41TWYv_.js\";import{t as h}from\"./CloserController-B8Q4lrEL.js\";import"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ItemTreeIndex-B-klzJAh.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 4086,
+  "head": "import{$ as e,E as t,G as n,J as r,Nt as i,Q as a,Rt as o,V as s,a as c,b as l,bt as u,d,et as f,f as p,j as m,m as h,p as g,q as _,t as v,v as y,x as b,y as x}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{r as S}from\"./vue-router-B41TWYv_.js\";import{i as C,lt as w,r as T,v as E}from\"./router"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/BranchViewer-E-ZpgIcr.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 5394,
+  "head": "import{$ as e,C as t,E as n,G as r,Nt as i,Q as a,Rt as o,V as s,Z as c,_ as l,a as u,b as d,bt as f,f as p,j as m,m as h,ot as g,p as _,q as v,rt as y,t as b,v as x,w as S,x as C,y as w}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as T}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as E}fr"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AddonViewFullText-03-GNiYG.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 5311,
+  "head": "import{$ as e,E as t,G as n,Rt as r,V as i,_ as a,a as o,b as s,bt as c,j as l,m as u,p as d,q as f,rt as p,st as m,t as h,v as g,w as _,x as v,y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as x,r as S}from\"./vue-router-B41TWYv_.js\";impor"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/ImageViewer-D5RFBQq8.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 280542,
+  "head": "function e(e){return`0123456789abcdefghijklmnopqrstuvwxyz`.charAt(e)}function t(e,t){return e&t}function n(e,t){return e|t}function r(e,t){return e^t}function i(e,t){return e&~t}function a(e){if(e==0)return-1;var t=0;return e&65535||(e>>=16,t+=16),e&255||(e>>=8,t+=8),e&15||(e>>=4,t+=4),e&3||(e>>=2,t"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AddonViewProcessing-DF-OkJg2.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 12560,
+  "head": "import{$ as e,C as t,E as n,Nt as r,Rt as i,V as a,_ as o,a as s,b as c,bt as l,f as u,j as d,ot as f,p,q as m,rt as h,t as g,v as _,w as v,x as y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{i as x}from\"./vue-router-B41TWYv_.js\";import{n as"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AddonViewProcessingColor-CXh9haOU.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 12243,
+  "head": "import{$ as e,C as t,E as n,Ft as r,Nt as i,Q as a,Rt as o,V as s,Z as c,_ as l,a as u,b as d,bt as f,f as p,j as m,p as h,q as g,t as _,v,w as y,x as b,y as x}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as S}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as C}from\"./vue-router-B41TWYv_.js"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AddonViewIndex-BqK0JNiU.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1994,
+  "head": "import{$ as e,E as t,G as n,Q as r,Rt as i,V as a,Z as o,_ as s,bt as c,j as l,m as u,q as d,rt as f,st as p,t as m,v as h,w as g,x as _,y as v,z as y}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{n as b}from\"./vuex.esm-bundler-CQ4tcaY_.js\";import{r as x}from\"./vue-router-B41TWYv_.js\";import{"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/AppImgWrapper-BJXBXz0X.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1117,
+  "head": "import{E as e,V as t,Z as n,_ as r,j as i,ot as a,q as o,rt as s,st as c,t as l,ut as u,x as d,y as f}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as p}from\"./PlaceholderImage-CTzEdC2m.js\";i(),s();var m=e({name:`AppImgWrapper`,components:{PlaceholderImage:p},props:{src:{type:String,default"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/dist-es-CIgpGKvM.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 4910,
+  "head": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"assets/loadCognitoIdentity-PUGyF5v7.js\",\"assets/fetch-http-handler-CRAhb-tn.js\",\"assets/_plugin-vue_export-helper-COxSsDZ0.js\",\"assets/preload-helper-DjzSQ1t3.js\",\"assets/hex-encoding-B3ZA6VhK.js\"])))=>i.map(i=>d[i]);\nimport{t as e}from\"./pre"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/loadCognitoIdentity-PUGyF5v7.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 13842,
+  "head": "import{C as e,D as t,E as n,F as r,G as i,H as a,I as o,J as s,K as ee,M as c,N as l,O as u,P as d,St as f,T as te,X as p,Y as ne,_ as re,at as ie,b as ae,ct as oe,dt as se,et as ce,f as le,g as ue,gt as de,h as fe,ht as pe,it as me,j as he,k as ge,lt as _e,m as ve,mt as ye,n as be,o as xe,ot as Se,"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/package.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/sts.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/sso.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/sso-oidc.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/signin.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/cognito-identity.js",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/hex-encoding-B3ZA6VhK.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2362,
+  "head": "function e(e,t){return Object.prototype.hasOwnProperty.call(e,t)}var t=class e{namespace;schemas;exceptions;static registries=new Map;constructor(t,n=new Map,r=new Map){this.namespace=t,this.schemas=n,this.exceptions=r,e.registries.has(t)||e.registries.set(t,this)}static for(t){return e.registries.g"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/fetch-http-handler-CRAhb-tn.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 111040,
+  "head": "const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=[\"assets/index.browser-BbdwSifx.js\",\"assets/_plugin-vue_export-helper-COxSsDZ0.js\",\"assets/hex-encoding-B3ZA6VhK.js\"])))=>i.map(i=>d[i]);\nimport\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{t as e}from\"./preload-helper-DjzSQ1t3.js\";import{a "
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/index.browser-BbdwSifx.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 13433,
+  "head": "import{Ht as e}from\"./_plugin-vue_export-helper-COxSsDZ0.js\";import{a as t,i as n,n as r,o as i,r as a,t as o}from\"./hex-encoding-B3ZA6VhK.js\";var s=new Uint32Array(256);for(let e=0;e<256;++e){let t=e;for(let e=0;e<8;++e)t=t&1?3988292384^t>>>1:t>>>1;s[e]=t>>>0}var c=4294967295,l=class{digestLength=4"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/assets/preload-helper-DjzSQ1t3.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 1383,
+  "head": "var e=function(e){return`/`+e},t={},n=function(e){return e.pathname.endsWith(`.css`)},r=function(r,i,a){let o=Promise.resolve();if(i&&i.length>0){let r,s=document.querySelector(`meta[property=csp-nonce]`),c=s?.nonce||s?.getAttribute(`nonce`);function l(e){return Promise.all(e.map(e=>Promise.resolve("
+ },
+ {
+  "url": "https://dl.ndl.go.jp/contents/970987/1a7b1efb-27f0-4dc7-977f-7aebd2769f7b/extra/fulltext.json",
+  "status": 403,
+  "body": "<html>\n  <head>\n    <meta charset=\"utf-8\">\n    <title>ページは表示できません | 国立国会図書館デジタルコレクション</title>\n  </head>\n  <body>\n    <center>\n      <h1>アクセスしたページは表示できませんでした。<br/>Service Unavailable</h1>\n    </center>\n    <center>時間を開けて再度アクセスしてください。<br/>Please visit later.</center>\n  </body>\n</html>\n"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/item/fulltext/970987",
+  "status": 404,
+  "body": "{\"requestId\":null,\"message\":\"システムエラーが発生しました。\",\"success\":false}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/item/download/fulltext/970987",
+  "status": 404,
+  "body": "{\"requestId\":null,\"message\":\"システムエラーが発生しました。\",\"success\":false}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/item/970987/fulltext",
+  "status": 404,
+  "body": "{\"requestId\":null,\"message\":\"システムエラーが発生しました。\",\"success\":false}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/fulltext/item/970987",
+  "status": 404,
+  "body": "{\"requestId\":null,\"message\":\"システムエラーが発生しました。\",\"success\":false}"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/970987/fulltext",
+  "status": 404,
+  "body": "{\"requestId\":null,\"message\":\"システムエラーが発生しました。\",\"success\":false}"
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/book/fulltext/970987",
+  "status": 200,
+  "ctype": "application/octet-stream",
+  "bytes": 22,
+  "head": "PK\u0005\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/page/970987_8",
+  "status": 500,
+  "body": "{\"timestamp\":\"2026-11-29T12:21:47.803+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/dl/api/page/970987_8\"}"
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/page/search?f-book=970987&size=3",
+  "status": 404,
+  "body": "{\"timestamp\":\"2026-11-29T12:21:51.075+00:00\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/dl/api/page/search\"}"
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/book/search?keyword=論語講義&size=3",
+  "error": "UnicodeEncodeError('ascii', 'GET /dl/api/book/search?keyword=論語講義&size=3 HTTP/1.1', 32, 36, 'ordinal not in range(128)')"
+ }
+]
