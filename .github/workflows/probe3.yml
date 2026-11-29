@@ -1,0 +1,23 @@
+name: probe3
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/probe3_ndl.py", ".github/workflows/probe3.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/probe3_ndl.py
+      - name: commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/probe3
+          git commit -m "probe: source connectivity results" || echo "no changes"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
