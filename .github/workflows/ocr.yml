@@ -1,0 +1,31 @@
+name: ocr-ndl
+on:
+  workflow_dispatch:
+    inputs:
+      pids: { description: "space separated NDL pids", required: false, default: "" }
+  push:
+    paths: ["scripts/ocr_ndl.py", ".github/workflows/ocr.yml"]
+permissions:
+  contents: write
+concurrency: { group: ocr, cancel-in-progress: false }
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      PIDS: ${{ inputs.pids || '970987 970988 781539 781540' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q ndlocr-lite
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          sync() { git add data && git commit -q -m "$1" || true; for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done; }
+          python scripts/ocr_ndl.py --search 論語と算盤 渋沢栄一訓言集 雨夜譚 青淵百話 論語講義 || true
+          sync "ocr: search results"
+          for p in $PIDS; do
+            python scripts/ocr_ndl.py $p || echo "failed $p"
+            sync "ocr: ndl $p"
+          done
