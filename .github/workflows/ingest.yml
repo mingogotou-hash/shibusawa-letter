@@ -1,0 +1,93 @@
+name: ingest
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/crawl_denki.py", "scripts/fetch_ndl.py", ".github/workflows/ingest.yml"]
+permissions:
+  contents: write
+concurrency: { group: ingest, cancel-in-progress: false }
+env:
+  WAIT: "4"
+jobs:
+  ndl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/fetch_ndl.py
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data && git commit -q -m "ingest: ndl fulltext" || true
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
+  denki-a:
+    needs: ndl
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for v in $(seq 1 14); do
+            python scripts/crawl_denki.py $v $v
+            git add data && git commit -q -m "ingest: denki vol $v" || true
+            for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
+          done
+  denki-b:
+    needs: denki-a
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for v in $(seq 15 28); do
+            python scripts/crawl_denki.py $v $v
+            git add data && git commit -q -m "ingest: denki vol $v" || true
+            for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
+          done
+  denki-c:
+    needs: denki-b
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for v in $(seq 29 43); do
+            python scripts/crawl_denki.py $v $v
+            git add data && git commit -q -m "ingest: denki vol $v" || true
+            for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
+          done
+  denki-d:
+    needs: denki-c
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          for v in $(seq 44 57); do
+            python scripts/crawl_denki.py $v $v
+            git add data && git commit -q -m "ingest: denki vol $v" || true
+            for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((i*10)); done
+          done
