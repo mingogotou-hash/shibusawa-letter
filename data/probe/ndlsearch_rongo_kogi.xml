@@ -1,0 +1,985 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:openSearch="http://a9.com/-/spec/opensearchrss/1.0/" xmlns:dcndl="http://ndl.go.jp/dcndl/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+  <channel>
+    <title>論語講義 渋沢栄一 - 国立国会図書館サーチ OpenSearch</title>
+    <link>https://ios-v2-prod-eks-alb.ndlsearch.ndl.go.jp/api/opensearch?title=%E8%AB%96%E8%AA%9E%E8%AC%9B%E7%BE%A9&amp;creator=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80&amp;cnt=30</link>
+    <description>Search results for title=論語講義 creator=渋沢栄一 cnt=30</description>
+    <language>ja</language>
+    <openSearch:totalResults>38</openSearch:totalResults>
+    <openSearch:startIndex>1</openSearch:startIndex>
+    <openSearch:itemsPerPage>30</openSearch:itemsPerPage>
+    <item>
+      <title>渋沢栄一の「論語講義」</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000010993335</link>
+      <description><![CDATA[<p>平凡社,2010,978-4-582-85546-3<p><ul><li>タイトル：渋沢栄一の「論語講義」</li><li>タイトル（読み）：シブサワ エイイチ ノ ロンゴ コウギ</li><li>責任表示：渋沢栄一 著,守屋淳 編訳</li><li>シリーズ名：平凡社新書 ; 546</li><li>シリーズ名（読み）：ヘイボンシャ シンショ ; 546</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,守屋, 淳, 1965-,渋沢栄一 著,守屋淳 編訳</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000010993335</guid>
+      <pubDate>Thu, 23 Nov 2023 17:57:40 +0900</pubDate>
+      <dc:title>渋沢栄一の「論語講義」</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ノ ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>守屋, 淳, 1965-</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>モリヤ, アツシ, 1965-</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>平凡社新書 ; 546</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ヘイボンシャ シンショ ; 546</dcndl:seriesTitleTranscription>
+      <dc:publisher>平凡社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2010</dc:date>
+      <dcterms:issued>2010.9</dcterms:issued>
+      <dcndl:price>780円</dcndl:price>
+      <dc:extent>275p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-582-85546-3</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000010993335</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">21823427</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NSMARCNO">113843900</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:description>年譜あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1008000326509"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1101276202"/>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000499664"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001102721036"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101678628"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1101195790"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=62511&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1108179154"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1110067393"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=2009602&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1104953801/"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1002000040507"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101772894"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001010053186"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B12595147"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000012150483"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000581615"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/577205"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1101727074"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009811338639"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1103229075"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/1000801909/"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1101012721"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000937111"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1101765998"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000010993335"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971430859734292135"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/58200000000000000250"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/58285546000000000000"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784582855463"/>
+      <dc:description> 2010</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一『論語講義』総説 訳注稿(1)</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000004-I032368590</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：渋沢栄一『論語講義』総説 訳注稿(1)</li><li>タイトル（読み）：シブサワ エイイチ 『 ロンゴ コウギ 』 ソウセツ ヤクチュウコウ(1)</li><li>責任表示：渋沢 栄一,重信 あゆみ 訳,池内 早紀子 訳,山本 優紀子 訳,孔 令竹 訳,小山 瞳 訳,梁 慧穎 訳,周 寧寧 訳,范 倩彤 訳</li></ul>]]></description>
+      <author>渋沢 栄一,重信 あゆみ,池内 早紀子,山本 優紀子,孔 令竹,小山 瞳,梁 慧穎,周 寧寧,范 倩彤,渋沢 栄一,重信 あゆみ 訳,池内 早紀子 訳,山本 優紀子 訳,孔 令竹 訳,小山 瞳 訳,梁 慧穎 訳,周 寧寧 訳,范 倩彤 訳</author>
+      <category>記事</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000004-I032368590</guid>
+      <pubDate>Thu, 4 Apr 2024 01:11:36 +0900</pubDate>
+      <dc:title>渋沢栄一『論語講義』総説 訳注稿(1)</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ 『 ロンゴ コウギ 』 ソウセツ ヤクチュウコウ(1)</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dc:creator>重信 あゆみ</dc:creator>
+      <dc:creator>池内 早紀子</dc:creator>
+      <dc:creator>山本 優紀子</dc:creator>
+      <dc:creator>孔 令竹</dc:creator>
+      <dc:creator>小山 瞳</dc:creator>
+      <dc:creator>梁 慧穎</dc:creator>
+      <dc:creator>周 寧寧</dc:creator>
+      <dc:creator>范 倩彤</dc:creator>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:identifier xsi:type="dcndl:NDLBibID">032368590</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">ZV1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I032368590"/>
+      <rdfs:seeAlso rdf:resource="http://hdl.handle.net/10466/00017691"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1390010466596145792"/>
+      <dc:description>掲載誌：人文学論集 = The humanities : 国際フォーラム / 大阪公立大学人文学会 編 p.41-58</dc:description>
+    </item>
+    <item>
+      <title>澁澤栄一『論語講義』總説 訳注稿(2)</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000004-I033434922</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：澁澤栄一『論語講義』總説 訳注稿(2)</li><li>タイトル（読み）：シブサワ エイイチ 『 ロンゴ コウギ 』 ソウセツ ヤクチュウコウ(2)</li><li>責任表示：澁澤 栄一,重信 あゆみ,池内 早紀子,山本 優紀子</li></ul>]]></description>
+      <author>澁澤 栄一,重信 あゆみ,池内 早紀子,山本 優紀子,澁澤 栄一,重信 あゆみ,池内 早紀子,山本 優紀子</author>
+      <category>記事</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000004-I033434922</guid>
+      <pubDate>Sat, 20 Apr 2024 01:36:33 +0900</pubDate>
+      <dc:title>澁澤栄一『論語講義』總説 訳注稿(2)</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ 『 ロンゴ コウギ 』 ソウセツ ヤクチュウコウ(2)</dcndl:titleTranscription>
+      <dc:creator>澁澤 栄一</dc:creator>
+      <dc:creator>重信 あゆみ</dc:creator>
+      <dc:creator>池内 早紀子</dc:creator>
+      <dc:creator>山本 優紀子</dc:creator>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:identifier xsi:type="dcndl:NDLBibID">033434922</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">ZV1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I033434922"/>
+      <rdfs:seeAlso rdf:resource="http://hdl.handle.net/10466/0002000651"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1390862864959901568"/>
+      <dc:description>掲載誌：人文学論集 = The humanities : 国際フォーラム / 大阪公立大学人文学会 編 p.147-172</dc:description>
+    </item>
+    <item>
+      <title>「論語」を生かす私(わたし)の方法 : 渋沢栄一『論語講義』 : 人生の「充実感」をかみしめる!</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000010865120</link>
+      <description><![CDATA[<p>イースト・プレス,2010,978-4-7816-0343-8<p><ul><li>タイトル：「論語」を生かす私(わたし)の方法 : 渋沢栄一『論語講義』 : 人生の「充実感」をかみしめる!</li><li>タイトル（読み）：ロンゴ オ イカス ワタシ ノ ホウホウ : シブサワ エイイチ ロンゴ コウギ : ジンセイ ノ ジュウジツカン オ カミシメル</li><li>責任表示：渋沢栄一 著,齋藤孝 訳・責任編集</li><li>シリーズ名：《座右の名著》シリーズ</li><li>シリーズ名（読み）：ザユウ ノ メイチョ シリーズ</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,齋藤, 孝, 1960-,渋沢栄一 著,齋藤孝 訳・責任編集</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000010865120</guid>
+      <pubDate>Thu, 23 Nov 2023 17:21:31 +0900</pubDate>
+      <dc:title>「論語」を生かす私(わたし)の方法 : 渋沢栄一『論語講義』 : 人生の「充実感」をかみしめる!</dc:title>
+      <dcndl:titleTranscription>ロンゴ オ イカス ワタシ ノ ホウホウ : シブサワ エイイチ ロンゴ コウギ : ジンセイ ノ ジュウジツカン オ カミシメル</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>齋藤, 孝, 1960-</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>サイトウ, タカシ, 1960-</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>《座右の名著》シリーズ</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ザユウ ノ メイチョ シリーズ</dcndl:seriesTitleTranscription>
+      <dc:publisher>イースト・プレス</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2010</dc:date>
+      <dcterms:issued>2010.4</dcterms:issued>
+      <dcndl:price>1600円</dcndl:price>
+      <dc:extent>534p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-7816-0343-8</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000010865120</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">21855876</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NSMARCNO">111558100</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:description>タイトル: 「論語」を生かす私の方法</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1008000274008"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=17683&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1108068465"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1110028861"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1106428987"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1104920709/"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101703499"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000012062428"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000539137"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009811292391"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1103187769"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100357034"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.okinawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100498851"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000010865120"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784781603438"/>
+      <dc:description> 2010</dc:description>
+    </item>
+    <item>
+      <title>「論語」を生かす私の方法 : 人生の「充実感」をかみしめる! : 『論語講義』</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484940104639</link>
+      <description><![CDATA[<p>イースト・プレス,2010,9784781603438<p><ul><li>タイトル：「論語」を生かす私の方法 : 人生の「充実感」をかみしめる! : 『論語講義』</li><li>タイトル（読み）：ロンゴ オ イカス ワタシ ノ ホウホウ : ジンセイ ノ ジュウジツカン オ カミシメル : ロンゴ コウギ</li><li>責任表示：渋沢栄一著 ; 齋藤孝訳・責任編集</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一,斉藤, 孝,渋沢栄一著 ; 齋藤孝訳・責任編集</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484940104639</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>「論語」を生かす私の方法 : 人生の「充実感」をかみしめる! : 『論語講義』</dc:title>
+      <dcndl:titleTranscription>ロンゴ オ イカス ワタシ ノ ホウホウ : ジンセイ ノ ジュウジツカン オ カミシメル : ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>斉藤, 孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>サイトウ, タカシ</dcndl:creatorTranscription>
+      <dc:publisher>イースト・プレス</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2010</dc:date>
+      <dcterms:issued>2010.4</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:ISBN">9784781603438</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">9784781603438</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB02158561</dc:identifier>
+      <dc:subject>孔子</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484940104639"/>
+      <dc:description> 2010</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015020740</link>
+      <description><![CDATA[<p>講談社,1977,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウキ</li><li>責任表示：渋沢栄一／著</li><li>NDC(9)：123.8</li></ul>]]></description>
+      <author>渋沢 栄一,渋沢栄一／著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015020740</guid>
+      <pubDate>Sun, 11 Jun 2023 05:00:42 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウキ</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>講談社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1977</dc:date>
+      <dcterms:issued>1977</dcterms:issued>
+      <dc:extent>205p</dc:extent>
+      <dc:subject>経書</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.8</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015020740"/>
+      <dc:description> 1977</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I34211100065210</link>
+      <description><![CDATA[<p>二松学舎大学出版部明徳出版社,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウギ</li><li>責任表示：渋沢栄一 ; 尾高維孝筆録</li><li>NDC(9)：123.8</li></ul>]]></description>
+      <author>渋沢, 栄一,尾高, 維孝筆録,渋沢栄一 ; 尾高維孝筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I34211100065210</guid>
+      <pubDate>Wed, 27 Mar 2013 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>尾高, 維孝筆録</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダカ, イ, タカシ, フデ, ロク</dcndl:creatorTranscription>
+      <dc:publisher>二松学舎大学出版部明徳出版社</dc:publisher>
+      <dc:extent>９５７ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">123.8</dc:subject>
+      <dc:description>発売</dc:description>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100065210"/>
+      <dc:description/>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I43111104212712</link>
+      <description><![CDATA[<p>二松学舎大学出版部,1975,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウギ</li><li>責任表示：渋沢栄一 講述 ; 尾高維孝 筆録</li></ul>]]></description>
+      <author>渋沢, 栄一,尾高, 維孝,渋沢栄一 講述 ; 尾高維孝 筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I43111104212712</guid>
+      <pubDate>Wed, 27 Apr 2022 12:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>尾高, 維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダカ，コレタカ</dcndl:creatorTranscription>
+      <dc:publisher>二松学舎大学出版部</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1975</dc:date>
+      <dcterms:issued>１９７５年</dcterms:issued>
+      <dc:extent>９５７ ; ２２</dc:extent>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kumamoto.jp/winj/opac/switch-detail-iccap.do?bibid=1104212712"/>
+      <dc:description> 1975</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I033625999</link>
+      <description><![CDATA[<p>明德出版社,2024,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 述</li><li>NDC(10)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I033625999</guid>
+      <pubDate>Fri, 1 Nov 2024 02:22:08 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dc:publisher>明德出版社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2024</dc:date>
+      <dcterms:issued>2024.7</dcterms:issued>
+      <dcndl:price>全12000円</dcndl:price>
+      <dc:extent>2冊 (665; 601 p)</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">033625999</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">24025310</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">123.83</dc:subject>
+      <dc:description>出版</dc:description>
+      <dc:description>筆録: 尾高維孝</dc:description>
+      <dc:description>上下に分冊刊行</dc:description>
+      <dc:description>年譜あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I033625999"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784896193244"/>
+      <dc:description> 2024</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000134-IB00087569</link>
+      <description><![CDATA[<p>二松学舎大学出版部,1977-02-10,<p><ul><li>タイトル：論語講義</li><li>責任表示：澁澤榮一 講述,尾高維孝 筆録</li></ul>]]></description>
+      <author>渋沢栄一,尾高維孝,澁澤榮一 講述,尾高維孝 筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000134-IB00087569</guid>
+      <pubDate>Fri, 8 Nov 2024 20:49:20 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>尾高維孝</dc:creator>
+      <dc:publisher>二松学舎大学出版部</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1977-02-10</dc:date>
+      <dcterms:issued>1977.2.10(昭52)（２刷）</dcterms:issued>
+      <dc:description>初刷：昭５０．１０．１０</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00087569"/>
+      <dc:description> 1977-02-10</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859819714325</link>
+      <description><![CDATA[<p>二松學舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：尾立維孝著 ; 澁澤栄一口話</li></ul>]]></description>
+      <author>尾立, 維孝,渋沢, 栄一,尾立維孝著 ; 澁澤栄一口話</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859819714325</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>尾立, 維孝</dc:creator>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>オダテ, コレタカ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>二松學舎出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>1925</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN11387032</dc:identifier>
+      <dc:subject>論語 -- 評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:description>孔子年譜: 坤巻末</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971430859819714325"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959901426840</link>
+      <description><![CDATA[<p>下,明徳出版社,2024,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一述 ; 尾[立]維孝筆録</li><li>NDC(10)：123.83</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一,尾立, 維孝,渋沢栄一述 ; 尾[立]維孝筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970304959901426840</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>尾立, 維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダテ, コレタカ</dcndl:creatorTranscription>
+      <dcndl:volume>下</dcndl:volume>
+      <dc:publisher>明徳出版社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2024</dc:date>
+      <dcterms:issued>2024.7</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BD08497644</dc:identifier>
+      <dc:subject>孔子</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:description>奥付の筆録者 (誤植) : 尾高維孝</dc:description>
+      <dc:description>大正14年10月23日発行 (二松學舎出版部) の旧本「論語講義」を復刻したもの</dc:description>
+      <dc:description>セット販売の上 (揃価格13200円) あり</dc:description>
+      <dc:description>上と下のセットISBN: 9784896193244</dc:description>
+      <dc:description>孔子年譜: p565-583</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000895755"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1154651459"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1120968614"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1000001691745/"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1006000848959"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1120627168"/>
+      <rdfs:seeAlso rdf:resource="https://www2.hplibra.pref.hiroshima.jp/bib/?B13692049"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970304959901426840"/>
+      <dc:description> 2024</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842948</link>
+      <description><![CDATA[<p>乾,二松学舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ　コウギ</li><li>責任表示：渋沢栄一 口話 ; 尾立維孝 筆述</li></ul>]]></description>
+      <author>渋沢栄一,尾立維孝,渋沢栄一 口話 ; 尾立維孝 筆述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842948</guid>
+      <pubDate>Fri, 22 Dec 2000 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ　コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>尾立維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダテ，コレタカ</dcndl:creatorTranscription>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>二松学舎出版部</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>1925.10</dcterms:issued>
+      <dcndl:price>２．５０円</dcndl:price>
+      <dc:extent>１０４，１０２，１０８，１６０，８８ｐ ; ２３ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">95208574</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103017958"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001103561470"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001010094649"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100842948"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100339203"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1104033724"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842949</link>
+      <description><![CDATA[<p>坤,二松学舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ　コウギ</li><li>責任表示：渋沢栄一 口話 ; 尾立維孝 筆述</li></ul>]]></description>
+      <author>渋沢栄一,尾立維孝,渋沢栄一 口話 ; 尾立維孝 筆述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842949</guid>
+      <pubDate>Fri, 22 Dec 2000 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ　コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>尾立維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダテ，コレタカ</dcndl:creatorTranscription>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>二松学舎出版部</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>1925.10</dcterms:issued>
+      <dcndl:price>２．５０円</dcndl:price>
+      <dc:extent>１６２，１４２，６６，６０，５１，２２ｐ ; ２３ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">95208575</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <dc:description>孔子年譜：巻末</dc:description>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103017959"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001103561471"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001010094650"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100842949"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100339206"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1104033725"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I11121116644625</link>
+      <description><![CDATA[<p>二松學舎大学出版部,1977,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ　コウギ</li><li>責任表示：澁沢栄一 講述 ; 尾高維孝 筆録</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一,尾高, 維孝,澁沢栄一 講述 ; 尾高維孝 筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I11121116644625</guid>
+      <pubDate>Sat, 25 Nov 2000 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ　コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>尾高, 維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダカ, コレタカ</dcndl:creatorTranscription>
+      <dcndl:edition>新版</dcndl:edition>
+      <dc:publisher>二松學舎大学出版部</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1977</dc:date>
+      <dcterms:issued>１９７７．２</dcterms:issued>
+      <dc:extent>９５７ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject>深谷市</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1116644625"/>
+      <dc:description> 1977</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I13131100001732</link>
+      <description><![CDATA[<p>二松学舎大学,1975,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 講述 ; 尾高維孝 筆録</li></ul>]]></description>
+      <author>渋沢栄一,尾高維孝,渋沢栄一 講述 ; 尾高維孝 筆録</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I13131100001732</guid>
+      <pubDate>Tue, 16 Apr 2013 12:02:41 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>尾高維孝</dc:creator>
+      <dcndl:edition>新版</dcndl:edition>
+      <dc:publisher>二松学舎大学</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1975</dc:date>
+      <dcterms:issued>1975.10</dcterms:issued>
+      <dcndl:price>5500</dcndl:price>
+      <dc:extent>957p ; 22cm</dc:extent>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100001732"/>
+      <dc:description> 1975</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001243296</link>
+      <description><![CDATA[<p>二松学舎大学出版部,1975,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001243296</guid>
+      <pubDate>Fri, 30 Oct 1987 09:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:edition>新版</dcndl:edition>
+      <dc:publisher>二松学舎大学出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1975</dc:date>
+      <dcterms:issued>1975</dcterms:issued>
+      <dcndl:price>5500円</dcndl:price>
+      <dc:extent>957p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001243296</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">74011030</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:description>孔子年譜: p.934-957</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.plib.pref.aomori.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100047809"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.iwate.jp/opac/advanced-search"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104150413"/>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100318113"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1853331&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100735372"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1103041313/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009210048796"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10364240"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102266114"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1110343062"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001243296"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12262863"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970304959826485020"/>
+      <dc:description> 1975</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000002415595</link>
+      <description><![CDATA[<p>明徳出版社,1994,4-89619-078-5<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 述,二松学舎大学出版部 編</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,二松学舎大学,渋沢栄一 述,二松学舎大学出版部 編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000002415595</guid>
+      <pubDate>Tue, 26 Sep 1995 09:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>二松学舎大学</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>ニショウ ガクシャ ダイガク</dcndl:creatorTranscription>
+      <dcndl:edition>新版</dcndl:edition>
+      <dc:publisher>明徳出版社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1994</dc:date>
+      <dcterms:issued>1994.10</dcterms:issued>
+      <dcndl:price>9800円 (税込)</dcndl:price>
+      <dc:extent>957p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">4-89619-078-5</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">4-89619-078-5</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000002415595</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">95061216</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <dc:description>筆録: 尾高維孝</dc:description>
+      <dc:description>第3刷 (第1刷: 昭和50年)</dc:description>
+      <dc:description>孔子年譜: p934～957</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/1040832/"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000015125373"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100064706"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000002415595"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/13277293"/>
+      <dc:description> 1994</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971712334785029559</link>
+      <description><![CDATA[<p>上,明徳出版社,2024,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一述 ; [尾立維孝筆録]</li><li>NDC(10)：123.83</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一,尾立, 維孝,渋沢栄一述 ; [尾立維孝筆録]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971712334785029559</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>尾立, 維孝</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オダテ, コレタカ</dcndl:creatorTranscription>
+      <dcndl:volume>上</dcndl:volume>
+      <dc:publisher>明徳出版社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2024</dc:date>
+      <dcterms:issued>[2024.7]</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BD0849743X</dc:identifier>
+      <dc:subject>孔子</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:description>筆録者は凡例と下の奥付による</dc:description>
+      <dc:description>大正14年10月23日発行 (二松學舎出版部) の旧本「論語講義」を復刻したもの</dc:description>
+      <dc:description>出版地と出版年は下の奥付による</dc:description>
+      <dc:description>セット販売の下 (揃価格13200円) あり</dc:description>
+      <dc:description>上と下のセットISBN: 9784896193244</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000895753"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1154651457"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1120968613"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1000001691743/"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1006000848957"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1120627167"/>
+      <rdfs:seeAlso rdf:resource="https://www2.hplibra.pref.hiroshima.jp/bib/?B13692047"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971712334785029559"/>
+      <dc:description> 2024</dc:description>
+    </item>
+    <item>
+      <title>論語講義 ; 全</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484855214862</link>
+      <description><![CDATA[<p>二松學舎出版部,1933,<p><ul><li>タイトル：論語講義 ; 全</li><li>タイトル（読み）：ロンゴ コウギ ; ゼン</li><li>責任表示：澁澤栄一著</li></ul>]]></description>
+      <author>尾立, 維孝,渋沢, 栄一,澁澤栄一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484855214862</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>論語講義 ; 全</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ ; ゼン</dcndl:titleTranscription>
+      <dc:creator>尾立, 維孝</dc:creator>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>オダテ, コレタカ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:edition>15版</dcndl:edition>
+      <dc:publisher>二松學舎出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1933</dc:date>
+      <dcterms:issued>1933.9</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BA75871940</dc:identifier>
+      <dc:description>奥付: 著作者 尾立維孝</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484855214862"/>
+      <dc:description> 1933</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I970987</link>
+      <description><![CDATA[<p>乾,二松学舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I970987</guid>
+      <pubDate>Tue, 3 Feb 2026 04:19:09 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>二松学舎出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>大正14</dcterms:issued>
+      <dc:extent>2冊 ; 22cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/970987</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">123</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/970987"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I970988</link>
+      <description><![CDATA[<p>坤,二松学舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I970988</guid>
+      <pubDate>Tue, 3 Feb 2026 04:19:09 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>二松学舎出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>大正14</dcterms:issued>
+      <dc:extent>2冊 ; 22cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/970988</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">123</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/970988"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000585420</link>
+      <description><![CDATA[<p>乾,坤,二松学舎出版部,1925,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000585420</guid>
+      <pubDate>Mon, 15 May 2006 08:59:59 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:volume>乾,坤</dcndl:volume>
+      <dc:publisher>二松学舎出版部</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1925</dc:date>
+      <dcterms:issued>大正14</dcterms:issued>
+      <dc:extent>2冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000585420</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">43038058</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">123</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000585420"/>
+      <dc:description> 1925</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001330106</link>
+      <description><![CDATA[<p>1,講談社,1977,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：講談社学術文庫</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001330106</guid>
+      <pubDate>Mon, 2 Jul 1979 09:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:volume>1</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫</dcndl:seriesTitle>
+      <dc:publisher>講談社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1977</dc:date>
+      <dcterms:issued>1977.9</dcterms:issued>
+      <dcndl:price>300円</dcndl:price>
+      <dc:extent>205p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001330106</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">77010115</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104362789"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190000849"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104208953"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001330106"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12213892"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00014792"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970867909776273545"/>
+      <dc:description> 1977</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I30111100127009</link>
+      <description><![CDATA[<p>1,講談社,1983,4-06-158186-4<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：講談社学術文庫 ; 186</li><li>シリーズ名（読み）：コウダンシャ ガクジュツ ブンコ ; 186</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I30111100127009</guid>
+      <pubDate>Fri, 5 May 2000 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>1</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫 ; 186</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>コウダンシャ ガクジュツ ブンコ ; 186</dcndl:seriesTitleTranscription>
+      <dc:publisher>講談社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1983</dc:date>
+      <dcterms:issued>1983</dcterms:issued>
+      <dcndl:price>￥３６０</dcndl:price>
+      <dc:extent>205p ; 15cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">4-06-158186-4</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">4-06-158186-4</dc:identifier>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">84-53655</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000513054"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1107534057"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1504184&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000412670"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3040148&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=135291"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101372710"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100375550"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009410179474"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0451361/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B11085084"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000489840"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000748290"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100127009"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810310809"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104045088"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1106450790"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1115010016"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784061581869"/>
+      <dc:description> 1983</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010865</link>
+      <description><![CDATA[<p>１,講談社,1988,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウギ</li><li>責任表示：渋沢栄一〔著〕</li><li>シリーズ名：講談社学術文庫　１８６</li><li>シリーズ名（読み）：コウダンシャ　ガクジュツ　ブンコ　１８６</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 〔著〕,渋沢栄一〔著〕</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010865</guid>
+      <pubDate>Wed, 10 Nov 2004 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 〔著〕</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>１</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫　１８６</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>コウダンシャ　ガクジュツ　ブンコ　１８６</dcndl:seriesTitleTranscription>
+      <dc:publisher>講談社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1988</dc:date>
+      <dcterms:issued>１９８８</dcterms:issued>
+      <dc:extent>２０５ｐ ; １５ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">84-53655-B</dc:identifier>
+      <dc:subject>論語－評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100010865"/>
+      <dc:description> 1988</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001330107</link>
+      <description><![CDATA[<p>2,講談社,1977,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：講談社学術文庫</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001330107</guid>
+      <pubDate>Mon, 2 Jul 1979 09:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:volume>2</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫</dcndl:seriesTitle>
+      <dc:publisher>講談社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1977</dc:date>
+      <dcterms:issued>1977.10</dcterms:issued>
+      <dcndl:price>300円</dcndl:price>
+      <dc:extent>211p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001330107</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">77010116</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000512046"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104362790"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1107534065"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1625194&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000367552"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190000850"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3040149&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=135292"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100179917"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100375551"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009210218742"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0462888/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B11084942"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000489846"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000580041"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100127010"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810312709"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104045092"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104208954"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1115010017"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001330107"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12292087"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00014793"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784061581876"/>
+      <dc:description> 1977</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010829</link>
+      <description><![CDATA[<p>２,講談社,1988,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウギ</li><li>責任表示：渋沢栄一〔著〕</li><li>シリーズ名：講談社学術文庫　１８７</li><li>シリーズ名（読み）：コウダンシャ　ガクジュツ　ブンコ　１８７</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 〔著〕,渋沢栄一〔著〕</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010829</guid>
+      <pubDate>Wed, 10 Nov 2004 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 〔著〕</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>２</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫　１８７</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>コウダンシャ　ガクジュツ　ブンコ　１８７</dcndl:seriesTitleTranscription>
+      <dc:publisher>講談社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1988</dc:date>
+      <dcterms:issued>１９８８</dcterms:issued>
+      <dc:extent>２１１ｐ ; １５ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">79-39416-B</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100010829"/>
+      <dc:description> 1988</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001330108</link>
+      <description><![CDATA[<p>3,講談社,1977,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴ コウギ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：講談社学術文庫</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001330108</guid>
+      <pubDate>Mon, 2 Jul 1979 09:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴ コウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:volume>3</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫</dcndl:seriesTitle>
+      <dc:publisher>講談社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1977</dc:date>
+      <dcterms:issued>1977.10</dcterms:issued>
+      <dcndl:price>300円</dcndl:price>
+      <dc:extent>207p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001330108</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">77010117</dc:identifier>
+      <dc:subject>論語--評釈</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">123.83</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">HB41</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000512045"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104362791"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1107534073"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1625195&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000367553"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190000851"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3040150&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=135293"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100179918"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100375552"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009210218743"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0462889/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B11084943"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000489845"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000580042"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100127011"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810312708"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104045089"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104208955"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1115010018"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001330108"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12213731"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00014794"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784061581883"/>
+      <dc:description> 1977</dc:description>
+    </item>
+    <item>
+      <title>論語講義</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010830</link>
+      <description><![CDATA[<p>３,講談社,1988,<p><ul><li>タイトル：論語講義</li><li>タイトル（読み）：ロンゴコウギ</li><li>責任表示：渋沢栄一〔著〕</li><li>シリーズ名：講談社学術文庫　１８８</li><li>シリーズ名（読み）：コウダンシャ　ガクジュツ　ブンコ　１８８</li><li>NDC(9)：123.83</li></ul>]]></description>
+      <author>渋沢, 栄一, 〔著〕,渋沢栄一〔著〕</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I34211100010830</guid>
+      <pubDate>Wed, 10 Nov 2004 00:00:00 +0900</pubDate>
+      <dc:title>論語講義</dc:title>
+      <dcndl:titleTranscription>ロンゴコウギ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 〔著〕</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>３</dcndl:volume>
+      <dcndl:seriesTitle>講談社学術文庫　１８８</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>コウダンシャ　ガクジュツ　ブンコ　１８８</dcndl:seriesTitleTranscription>
+      <dc:publisher>講談社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1988</dc:date>
+      <dcterms:issued>１９８８</dcterms:issued>
+      <dc:extent>２０７ｐ ; １５ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">79-39417-B</dc:identifier>
+      <dc:subject>論語</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">123.83</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100010830"/>
+      <dc:description> 1988</dc:description>
+    </item>
+  </channel>
+</rss>

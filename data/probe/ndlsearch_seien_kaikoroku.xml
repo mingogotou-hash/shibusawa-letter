@@ -1,0 +1,875 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:openSearch="http://a9.com/-/spec/opensearchrss/1.0/" xmlns:dcndl="http://ndl.go.jp/dcndl/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+  <channel>
+    <title>青淵回顧録 - 国立国会図書館サーチ OpenSearch</title>
+    <link>https://ios-v2-prod-eks-alb.ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9D%92%E6%B7%B5%E5%9B%9E%E9%A1%A7%E9%8C%B2&amp;cnt=30</link>
+    <description>Search results for title=青淵回顧録 cnt=30</description>
+    <language>ja</language>
+    <openSearch:totalResults>38</openSearch:totalResults>
+    <openSearch:startIndex>1</openSearch:startIndex>
+    <openSearch:itemsPerPage>30</openSearch:itemsPerPage>
+    <item>
+      <title>「青淵回顧録」</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000140-I155525</link>
+      <description><![CDATA[<p>青淵回顧録刊行會,1927-08,<p><ul><li>タイトル：「青淵回顧録」</li><li>責任表示：澁澤榮一　述、小貫修一郎　編著</li></ul>]]></description>
+      <author>澁澤榮一　述、小貫修一郎　編著</author>
+      <category>文書・図像類</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000140-I155525</guid>
+      <pubDate>Fri, 18 Sep 2026 00:01:51 +0900</pubDate>
+      <dc:title>「青淵回顧録」</dc:title>
+      <dc:publisher>青淵回顧録刊行會</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927-08</dc:date>
+      <dcterms:issued>1927.8</dcterms:issued>
+      <rdfs:seeAlso rdf:resource="https://archive.otepia.kochi.jp/webmuseum/detail?cls=book_kinds&amp;pkey=LB200700446"/>
+      <dc:description> 1927-08</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000147-I900044361</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：青淵回顧録</li><li>責任表示：渋澤榮一 述</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋澤榮一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000147-I900044361</guid>
+      <pubDate>Fri, 2 Aug 2024 13:04:14 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://okuraken-lib.opac.jp/opac/Ndl/hlist?rgtn=900044361"/>
+      <dc:description/>
+    </item>
+    <item>
+      <title>青淵回顧録 下巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000094-I1330141</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927-01-01,<p><ul><li>タイトル：青淵回顧録 下巻</li><li>責任表示：子爵渋澤栄一述 小貫修一郎編著 小室翠雲装幀</li></ul>]]></description>
+      <author>子爵渋澤栄一述 小貫修一郎編著 小室翠雲装幀</author>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000094-I1330141</guid>
+      <pubDate>Fri, 29 May 2026 18:19:29 +0900</pubDate>
+      <dc:title>青淵回顧録 下巻</dc:title>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927-01-01</dc:date>
+      <dcterms:issued>昭和02（1927）</dcterms:issued>
+      <dc:description>文書・記録</dc:description>
+      <dc:description>行政資料－行政資料その他</dc:description>
+      <rdfs:seeAlso rdf:resource="https://adeac.jp/akita-pref/catalog/20-ref-C-98715"/>
+      <dc:description> 1927-01-01</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録 下巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000146-I10001_1144204</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録 下巻</li><li>責任表示：渋沢栄一述 小貫修一郎編</li></ul>]]></description>
+      <author>渋沢栄一述 小貫修一郎編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000146-I10001_1144204</guid>
+      <pubDate>Tue, 11 Jul 2023 20:09:41 +0900</pubDate>
+      <dc:title>青淵回顧録 下巻</dc:title>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <rdfs:seeAlso rdf:resource="https://shisei.opac.jp/opac/Holding_list/detail?rgtn=1144204"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録 上巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000094-I1330140</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927-01-01,<p><ul><li>タイトル：青淵回顧録 上巻</li><li>責任表示：子爵渋澤栄一述 小貫修一郎編著 小室翠雲装幀</li></ul>]]></description>
+      <author>子爵渋澤栄一述 小貫修一郎編著 小室翠雲装幀</author>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000094-I1330140</guid>
+      <pubDate>Fri, 29 May 2026 18:19:29 +0900</pubDate>
+      <dc:title>青淵回顧録 上巻</dc:title>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927-01-01</dc:date>
+      <dcterms:issued>昭和02（1927）</dcterms:issued>
+      <dc:description>文書・記録</dc:description>
+      <dc:description>行政資料－行政資料その他</dc:description>
+      <rdfs:seeAlso rdf:resource="https://adeac.jp/akita-pref/catalog/20-ref-C-98714"/>
+      <dc:description> 1927-01-01</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録 上巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000146-I10001_1144203</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録 上巻</li><li>責任表示：渋沢栄一述 小貫修一郎編</li></ul>]]></description>
+      <author>渋沢栄一述 小貫修一郎編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000146-I10001_1144203</guid>
+      <pubDate>Tue, 11 Jul 2023 20:09:41 +0900</pubDate>
+      <dc:title>青淵回顧録 上巻</dc:title>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <rdfs:seeAlso rdf:resource="https://shisei.opac.jp/opac/Holding_list/detail?rgtn=1144203"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I030617751</link>
+      <description><![CDATA[<p>KADOKAWA,2020,978-4-04-109941-4<p><ul><li>タイトル：渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</li><li>タイトル（読み）：シブサワ エイイチ ジデン : アマヨガタリ セイエン カイコロク ショウ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：角川ソフィア文庫 ; G104-3</li><li>シリーズ名（読み）：カドカワ ソフィア ブンコ ; G-104-3</li><li>NDC(10)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I030617751</guid>
+      <pubDate>Sat, 2 Dec 2023 17:52:29 +0900</pubDate>
+      <dc:title>渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ジデン : アマヨガタリ セイエン カイコロク ショウ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>角川ソフィア文庫 ; G104-3</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>カドカワ ソフィア ブンコ ; G-104-3</dcndl:seriesTitleTranscription>
+      <dc:publisher>KADOKAWA</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2020</dc:date>
+      <dcterms:issued>2020.9</dcterms:issued>
+      <dcndl:price>1000円</dcndl:price>
+      <dc:extent>437p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-04-109941-4</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">030617751</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">23448405</dc:identifier>
+      <dc:identifier xsi:type="dcndl:TOHANMARCNO">34112926</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK199</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">289.1</dc:subject>
+      <dc:description>底本: 「渋沢栄一伝記資料 別巻第5」(渋沢青淵記念財団竜門社 1968年刊)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000559297"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=3039913&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1113815038"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3427991&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1000001349339/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1000109011/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1006000501434"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/4744837/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B13850619"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007001062451"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009812433191"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1110452018"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/1001762406/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1130248557"/>
+      <rdfs:seeAlso rdf:resource="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1120494672"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1102312390"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000002881992"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1110272424"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I030617751"/>
+      <rdfs:seeAlso rdf:resource="https://library.sapie.or.jp/cgi-bin/CN1MN1?S00101=J00DTL04&amp;S00222=4302814"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971993809766199852"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/04109941A09689800000"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784041099414"/>
+      <dc:description> 2020</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録　上・下</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I05111009810062713</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927-08,<p><ul><li>タイトル：青淵回顧録　上・下</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一／述,小貫修一郎／編</li></ul>]]></description>
+      <author>渋沢 栄一,小貫　修一郎,渋沢栄一／述,小貫修一郎／編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I05111009810062713</guid>
+      <pubDate>Tue, 11 Mar 2036 09:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録　上・下</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dc:creator>小貫　修一郎</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ　シュウイチロウ</dcndl:creatorTranscription>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927-08</dc:date>
+      <dcterms:issued>１９２７．８</dcterms:issued>
+      <dc:extent>２冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">107908845</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>活版</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810062713"/>
+      <dc:description> 1927-08</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録 : 全</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I14121100349209</link>
+      <description><![CDATA[<p>青渊回顧録,1927,<p><ul><li>タイトル：青淵回顧録 : 全</li><li>タイトル（読み）：ｾｲｴﾝ ｶｲｺﾛｸ</li><li>責任表示：渋沢栄一 述 ; 渋沢栄一 被伝者</li></ul>]]></description>
+      <author>渋沢栄一,渋沢栄一 述 ; 渋沢栄一 被伝者</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I14121100349209</guid>
+      <pubDate>Wed, 22 Jul 2026 10:15:31 +0900</pubDate>
+      <dc:title>青淵回顧録 : 全</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ｶｲｺﾛｸ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dcndl:creatorTranscription>ｼﾌﾞｻﾜ,ｴｲｲﾁ</dcndl:creatorTranscription>
+      <dc:publisher>青渊回顧録</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>１９２７</dcterms:issued>
+      <dc:extent>１冊 ; ２３ｃｍ</dc:extent>
+      <dc:subject>渋沢栄一</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100349209"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000641668</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述,小貫修一郎 編著,高橋重治 編纂</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,小貫, 修一郎, 1893-1958,高橋, 重治,渋沢栄一 述,小貫修一郎 編著,高橋重治 編纂</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000641668</guid>
+      <pubDate>Thu, 7 Jan 2021 02:39:32 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>小貫, 修一郎, 1893-1958</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オヌキ, シュウイチロウ, 1893-1958</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>昭和2</dcterms:issued>
+      <dc:extent>672, 768p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000641668</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">44043648</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1910469&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100883389"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100410356"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1192013624"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/207973"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/207974"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100030494"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/1000501925/"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1100053508"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000641668"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1034825"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971430859827262522"/>
+      <rdfs:seeAlso rdf:resource="https://nierlib.nier.go.jp/opac/opac_details/?lang=0&amp;amode=11&amp;bibid=BB00043149"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001224275</link>
+      <description><![CDATA[<p>青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001224275</guid>
+      <pubDate>Sat, 21 Oct 2023 17:37:35 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <dc:extent>2冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001224275</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">73015304</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:description>編著者: 小貫修一郎</dc:description>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001224275"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000126-I40002825</link>
+      <description><![CDATA[<p>青淵回顧録,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：ｾｲｴﾝｶｲｺﾛｸ</li><li>責任表示：澁澤榮一(1840-1931)述 ; 小貫修一郞編著 ; 高橋重治編</li></ul>]]></description>
+      <author>澁澤榮一(1840-1931)述 ; 小貫修一郞編著 ; 高橋重治編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000126-I40002825</guid>
+      <pubDate>Wed, 30 Nov 2022 00:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝｶｲｺﾛｸ</dcndl:titleTranscription>
+      <dc:publisher>青淵回顧録</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927(昭和2)</dcterms:issued>
+      <dc:extent>2冊(1704p)</dc:extent>
+      <dc:subject>渋沢栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:description>写真版肖像･図版入</dc:description>
+      <dc:description>本書は6版:1928(昭和3).7</dc:description>
+      <dc:description>『三康図書館蔵椎尾文庫目録』(冊子体目録)p139下段</dc:description>
+      <rdfs:seeAlso rdf:resource="https://lib-finder.net/sanko/"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I10111100320425</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1928,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一 述 ; 小貫修一郎 編著 ; 高橋重治 編纂</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,高橋, 重治,渋沢栄一 述 ; 小貫修一郎 編著 ; 高橋重治 編纂</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I10111100320425</guid>
+      <pubDate>Mon, 1 Jan 1900 20:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, ジュウジ</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1928</dc:date>
+      <dcterms:issued>1928</dcterms:issued>
+      <dcndl:price>頒価不明</dcndl:price>
+      <dc:extent>58,818p 図版12枚 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">92176757</dc:identifier>
+      <dc:subject>渋沢 栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100320425"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000536430"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100785326"/>
+      <rdfs:seeAlso rdf:resource="https://lib2.lib.pref.toyama.jp/opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1008912069254"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010162368"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10122860"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103381721"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100982377"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1105257333"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1132262074"/>
+      <dc:description> 1928</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I23111100156716</link>
+      <description><![CDATA[<p>下巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：ｾｲｴﾝ ｶｲｺﾛｸ</li><li>責任表示：渋沢栄一 述 ; 小貫修一郎 編著</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,渋沢栄一 述 ; 小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I23111100156716</guid>
+      <pubDate>Sat, 1 Sep 1990 00:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ｶｲｺﾛｸ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dcndl:creatorTranscription>ｼﾌﾞｻﾜ,ｴｲｲﾁ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>ｺﾇｷ,ｼｭｳｲﾁﾛｳ</dcndl:creatorTranscription>
+      <dcndl:volume>下巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <dcndl:price>\10</dcndl:price>
+      <dc:extent>768p 図版12枚 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">89122148</dc:identifier>
+      <dc:subject>渋沢 栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp/winj/opac/switch-detail-iccap.do?bibid=1116387406"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000612127"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000875155"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100773468"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100847941"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190322154"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103001223"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010012660/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101310462"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100156716"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009940025214"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10326656"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10275827"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000080143504"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007000404002"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103381718"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100842290"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100354831"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100277953"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1105035739"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015057410"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00252858"/>
+      <rdfs:seeAlso rdf:resource="https://ilisod004.apsel.jp/tokyo-23city/item-details?id=25383"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I10111100320426</link>
+      <description><![CDATA[<p>下巻,青淵回顧録刊行会,1928,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一 述 ; 小貫修一郎 編著 ; 高橋重治 編纂</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,高橋, 重治,渋沢栄一 述 ; 小貫修一郎 編著 ; 高橋重治 編纂</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I10111100320426</guid>
+      <pubDate>Mon, 1 Jan 1900 20:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, ジュウジ</dcndl:creatorTranscription>
+      <dcndl:volume>下巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1928</dc:date>
+      <dcterms:issued>1928</dcterms:issued>
+      <dcndl:price>頒価不明</dcndl:price>
+      <dc:extent>p819～1704 図版10枚 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">92176758</dc:identifier>
+      <dc:subject>渋沢 栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100320426"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010162369"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10413793"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100982379"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1105257334"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1132262075"/>
+      <dc:description> 1928</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842289</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一 述 ; 小貫修一郎 編著</li></ul>]]></description>
+      <author>渋沢栄一,小貫修一郎,渋沢栄一 述 ; 小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I31111100842289</guid>
+      <pubDate>Tue, 26 Dec 2000 00:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>小貫修一郎</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オヌキ，シユウイチロウ</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927.8</dcterms:issued>
+      <dcndl:price>２０円</dcndl:price>
+      <dc:extent>５７，６７２ｐ　図版１５枚 ; ２３ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">89121805</dc:identifier>
+      <dc:subject>渋沢栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>青淵渋沢栄一子爵年譜：巻頭ｐ１～５７</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp/winj/opac/switch-detail-iccap.do?bibid=1116387398"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000875141"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100773440"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100873355"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190322201"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103013045"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100312490"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101310406"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100156715"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009940025213"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10275826"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000080143445"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007000404001"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100842289"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100354827"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100277950"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101086764"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015057409"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00252856"/>
+      <rdfs:seeAlso rdf:resource="https://ilisod004.apsel.jp/tokyo-23city/item-details?id=25382"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録 : 全</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384847883523</link>
+      <description><![CDATA[<p>青淵回顧録刊行會,1927,<p><ul><li>タイトル：青淵回顧録 : 全</li><li>タイトル（読み）：セイエン カイコロク : ゼン</li><li>責任表示：澁澤榮一述</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,澁澤榮一述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384847883523</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵回顧録 : 全</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク : ゼン</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dc:publisher>青淵回顧録刊行會</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927.8</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN13113832</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840〜1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:description>編著者: 小貫修一郎</dc:description>
+      <dc:description>上下巻の合綴本</dc:description>
+      <dc:description>肖像あり</dc:description>
+      <dc:description>上巻巻頭: 青淵渋沢栄一子爵年譜</dc:description>
+      <dc:description>下巻: 第一附録 青淵論叢, 第二附録 諸名士の渋沢子爵観</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp/winj/opac/switch-detail-iccap.do?bibid=1116393743"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/90175"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971149384847883523"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484888314886</link>
+      <description><![CDATA[<p>青淵回顧録刊行會,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：澁澤榮一述 ; 小貫修一郎編著 ; 高橋重治編纂</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,高橋, 重治,澁澤榮一述 ; 小貫修一郎編著 ; 高橋重治編纂</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484888314886</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dcndl:edition>第2版</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行會</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927.12</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB16967181</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>責任表示は上下巻の標題紙による</dc:description>
+      <dc:description>上巻: 8, 16, 58, 818p. 下巻: 18, p819-1653</dc:description>
+      <dc:description>青淵澁澤榮一子爵年譜: 上巻巻頭p1-58</dc:description>
+      <dc:description>渋沢栄一の肖像あり</dc:description>
+      <dc:description>上巻: 折り込図1枚あり</dc:description>
+      <dc:description>全2巻 定価金貮拾圓</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484888314886"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859843677721</link>
+      <description><![CDATA[<p>青淵回顧録刊行會,1928,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：澁澤榮一述 ; 小貫修一郎編著 ; 高橋重治編纂</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,高橋, 重治,澁澤榮一述 ; 小貫修一郎編著 ; 高橋重治編纂</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859843677721</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dcndl:edition>第5版</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行會</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1928</dc:date>
+      <dcterms:issued>1928.3</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB06049717</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>発売時は2冊函入り ; 函のタイトル: 澁澤青淵先生傳</dc:description>
+      <dc:description>上巻: 8, 16, 58, 818p. 下巻: 19, p819-1704</dc:description>
+      <dc:description>青淵澁澤榮一子爵年譜: 上巻巻頭p1-58</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971430859843677721"/>
+      <dc:description> 1928</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I1224583</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述,小貫修一郎 編著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,小貫, 修一郎, 1893-1958,渋沢栄一 述,小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I1224583</guid>
+      <pubDate>Thu, 16 Oct 2025 20:22:35 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>小貫, 修一郎, 1893-1958</dc:creator>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>昭和2</dcterms:issued>
+      <dc:extent>2冊 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/1224583</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1224583"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I1908667</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I1908667</guid>
+      <pubDate>Sat, 18 Oct 2025 04:27:10 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <dc:extent>2冊 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/1908667</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>コレクション : 国立国会図書館デジタルコレクション &gt; デジタル化資料 &gt; 図書</dc:description>
+      <dc:description>編著者: 小貫修一郎</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1908667"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I17111005010012658</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行委員会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：高橋 重治 著,小貫 修一郎 著</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>高橋 重治,小貫 修一郎,高橋 重治 著,小貫 修一郎 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I17111005010012658</guid>
+      <pubDate>Thu, 21 Mar 2002 09:00:00 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>高橋 重治</dc:creator>
+      <dc:creator>小貫 修一郎</dc:creator>
+      <dcndl:creatorTranscription>タカハシ シゲハル</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行委員会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcndl:price>\20(税込)</dcndl:price>
+      <dc:extent>818p ; 23cm</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010012658/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010012659/"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I44111104419427</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1928,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一（１８４０－１９３１）,小貫, 修一郎,高橋, 重治,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I44111104419427</guid>
+      <pubDate>Wed, 19 Jan 2011 12:30:24 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一（１８４０－１９３１）</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dcndl:edition>３版</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1928</dc:date>
+      <dcterms:issued>１９２８．１</dcterms:issued>
+      <dc:extent>８１８ｐ ; ２３ｃｍ</dc:extent>
+      <dc:subject>渋沢　栄一（１８４０－１９３１）</dc:subject>
+      <dc:description>図，肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104419427"/>
+      <dc:description> 1928</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I1224604</link>
+      <description><![CDATA[<p>下巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述,小貫修一郎 編著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,小貫, 修一郎, 1893-1958,渋沢栄一 述,小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I1224604</guid>
+      <pubDate>Thu, 16 Oct 2025 20:22:40 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>小貫, 修一郎, 1893-1958</dc:creator>
+      <dcndl:volume>下巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>昭和2</dcterms:issued>
+      <dc:extent>2冊 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/1224604</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1224604"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I1908684</link>
+      <description><![CDATA[<p>下巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I1908684</guid>
+      <pubDate>Sat, 18 Oct 2025 04:27:13 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>下巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <dc:extent>2冊 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/1908684</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>コレクション : 国立国会図書館デジタルコレクション &gt; デジタル化資料 &gt; 図書</dc:description>
+      <dc:description>編著者: 小貫修一郎</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1908684"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I44111104419428</link>
+      <description><![CDATA[<p>下巻,青淵回顧録刊行会,1928,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢栄一 述</li></ul>]]></description>
+      <author>渋沢, 栄一（１８４０－１９３１）,小貫, 修一郎,高橋, 重治,渋沢栄一 述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I44111104419428</guid>
+      <pubDate>Wed, 19 Jan 2011 12:30:24 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一（１８４０－１９３１）</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ, シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dcndl:volume>下巻</dcndl:volume>
+      <dcndl:edition>３版</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1928</dc:date>
+      <dcterms:issued>１９２８．１</dcterms:issued>
+      <dc:extent>１９，８１９－１６８５ｐ　図版９枚 ; ２３ｃｍ</dc:extent>
+      <dc:subject>渋沢　栄一（１８４０－１９３１）</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>図，肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104419428"/>
+      <dc:description> 1928</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I11121116393784</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1937,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：澁澤榮一 述 ; 小貫修一郎 編著</li></ul>]]></description>
+      <author>渋沢, 栄一,小貫, 修一郎,澁澤榮一 述 ; 小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I11121116393784</guid>
+      <pubDate>Wed, 8 Jan 2025 14:39:36 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>小貫, 修一郎</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>コヌキ，シュウイチロウ</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1937</dc:date>
+      <dcterms:issued>１９３７．８</dcterms:issued>
+      <dc:extent>〔１冊〕　図版 ; ２３ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:NSMARCNO">621718300</dc:identifier>
+      <dc:subject>深谷市</dc:subject>
+      <dc:description>渋沢栄一の肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp/winj/opac/switch-detail-iccap.do?bibid=1116393784"/>
+      <dc:description> 1937</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000756828</link>
+      <description><![CDATA[<p>上,下巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述,小貫修一郎 編著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,小貫, 修一郎, 1893-1958,渋沢栄一 述,小貫修一郎 編著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000756828</guid>
+      <pubDate>Fri, 13 Oct 2023 17:52:41 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>小貫, 修一郎, 1893-1958</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オヌキ, シュウイチロウ, 1893-1958</dcndl:creatorTranscription>
+      <dcndl:volume>上,下巻</dcndl:volume>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>昭和2</dcterms:issued>
+      <dc:extent>2冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000756828</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">47003090</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000756828"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000637332</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1927,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン カイコロク</li><li>責任表示：渋沢栄一 述,小貫修一郎 編著,高橋重治 編纂</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,小貫, 修一郎, 1893-1958,高橋, 重治,渋沢栄一 述,小貫修一郎 編著,高橋重治 編纂</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000637332</guid>
+      <pubDate>Thu, 7 Jan 2021 02:39:30 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>小貫, 修一郎, 1893-1958</dc:creator>
+      <dc:creator>高橋, 重治</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オヌキ, シュウイチロウ, 1893-1958</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>タカハシ, シゲハル</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dcndl:edition>第2版</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>昭和2</dcterms:issued>
+      <dc:extent>818p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000637332</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">44038687</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000637332"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1034203"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵回顧録</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I01211001000387242</link>
+      <description><![CDATA[<p>上巻,青淵回顧録刊行会,1928-03,<p><ul><li>タイトル：青淵回顧録</li><li>タイトル（読み）：セイエン　カイコロク</li><li>責任表示：渋沢　栄一／述,小貫　修一郎／編著</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢 栄一,小貫　修一郎,渋沢　栄一／述,小貫　修一郎／編著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I01211001000387242</guid>
+      <pubDate>Fri, 17 Sep 2021 08:58:39 +0900</pubDate>
+      <dc:title>青淵回顧録</dc:title>
+      <dcndl:titleTranscription>セイエン　カイコロク</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dc:creator>小貫　修一郎</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>オヌキ　シユウイチロウ</dcndl:creatorTranscription>
+      <dcndl:volume>上巻</dcndl:volume>
+      <dcndl:edition>［第５版］</dcndl:edition>
+      <dc:publisher>青淵回顧録刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1928-03</dc:date>
+      <dcterms:issued>［１９２８．３］</dcterms:issued>
+      <dcndl:price>￥１０</dcndl:price>
+      <dc:extent>８，１６，５８，８１８ｐ　図版１２枚</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000387242"/>
+      <dc:description> 1928-03</dc:description>
+    </item>
+  </channel>
+</rss>

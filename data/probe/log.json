@@ -1,0 +1,80 @@
+[
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 12622
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/?about",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 37123
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?DK570024k",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 12836
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?DK010001k",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 12836
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/features/jikkenrongo/",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 11825
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E8%AB%96%E8%AA%9E%E3%81%A8%E7%AE%97%E7%9B%A4&creator=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80&cnt=30",
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9D%92%E6%B7%B5%E7%99%BE%E8%A9%B1&creator=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80&cnt=30",
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E8%AB%96%E8%AA%9E%E8%AC%9B%E7%BE%A9&creator=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80&cnt=30",
+  "status": 200,
+  "ctype": "text/xml;charset=UTF-8",
+  "bytes": 75770
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9B%A8%E5%A4%9C%E8%AD%9A&cnt=30",
+  "status": 200,
+  "ctype": "text/xml;charset=UTF-8",
+  "bytes": 81977
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9D%92%E6%B7%B5%E5%9B%9E%E9%A1%A7%E9%8C%B2&cnt=30",
+  "status": 200,
+  "ctype": "text/xml;charset=UTF-8",
+  "bytes": 64478
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80%E8%A8%93%E8%A8%80%E9%9B%86&cnt=30",
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/",
+  "status": 200,
+  "ctype": "text/html",
+  "bytes": 4298
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/",
+  "status": 200,
+  "ctype": "text/html;charset=UTF-8",
+  "bytes": 493
+ },
+ {
+  "url": "https://www.aozora.gr.jp/index_pages/list_person_all_extended_utf8.zip",
+  "status": 200,
+  "ctype": "application/zip",
+  "bytes": 2092746
+ }
+]

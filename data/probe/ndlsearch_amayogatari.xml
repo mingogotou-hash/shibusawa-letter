@@ -1,0 +1,1034 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:openSearch="http://a9.com/-/spec/opensearchrss/1.0/" xmlns:dcndl="http://ndl.go.jp/dcndl/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+  <channel>
+    <title>雨夜譚 - 国立国会図書館サーチ OpenSearch</title>
+    <link>https://ios-v2-prod-eks-alb.ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9B%A8%E5%A4%9C%E8%AD%9A&amp;cnt=30</link>
+    <description>Search results for title=雨夜譚 cnt=30</description>
+    <language>ja</language>
+    <openSearch:totalResults>33</openSearch:totalResults>
+    <openSearch:startIndex>1</openSearch:startIndex>
+    <openSearch:itemsPerPage>30</openSearch:itemsPerPage>
+    <item>
+      <title>雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001719055</link>
+      <description><![CDATA[<p>岩波書店,1984,<p><ul><li>タイトル：雨夜譚</li><li>タイトル（読み）：アマヨガタリ</li><li>責任表示：渋沢栄一 述,長幸男 校注</li><li>シリーズ名：岩波文庫</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,長, 幸男, 1924-,渋沢栄一 述,長幸男 校注</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001719055</guid>
+      <pubDate>Thu, 2 Dec 2021 19:23:24 +0900</pubDate>
+      <dc:title>雨夜譚</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>長, 幸男, 1924-</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>チョウ, ユキオ, 1924-</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>岩波文庫</dcndl:seriesTitle>
+      <dc:publisher>岩波書店</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1984</dc:date>
+      <dcterms:issued>1984.11</dcterms:issued>
+      <dcndl:price>500円</dcndl:price>
+      <dc:extent>338p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001719055</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">85023182</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1100176642"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100664150"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101889797"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1116344282"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100298569"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100050098"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190175377"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0183523/"/>
+      <rdfs:seeAlso rdf:resource="https://opacs.pref.kyoto.lg.jp/mylimedio/search/book.do?bibid=369466"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101753558"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100335718"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001719055"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12191471"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00014791"/>
+      <dc:description> 1984</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚 : 渋沢栄一自伝</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000002430297</link>
+      <description><![CDATA[<p>岩波書店,1994,4-00-331701-7<p><ul><li>タイトル：雨夜譚 : 渋沢栄一自伝</li><li>タイトル（読み）：アマヨガタリ</li><li>責任表示：渋沢栄一 述,長幸男 校注</li><li>シリーズ名：岩波文庫</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,長, 幸男, 1924-,渋沢栄一 述,長幸男 校注</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000002430297</guid>
+      <pubDate>Thu, 26 Oct 2023 20:49:46 +0900</pubDate>
+      <dc:title>雨夜譚 : 渋沢栄一自伝</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>長, 幸男, 1924-</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>チョウ, ユキオ, 1924-</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>岩波文庫</dcndl:seriesTitle>
+      <dc:publisher>岩波書店</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1994</dc:date>
+      <dcterms:issued>1994.12</dcterms:issued>
+      <dcndl:price>670円 (税込)</dcndl:price>
+      <dc:extent>338p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">4-00-331701-7</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">4-00-331701-7</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000002430297</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">95075918</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>第5刷 (第1刷: 1984年)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000082474"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104086365"/>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100098714"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1106413393"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=633344&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp/licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000279627"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000408085"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=2179520&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=2400907"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010143457/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1000131245/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000488706"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102663177"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1002000126791"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100818102"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100063417"/>
+      <rdfs:seeAlso rdf:resource="http://opac1.library.pref.mie.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100219080"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10287124"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10566343"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000012324309"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000733459"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/114897"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100323797"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100068386"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100247161"/>
+      <rdfs:seeAlso rdf:resource="https://www2.hplibra.pref.hiroshima.jp/bib/?B11868484"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100300849"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101215996"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100007261"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.fukuoka.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100793810"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1100896632"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1006010024178"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1102101038"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000002430297"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/13226370"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/00000000000000001600"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784003317013"/>
+      <dc:description> 1994</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚 : 渋沢栄一自伝</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384861085443</link>
+      <description><![CDATA[<p>岩波書店,1984,4003317017<p><ul><li>タイトル：雨夜譚 : 渋沢栄一自伝</li><li>タイトル（読み）：アマヨガタリ : シブサワ エイイチ ジデン</li><li>責任表示：渋沢栄一述 ; 長幸男校注</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,長, 幸男,渋沢栄一述 ; 長幸男校注</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384861085443</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>雨夜譚 : 渋沢栄一自伝</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ : シブサワ エイイチ ジデン</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dc:creator>長, 幸男</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>チョウ, ユキオ</dcndl:creatorTranscription>
+      <dc:publisher>岩波書店</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1984</dc:date>
+      <dcterms:issued>1994</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:ISBN">4003317017</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN0044060X</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK30</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>第1刷にはタイトル関連情報なし</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001528002"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971149384861085443"/>
+      <dc:description> 1984</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚 : 青淵先生 : 渋沢栄一自伝</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I029802414</link>
+      <description><![CDATA[<p>土曜社,2019,978-4-907511-66-1<p><ul><li>タイトル：雨夜譚 : 青淵先生 : 渋沢栄一自伝</li><li>タイトル（読み）：アマヨガタリ : セイエン センセイ : シブサワ エイイチ ジデン</li><li>責任表示：渋沢栄一 著</li><li>シリーズ名：土曜文庫 ; 1516</li><li>シリーズ名（読み）：ドヨウ ブンコ ; 1516</li><li>NDC(10)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I029802414</guid>
+      <pubDate>Sat, 2 Dec 2023 17:03:55 +0900</pubDate>
+      <dc:title>雨夜譚 : 青淵先生 : 渋沢栄一自伝</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ : セイエン センセイ : シブサワ エイイチ ジデン</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>土曜文庫 ; 1516</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ドヨウ ブンコ ; 1516</dcndl:seriesTitleTranscription>
+      <dc:publisher>土曜社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2019</dc:date>
+      <dcterms:issued>2019.7</dcterms:issued>
+      <dcndl:price>895円</dcndl:price>
+      <dc:extent>185p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-907511-66-1</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">029802414</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">23310870</dc:identifier>
+      <dc:identifier xsi:type="dcndl:TOHANMARCNO">33959177</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK199</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">289.1</dc:subject>
+      <dc:description>底本: 青淵先生六十年史(竜門社 1900年刊)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1120218813"/>
+      <rdfs:seeAlso rdf:resource="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1120398884"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I029802414"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970867909774088242"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784907511661"/>
+      <dc:description> 2019</dc:description>
+    </item>
+    <item>
+      <title>『雨夜譚』の舞台を歩く--京都・大阪に渋沢翁の青春の面影を求めて</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000004-I10539336</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：『雨夜譚』の舞台を歩く--京都・大阪に渋沢翁の青春の面影を求めて</li><li>タイトル（読み）：アマヨガタリ ノ ブタイ オ アルク キョウト オオサカ ニ シブサワオウ ノ セイシュン ノ オモカゲ オ モトメテ</li><li>責任表示：小林 敏男</li></ul>]]></description>
+      <author>小林 敏男,小林 敏男</author>
+      <category>記事</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000004-I10539336</guid>
+      <pubDate>Wed, 13 Dec 2023 01:38:12 +0900</pubDate>
+      <dc:title>『雨夜譚』の舞台を歩く--京都・大阪に渋沢翁の青春の面影を求めて</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ ノ ブタイ オ アルク キョウト オオサカ ニ シブサワオウ ノ セイシュン ノ オモカゲ オ モトメテ</dcndl:titleTranscription>
+      <dc:creator>小林 敏男</dc:creator>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:identifier xsi:type="dcndl:NDLBibID">10539336</dc:identifier>
+      <dc:subject>渋沢栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">ZW2</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I10539336"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1522543655537557248"/>
+      <dc:description>掲載誌：青淵 / 総務G 編 730 p.36～39</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚 (あまよがたり) 余聞</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484873655566</link>
+      <description><![CDATA[<p>小学館,1998,409251039X<p><ul><li>タイトル：雨夜譚 (あまよがたり) 余聞</li><li>タイトル（読み）：アマヨガタリ ヨブン</li><li>責任表示：渋沢栄一述</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一述</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484873655566</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>雨夜譚 (あまよがたり) 余聞</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ ヨブン</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>小学館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1998</dc:date>
+      <dcterms:issued>1998</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:ISBN">409251039X</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BA37098298</dc:identifier>
+      <dc:subject>渋沢, 栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289.1</dc:subject>
+      <dc:description>渋沢栄一の足跡: p260〜262</dc:description>
+      <dc:description>解説: 石井浩</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484873655566"/>
+      <dc:description> 1998</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚余聞</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000002702003</link>
+      <description><![CDATA[<p>小学館,1998,4-09-251039-X<p><ul><li>タイトル：雨夜譚余聞</li><li>タイトル（読み）：アマヨガタリ ヨブン</li><li>責任表示：渋沢栄一 述,石井浩 解説</li><li>シリーズ名：地球人ライブラリー</li><li>シリーズ名（読み）：チキュウジン ライブラリー</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,石井, 浩, 1934-,渋沢栄一 述,石井浩 解説</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000002702003</guid>
+      <pubDate>Thu, 2 Nov 2023 17:45:08 +0900</pubDate>
+      <dc:title>雨夜譚余聞</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ ヨブン</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dc:creator>石井, 浩, 1934-</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イシイ, ヒロシ, 1934-</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>地球人ライブラリー</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>チキュウジン ライブラリー</dcndl:seriesTitleTranscription>
+      <dc:publisher>小学館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1998</dc:date>
+      <dcterms:issued>1998.8</dcterms:issued>
+      <dcndl:price>1600円</dcndl:price>
+      <dc:extent>281p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">4-09-251039-X</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">4-09-251039-X</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000002702003</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">99026704</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK128</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001001093033"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1108070799"/>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810058437"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101060625"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-kopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000212337"/>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100284591"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1102530786"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=973416&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000260578"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102555553"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100515934"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1198043864"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=1364108&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=410054"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1104110195"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1009810057332/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1103635274/"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100453453"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810048656"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101114635"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810028914"/>
+      <rdfs:seeAlso rdf:resource="http://opac1.library.pref.mie.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102899021"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/1218692/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10875711"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000689739"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000487445"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103176917"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100377538"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100464608"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810046959"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100169659"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1108040297"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100338733"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.fukuoka.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104342183"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1100322339"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810062408"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1108054772"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.miyazaki.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101093698"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1136037202"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000002702003"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/14003035"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784092510395"/>
+      <rdfs:seeAlso rdf:resource="https://okuraken-lib.opac.jp/opac/Ndl/hlist?rgtn=900012298"/>
+      <dc:description> 1998</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚(あまよがたり)</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I23211009310036146</link>
+      <description><![CDATA[<p>岩波書店,1984,<p><ul><li>タイトル：雨夜譚(あまよがたり)</li><li>タイトル（読み）：アマヨガタリ</li><li>責任表示：渋沢栄一／述,長幸男／校注</li><li>シリーズ名：岩波文庫　：　33-170-1</li><li>シリーズ名（読み）：33-70</li><li>NDC(9)：2891</li></ul>]]></description>
+      <author>渋沢栄一,長幸男,渋沢栄一／述,長幸男／校注</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I23211009310036146</guid>
+      <pubDate>Wed, 9 Apr 2025 09:50:26 +0900</pubDate>
+      <dc:title>雨夜譚(あまよがたり)</dc:title>
+      <dcndl:titleTranscription>アマヨガタリ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dc:creator>長幸男</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>チョウ ユキオ</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>岩波文庫　：　33-170-1</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>33-70</dcndl:seriesTitleTranscription>
+      <dc:publisher>岩波書店</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1984</dc:date>
+      <dcterms:issued>1984</dcterms:issued>
+      <dcndl:price>¥500</dcndl:price>
+      <dc:extent>338p</dc:extent>
+      <dc:subject>渋沢栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">2891</dc:subject>
+      <dc:description>解説:長幸男</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009310036146"/>
+      <dc:description> 1984</dc:description>
+    </item>
+    <item>
+      <title>雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000049-I000003790129</link>
+      <description><![CDATA[<p>埼玉県立浦和図書館 (手製),1984,<p><ul><li>タイトル：雨夜譚</li><li>タイトル（読み）：ウヤ モノガタリ</li><li>責任表示：渋沢栄一 著</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000049-I000003790129</guid>
+      <pubDate>Wed, 24 Feb 2021 22:34:29 +0900</pubDate>
+      <dc:title>雨夜譚</dc:title>
+      <dcndl:titleTranscription>ウヤ モノガタリ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>埼玉県立浦和図書館 (手製)</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1984</dc:date>
+      <dcterms:issued>1984</dcterms:issued>
+      <dc:extent>点字 3冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000003790129</dc:identifier>
+      <dc:identifier xsi:type="dcndl:BRNO">84000102</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://mina.ndl.go.jp/books/R100000049-I000003790129"/>
+      <dc:description> 1984</dc:description>
+    </item>
+    <item>
+      <title>おんなの花道</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I033335698</link>
+      <description><![CDATA[<p>King Records,2024,<p><ul><li>タイトル：おんなの花道</li><li>タイトル（読み）：オンナ ノ ハナミチ</li><li>責任表示：永井裕子</li></ul>]]></description>
+      <author>永井裕子</author>
+      <category>録音資料</category>
+      <category>記録メディア</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I033335698</guid>
+      <pubDate>Wed, 7 Aug 2024 20:08:41 +0900</pubDate>
+      <dc:title>おんなの花道</dc:title>
+      <dcndl:titleTranscription>オンナ ノ ハナミチ</dcndl:titleTranscription>
+      <dc:publisher>King Records</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2024</dc:date>
+      <dcterms:issued>2024.4</dcterms:issued>
+      <dcndl:price>1500円</dcndl:price>
+      <dc:extent>CD 1枚</dc:extent>
+      <dc:identifier xsi:type="dcndl:RIS502">KICM-31137</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">033335698</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">24009613</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">YMC11</dc:subject>
+      <dc:description>出版</dc:description>
+      <dc:description>所要時間: 28分23秒</dc:description>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I033335698"/>
+      <dc:description> 2024</dc:description>
+    </item>
+    <item>
+      <title>北の旅路・五右衛門の恋・雨夜譚-渋沢栄一伝</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I029807814</link>
+      <description><![CDATA[<p>King Record,2019,<p><ul><li>タイトル：北の旅路・五右衛門の恋・雨夜譚-渋沢栄一伝</li><li>タイトル（読み）：キタ ノ タビジ ゴエモン ノ コイ アマヨガタリ シブサワ エイイチ デン</li><li>責任表示：永井裕子</li></ul>]]></description>
+      <author>永井裕子</author>
+      <category>録音資料</category>
+      <category>記録メディア</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I029807814</guid>
+      <pubDate>Tue, 3 Dec 2019 19:36:04 +0900</pubDate>
+      <dc:title>北の旅路・五右衛門の恋・雨夜譚-渋沢栄一伝</dc:title>
+      <dcndl:titleTranscription>キタ ノ タビジ ゴエモン ノ コイ アマヨガタリ シブサワ エイイチ デン</dcndl:titleTranscription>
+      <dc:publisher>King Record</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2019</dc:date>
+      <dcterms:issued>2019.9</dcterms:issued>
+      <dcndl:price>1364円</dcndl:price>
+      <dc:extent>録音ディスク 1枚 (32分)</dc:extent>
+      <dc:identifier xsi:type="dcndl:RIS502">KICM-30944</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">029807814</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">23301558</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">YMC11</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I029807814"/>
+      <dc:description> 2019</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000062-I000031832</link>
+      <description><![CDATA[<p>蔦屋,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚</li><li>タイトル（読み）：くろくもたろう…</li><li>責任表示：渓斎英泉画</li></ul>]]></description>
+      <author>渓斎英泉画,渓斎英泉画</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000062-I000031832</guid>
+      <pubDate>Thu, 2 Feb 2017 09:00:00 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚</dc:title>
+      <dcndl:titleTranscription>くろくもたろう…</dcndl:titleTranscription>
+      <dc:creator>渓斎英泉画</dc:creator>
+      <dcndl:creatorTranscription>けいさいえいせん</dcndl:creatorTranscription>
+      <dc:publisher>蔦屋</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <rdfs:seeAlso rdf:resource="https://da.library.pref.osaka.jp/"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎 弐編6巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484841462023</link>
+      <description><![CDATA[<p>[蔦屋吉蔵],1829,<p><ul><li>タイトル：黒雲太郎 弐編6巻</li><li>タイトル（読み）：クロクモ タロウ</li><li>責任表示：乾坤坊良齋作 ; 市川團十郎校合 ; 渓斎英泉画</li></ul>]]></description>
+      <author>乾坤坊, 良斎,市川, 団十郎 (7世),池田, 英泉,乾坤坊良齋作 ; 市川團十郎校合 ; 渓斎英泉画</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970023484841462023</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>黒雲太郎 弐編6巻</dc:title>
+      <dcndl:titleTranscription>クロクモ タロウ</dcndl:titleTranscription>
+      <dc:creator>乾坤坊, 良斎</dc:creator>
+      <dc:creator>市川, 団十郎 (7世)</dc:creator>
+      <dc:creator>池田, 英泉</dc:creator>
+      <dcndl:creatorTranscription>ケンコウボウ, リョウサイ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イチカワ, ダンジュウロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イケダ, エイセン</dcndl:creatorTranscription>
+      <dc:publisher>[蔦屋吉蔵]</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1829</dc:date>
+      <dcterms:issued>[文政12 (1829)]</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB21479223</dc:identifier>
+      <dc:description>和漢古書につき記述対象資料毎に書誌レコード作成</dc:description>
+      <dc:description>書名は見返しによる</dc:description>
+      <dc:description>摺付表紙の書名: 黒雲太郎あま夜物語</dc:description>
+      <dc:description>版心の書名: 黒くも</dc:description>
+      <dc:description>帙の背の書名: 黒雲太郎雨夜譚</dc:description>
+      <dc:description>見返しに「丑の春新板 紅英堂蔦吉板」とあり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484841462023"/>
+      <dc:description> 1829</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000050-I000061019</link>
+      <description><![CDATA[<p>前,後編 /,紅榮堂,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚</li><li>責任表示：乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</li></ul>]]></description>
+      <author>乾坤坊 良齋,池田 英泉,市川 団十郎 7世,乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000050-I000061019</guid>
+      <pubDate>Thu, 26 Aug 2021 09:00:00 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚</dc:title>
+      <dc:creator>乾坤坊 良齋</dc:creator>
+      <dc:creator>池田 英泉</dc:creator>
+      <dc:creator>市川 団十郎 7世</dc:creator>
+      <dcndl:volume>前,後編 /</dcndl:volume>
+      <dc:publisher>紅榮堂</dc:publisher>
+      <dcndl:publicationPlace>ja</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11[1828]</dcterms:issued>
+      <dc:extent>1冊(合2冊) ;19cm</dc:extent>
+      <dc:description>合巻本集</dc:description>
+      <dc:description>合巻</dc:description>
+      <dc:description>書名は表紙による 版心書名:雨夜譚</dc:description>
+      <dc:description>和装</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.wul.waseda.ac.jp/kotenseki/html/he13/he13_02378_0378/"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000050-I000095721</link>
+      <description><![CDATA[<p>前,後編 /,紅英堂,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚</li><li>責任表示：乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</li></ul>]]></description>
+      <author>乾坤坊 良齋,池田 英泉,市川 団十郎 7世,乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000050-I000095721</guid>
+      <pubDate>Thu, 26 Aug 2021 09:00:00 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚</dc:title>
+      <dc:creator>乾坤坊 良齋</dc:creator>
+      <dc:creator>池田 英泉</dc:creator>
+      <dc:creator>市川 団十郎 7世</dc:creator>
+      <dcndl:volume>前,後編 /</dcndl:volume>
+      <dc:publisher>紅英堂</dc:publisher>
+      <dcndl:publicationPlace>ja</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11[1828]</dcterms:issued>
+      <dc:extent>2冊 ;18cm</dc:extent>
+      <dc:description>合巻</dc:description>
+      <dc:description>書名は表紙による 版心書名:雨夜譚</dc:description>
+      <dc:description>和装</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.wul.waseda.ac.jp/kotenseki/html/he13/he13_03862/"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000050-I000043005</link>
+      <description><![CDATA[<p>初編 /,紅榮堂,1818,<p><ul><li>タイトル：黒雲太郎雨夜譚</li><li>責任表示：乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</li></ul>]]></description>
+      <author>乾坤坊 良齋,池田 英泉,市川 団十郎 7世,乾坤坊良齋 作,溪齋英泉 画,市川三升 校合</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000050-I000043005</guid>
+      <pubDate>Thu, 26 Aug 2021 09:00:00 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚</dc:title>
+      <dc:creator>乾坤坊 良齋</dc:creator>
+      <dc:creator>池田 英泉</dc:creator>
+      <dc:creator>市川 団十郎 7世</dc:creator>
+      <dcndl:volume>初編 /</dcndl:volume>
+      <dc:publisher>紅榮堂</dc:publisher>
+      <dcndl:publicationPlace>ja</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1818</dc:date>
+      <dcterms:issued>[文政年間]</dcterms:issued>
+      <dc:extent>1冊(合2冊) ;18cm</dc:extent>
+      <dc:description>合巻本集二</dc:description>
+      <dc:description>合巻</dc:description>
+      <dc:description>書名は見返しによる 外題:黒雲太良雨夜譚 版心書名:雨夜譚</dc:description>
+      <dc:description>和装</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.wul.waseda.ac.jp/kotenseki/html/he13/he13_02483_0020/"/>
+      <dc:description> 1818</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚 2編12巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000007283891</link>
+      <description><![CDATA[<p>蔦屋吉蔵,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚 2編12巻</li><li>タイトル（読み）：クロクモ タロウ アマヨ モノガタリ</li><li>責任表示：乾坤坊良斎 作,市川三升 校,渓斎英泉 画</li></ul>]]></description>
+      <author>乾坤坊, 良斎, 文政頃,市川, 団十郎 7世, 1791-1859,渓斎, 英泉, 1791-1848,乾坤坊良斎 作,市川三升 校,渓斎英泉 画</author>
+      <category>和古書・漢籍</category>
+      <category>マイクロ</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000007283891</guid>
+      <pubDate>Wed, 15 Jul 2026 19:14:37 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚 2編12巻</dc:title>
+      <dcndl:titleTranscription>クロクモ タロウ アマヨ モノガタリ</dcndl:titleTranscription>
+      <dc:creator>乾坤坊, 良斎, 文政頃</dc:creator>
+      <dc:creator>市川, 団十郎 7世, 1791-1859</dc:creator>
+      <dc:creator>渓斎, 英泉, 1791-1848</dc:creator>
+      <dcndl:creatorTranscription>ケンコンボウ, リョウサイ, ブンセイ ゴロ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イチカワ, ダンジュウロウ 7セイ, 1791-1859</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>ケイサイ, エイセン, 1791-1848</dcndl:creatorTranscription>
+      <dc:publisher>蔦屋吉蔵</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11-12 [1828-1829]</dcterms:issued>
+      <dc:extent>4冊 (合2冊)</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000007283891</dc:identifier>
+      <dc:subject>合巻</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000007283891"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/10303999"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚 2編12巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909816145702</link>
+      <description><![CDATA[<p>紅英堂蔦屋吉藏,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚 2編12巻</li><li>タイトル（読み）：クロクモ タロウ アマヨ モノガタリ</li><li>責任表示：乾坤坊良齋作 ; 市川三升校合 ; 渓斎英泉画</li></ul>]]></description>
+      <author>乾坤坊, 良斎,市川, 団十郎 (7代目),池田, 英泉,乾坤坊良齋作 ; 市川三升校合 ; 渓斎英泉画</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909816145702</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚 2編12巻</dc:title>
+      <dcndl:titleTranscription>クロクモ タロウ アマヨ モノガタリ</dcndl:titleTranscription>
+      <dc:creator>乾坤坊, 良斎</dc:creator>
+      <dc:creator>市川, 団十郎 (7代目)</dc:creator>
+      <dc:creator>池田, 英泉</dc:creator>
+      <dcndl:creatorTranscription>ケンコウボウ, リョウサイ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イチカワ, ダンジュウロウ</dcndl:creatorTranscription>
+      <dcndl:creatorTranscription>イケダ, エイセン</dcndl:creatorTranscription>
+      <dc:publisher>紅英堂蔦屋吉藏</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11 [1828] - 文政12 [1829]</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB05132699</dc:identifier>
+      <dc:description>和漢古書につき記述対象資料毎に書誌レコード作成</dc:description>
+      <dc:description>本タイトルは[初編]の外題より</dc:description>
+      <dc:description>2編の外題: 黒雲太郎あま夜物語</dc:description>
+      <dc:description>見返しの書名: [初編]前: 黒雲太郎雨夜譚, 2編[後]: 黒雲太郎</dc:description>
+      <dc:description>版心の書名: 雨夜譚, 黒くも</dc:description>
+      <dc:description>[初編]前編表紙ほかの責任表示: 市川團十太校合</dc:description>
+      <dc:description>出版者は各編の蔵版目録より</dc:description>
+      <dc:description>紅英堂蔦屋吉藏の蔵版目録: [初編]後: 「文政十一年戊子」, 2編[後]: 「文政拾弐稔己丑」</dc:description>
+      <dc:description>表紙および見返しによる年紀: [初編]: 文政11戊子 (1828), 2編: 文政12己丑 (1829)</dc:description>
+      <dc:description>乾坤坊良齋の自序: [初編]: 「子春新版」, 2編: 「文政十二丑年孟陽」</dc:description>
+      <dc:description>合巻 (各編前: 15丁, 後: 16-30丁). 2編[後]: 17丁目欠, 26丁目欠 (実丁数: 13丁)</dc:description>
+      <dc:description>表紙は摺付表紙</dc:description>
+      <dc:description>印記: 「小自在」(朱印)</dc:description>
+      <dc:description>帙入</dc:description>
+      <dc:description>汚損あり, 2編に破損, 疲れあり. 表紙に褪色あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970867909816145702"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚 2編12巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I10303500</link>
+      <description><![CDATA[<p>初編,蔦屋吉蔵,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚 2編12巻</li><li>タイトル（読み）：クロクモ タロウ アマヨ モノガタリ</li><li>責任表示：乾坤坊良斎 作,市川三升 校,渓斎英泉 画</li></ul>]]></description>
+      <author>乾坤坊, 良斎, 文政頃,市川, 団十郎 7世, 1791-1859,渓斎, 英泉, 1791-1848,乾坤坊良斎 作,市川三升 校,渓斎英泉 画</author>
+      <category>和古書・漢籍</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I10303500</guid>
+      <pubDate>Tue, 1 Sep 2026 19:28:04 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚 2編12巻</dc:title>
+      <dcndl:titleTranscription>クロクモ タロウ アマヨ モノガタリ</dcndl:titleTranscription>
+      <dc:creator>乾坤坊, 良斎, 文政頃</dc:creator>
+      <dc:creator>市川, 団十郎 7世, 1791-1859</dc:creator>
+      <dc:creator>渓斎, 英泉, 1791-1848</dc:creator>
+      <dcndl:volume>初編</dcndl:volume>
+      <dc:publisher>蔦屋吉蔵</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11-12 [1828-1829]</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/10303500</dc:identifier>
+      <dc:subject>合巻</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>装丁 : 和装</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/10303500"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>黒雲太郎雨夜譚 2編12巻</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I10303501</link>
+      <description><![CDATA[<p>弐編,蔦屋吉蔵,1828,<p><ul><li>タイトル：黒雲太郎雨夜譚 2編12巻</li><li>タイトル（読み）：クロクモ タロウ アマヨ モノガタリ</li><li>責任表示：乾坤坊良斎 作,市川三升 校,渓斎英泉 画</li></ul>]]></description>
+      <author>乾坤坊, 良斎, 文政頃,市川, 団十郎 7世, 1791-1859,渓斎, 英泉, 1791-1848,乾坤坊良斎 作,市川三升 校,渓斎英泉 画</author>
+      <category>和古書・漢籍</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I10303501</guid>
+      <pubDate>Tue, 1 Sep 2026 19:46:30 +0900</pubDate>
+      <dc:title>黒雲太郎雨夜譚 2編12巻</dc:title>
+      <dcndl:titleTranscription>クロクモ タロウ アマヨ モノガタリ</dcndl:titleTranscription>
+      <dc:creator>乾坤坊, 良斎, 文政頃</dc:creator>
+      <dc:creator>市川, 団十郎 7世, 1791-1859</dc:creator>
+      <dc:creator>渓斎, 英泉, 1791-1848</dc:creator>
+      <dcndl:volume>弐編</dcndl:volume>
+      <dc:publisher>蔦屋吉蔵</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1828</dc:date>
+      <dcterms:issued>文政11-12 [1828-1829]</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/10303501</dc:identifier>
+      <dc:subject>合巻</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>装丁 : 和装</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/10303501"/>
+      <dc:description> 1828</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一 : 雨夜譚/渋沢栄一自叙伝(抄)</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000002655816</link>
+      <description><![CDATA[<p>日本図書センター,1997,4-8205-4284-2<p><ul><li>タイトル：渋沢栄一 : 雨夜譚/渋沢栄一自叙伝(抄)</li><li>タイトル（読み）：シブサワ エイイチ : アマヨガタリ シブサワ エイイチ ジジョデン ショウ</li><li>責任表示：渋沢栄一 著</li><li>シリーズ名：人間の記録 ; 41</li><li>シリーズ名（読み）：ニンゲン ノ キロク</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000002655816</guid>
+      <pubDate>Thu, 2 Nov 2023 17:22:54 +0900</pubDate>
+      <dc:title>渋沢栄一 : 雨夜譚/渋沢栄一自叙伝(抄)</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ : アマヨガタリ シブサワ エイイチ ジジョデン ショウ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>人間の記録 ; 41</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ニンゲン ノ キロク</dcndl:seriesTitleTranscription>
+      <dc:publisher>日本図書センター</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1997</dc:date>
+      <dcterms:issued>1997.12</dcterms:issued>
+      <dcndl:price>1800円</dcndl:price>
+      <dc:extent>367p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">4-8205-4284-2</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">4-8205-4284-2</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000002655816</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">98065504</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK128</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:description>肖像あり</dc:description>
+      <dc:description>年譜あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.sapporo.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001001049783"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1108008373"/>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009810001097"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100938404"/>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100793225"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=946007&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001328228"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102482868"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=481665"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100444795"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009710074975"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101389125"/>
+      <rdfs:seeAlso rdf:resource="http://opac1.library.pref.mie.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101377216"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/1167204/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10832505"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000648003"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000450061"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102361368"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/180238"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100512171"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009710075347"/>
+      <rdfs:seeAlso rdf:resource="https://www2.hplibra.pref.hiroshima.jp/bib/?B11173378"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1100150267"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100034083"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1104294015"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.fukuoka.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104263431"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1107088952"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.miyazaki.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100939200"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1135061741"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000002655816"/>
+      <rdfs:seeAlso rdf:resource="https://library.sapie.or.jp/cgi-bin/CN1MN1?S00101=J00DTL04&amp;S00222=1079800"/>
+      <rdfs:seeAlso rdf:resource="https://library.sapie.or.jp/cgi-bin/CN1MN1?S00101=J00DTL04&amp;S00222=1079801"/>
+      <rdfs:seeAlso rdf:resource="https://library.sapie.or.jp/cgi-bin/CN1MN1?S00101=J00DTL04&amp;S00222=1230355"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/14003049"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971712334707206176"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784820542841"/>
+      <dc:description> 1997</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I030617751</link>
+      <description><![CDATA[<p>KADOKAWA,2020,978-4-04-109941-4<p><ul><li>タイトル：渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</li><li>タイトル（読み）：シブサワ エイイチ ジデン : アマヨガタリ セイエン カイコロク ショウ</li><li>責任表示：渋沢栄一 [著]</li><li>シリーズ名：角川ソフィア文庫 ; G104-3</li><li>シリーズ名（読み）：カドカワ ソフィア ブンコ ; G-104-3</li><li>NDC(10)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I030617751</guid>
+      <pubDate>Sat, 2 Dec 2023 17:52:29 +0900</pubDate>
+      <dc:title>渋沢栄一自伝 : 雨夜譚・青淵回顧録〈抄〉</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ジデン : アマヨガタリ セイエン カイコロク ショウ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>角川ソフィア文庫 ; G104-3</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>カドカワ ソフィア ブンコ ; G-104-3</dcndl:seriesTitleTranscription>
+      <dc:publisher>KADOKAWA</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2020</dc:date>
+      <dcterms:issued>2020.9</dcterms:issued>
+      <dcndl:price>1000円</dcndl:price>
+      <dc:extent>437p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-04-109941-4</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">030617751</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">23448405</dc:identifier>
+      <dc:identifier xsi:type="dcndl:TOHANMARCNO">34112926</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK199</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">289.1</dc:subject>
+      <dc:description>底本: 「渋沢栄一伝記資料 別巻第5」(渋沢青淵記念財団竜門社 1968年刊)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1003000559297"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=3039913&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1113815038"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3427991&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1000001349339/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1000109011/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1006000501434"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/4744837/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B13850619"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007001062451"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009812433191"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.city.hiroshima.jp/winj/opac/switch-detail-iccap.do?bibid=1110452018"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/1001762406/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1130248557"/>
+      <rdfs:seeAlso rdf:resource="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1120494672"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1102312390"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000002881992"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1110272424"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I030617751"/>
+      <rdfs:seeAlso rdf:resource="https://library.sapie.or.jp/cgi-bin/CN1MN1?S00101=J00DTL04&amp;S00222=4302814"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971993809766199852"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/04109941A09689800000"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784041099414"/>
+      <dc:description> 2020</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一自伝 : 渋沢栄一の『雨夜譚』を「生の言葉」で読む。</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I031411662</link>
+      <description><![CDATA[<p>興陽館,2021,978-4-87723-274-0<p><ul><li>タイトル：渋沢栄一自伝 : 渋沢栄一の『雨夜譚』を「生の言葉」で読む。</li><li>タイトル（読み）：シブサワ エイイチ ジデン : シブサワ エイイチ ノ アマヨガタリ オ ナマ ノ コトバ デ ヨム</li><li>責任表示：渋沢栄一 著</li><li>NDC(10)：289.1</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I031411662</guid>
+      <pubDate>Wed, 26 May 2021 00:05:50 +0900</pubDate>
+      <dc:title>渋沢栄一自伝 : 渋沢栄一の『雨夜譚』を「生の言葉」で読む。</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ジデン : シブサワ エイイチ ノ アマヨガタリ オ ナマ ノ コトバ デ ヨム</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dc:publisher>興陽館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2021</dc:date>
+      <dcterms:issued>2021.5</dcterms:issued>
+      <dcndl:price>1000円</dcndl:price>
+      <dc:extent>248p</dc:extent>
+      <dc:identifier xsi:type="dcndl:ISBN">978-4-87723-274-0</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">031411662</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">23528079</dc:identifier>
+      <dc:identifier xsi:type="dcndl:TOHANMARCNO">34201622</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK199</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC10">289.1</dc:subject>
+      <dc:description>出版</dc:description>
+      <dc:description>文献あり 年譜あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1102299388"/>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009920848595"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp/winj/opac/switch-detail-iccap.do?bibid=1198205764"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=3498840&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1190678202"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000015031714"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1120405934"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1130538146"/>
+      <rdfs:seeAlso rdf:resource="https://opac.libnet.pref.okayama.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009812491048"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1110612265"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1130302087"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I031411662"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971712334789999402"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/877232740021060098XX"/>
+      <rdfs:seeAlso rdf:resource="https://www.books.or.jp/book-details/9784877232740"/>
+      <dc:description> 2021</dc:description>
+    </item>
+    <item>
+      <title>続帝国文庫</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000527952</link>
+      <description><![CDATA[<p>第48-50編,博文館,1903,<p><ul><li>タイトル：続帝国文庫</li><li>タイトル（読み）：ゾク テイコク ブンコ</li></ul>]]></description>
+      <author/>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000527952</guid>
+      <pubDate>Thu, 19 Feb 2004 00:02:33 +0900</pubDate>
+      <dc:title>続帝国文庫</dc:title>
+      <dcndl:titleTranscription>ゾク テイコク ブンコ</dcndl:titleTranscription>
+      <dcndl:volume>第48-50編</dcndl:volume>
+      <dc:publisher>博文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1903</dc:date>
+      <dcterms:issued>明36-45</dcterms:issued>
+      <dc:extent>3冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000527952</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">41000270</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">910</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000527952"/>
+      <dc:description> 1903</dc:description>
+    </item>
+    <item>
+      <title>続帝国文庫</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I11557512</link>
+      <description><![CDATA[<p>名家短編傑作集,博文館,1903,<p><ul><li>タイトル：続帝国文庫</li><li>タイトル（読み）：ゾク テイコク ブンコ</li></ul>]]></description>
+      <author/>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I11557512</guid>
+      <pubDate>Wed, 5 Nov 2025 00:32:49 +0900</pubDate>
+      <dc:title>続帝国文庫</dc:title>
+      <dcndl:titleTranscription>ゾク テイコク ブンコ</dcndl:titleTranscription>
+      <dcndl:volume>名家短編傑作集</dcndl:volume>
+      <dc:publisher>博文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1903</dc:date>
+      <dcterms:issued>明36-45</dcterms:issued>
+      <dc:extent>3冊 ; 20cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/11557512</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">910</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>コレクション : 国立国会図書館デジタルコレクション &gt; デジタル化資料 &gt; 図書</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/11557512"/>
+      <dc:description> 1903</dc:description>
+    </item>
+    <item>
+      <title>ドキュメント日本人</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001206640</link>
+      <description><![CDATA[<p>第4 (支配者とその影),学芸書林,1969,<p><ul><li>タイトル：ドキュメント日本人</li><li>タイトル（読み）：ドキュメント ニホンジン</li></ul>]]></description>
+      <author/>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001206640</guid>
+      <pubDate>Sat, 21 Oct 2023 17:11:08 +0900</pubDate>
+      <dc:title>ドキュメント日本人</dc:title>
+      <dcndl:titleTranscription>ドキュメント ニホンジン</dcndl:titleTranscription>
+      <dcndl:volume>第4 (支配者とその影)</dcndl:volume>
+      <dc:publisher>学芸書林</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1969</dc:date>
+      <dcterms:issued>1969</dcterms:issued>
+      <dcndl:price>680円</dcndl:price>
+      <dc:extent>317p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001206640</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">72011127</dc:identifier>
+      <dc:subject>日本--伝記</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">281.08</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK13</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100617608"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100117983"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190135699"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001206640"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/2974490"/>
+      <dc:description> 1969</dc:description>
+    </item>
+    <item>
+      <title>日本人の自伝 １ : 福翁自伝 雨夜譚 鴻爪痕</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000094-I1078359</link>
+      <description><![CDATA[<p>平凡社,1981-04-10,<p><ul><li>タイトル：日本人の自伝 １ : 福翁自伝 雨夜譚 鴻爪痕</li><li>タイトル（読み）：ニホンジンノジデン イチ</li><li>責任表示：福沢諭吉 渋沢栄一 前島密 : フクザワユキチ シブサワエイイチ マエジマヒソカ</li></ul>]]></description>
+      <author>福沢諭吉 渋沢栄一 前島密 : フクザワユキチ シブサワエイイチ マエジマヒソカ</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000094-I1078359</guid>
+      <pubDate>Fri, 29 May 2026 18:19:29 +0900</pubDate>
+      <dc:title>日本人の自伝 １ : 福翁自伝 雨夜譚 鴻爪痕</dc:title>
+      <dcndl:titleTranscription>ニホンジンノジデン イチ</dcndl:titleTranscription>
+      <dc:publisher>平凡社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1981-04-10</dc:date>
+      <dcterms:issued>1981-04-10（19810410）</dcterms:issued>
+      <dc:subject>その他</dc:subject>
+      <dc:description>本</dc:description>
+      <dc:description>図書</dc:description>
+      <dc:description>216その他－図書－図書</dc:description>
+      <rdfs:seeAlso rdf:resource="https://adeac.jp/akita-pref/catalog/30-ref-C-7627"/>
+      <dc:description> 1981-04-10</dc:description>
+    </item>
+    <item>
+      <title>日本人の自伝</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001498856</link>
+      <description><![CDATA[<p>1 (福沢諭吉.渋沢栄一.前島密),平凡社,1981,<p><ul><li>タイトル：日本人の自伝</li><li>タイトル（読み）：ニホンジン ノ ジデン</li></ul>]]></description>
+      <author/>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001498856</guid>
+      <pubDate>Sat, 21 Oct 2023 18:34:48 +0900</pubDate>
+      <dc:title>日本人の自伝</dc:title>
+      <dcndl:titleTranscription>ニホンジン ノ ジデン</dcndl:titleTranscription>
+      <dcndl:volume>1 (福沢諭吉.渋沢栄一.前島密)</dcndl:volume>
+      <dc:publisher>平凡社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1981</dc:date>
+      <dcterms:issued>1981.4</dcterms:issued>
+      <dcndl:price>2800円</dcndl:price>
+      <dc:extent>430p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001498856</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">81023166</dc:identifier>
+      <dc:subject>日本--伝記</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">GK13</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">281.08</dc:subject>
+      <dc:description>福沢諭吉ほかの肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.plib.pref.aomori.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100036617"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100583953"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100104872"/>
+      <rdfs:seeAlso rdf:resource="https://www.klnet.pref.kanagawa.jp/winj/opac/switch-detail-iccap.do?bibid=1100021152"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190086087"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1100013351"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1103021404/"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1103035298"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001498856"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12256768"/>
+      <dc:description> 1981</dc:description>
+    </item>
+    <item>
+      <title>名家短篇傑作集</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000908590</link>
+      <description><![CDATA[<p>博文館,1903,<p><ul><li>タイトル：名家短篇傑作集</li><li>タイトル（読み）：メイカ タンペン ケッサクシュウ</li><li>責任表示：幸堂得知 編校訂</li><li>シリーズ名：続帝国文庫 ; 第48編</li><li>シリーズ名（読み）：ゾク テイコク ブンコ ; 48</li></ul>]]></description>
+      <author>幸堂, 得知, 1843-1913,幸堂得知 編校訂</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000908590</guid>
+      <pubDate>Sat, 30 Nov 2019 01:34:25 +0900</pubDate>
+      <dc:title>名家短篇傑作集</dc:title>
+      <dcndl:titleTranscription>メイカ タンペン ケッサクシュウ</dcndl:titleTranscription>
+      <dc:creator>幸堂, 得知, 1843-1913</dc:creator>
+      <dcndl:creatorTranscription>コウドウ, トクチ, 1843-1913</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>続帝国文庫 ; 第48編</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ゾク テイコク ブンコ ; 48</dcndl:seriesTitleTranscription>
+      <dc:publisher>博文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1903</dc:date>
+      <dcterms:issued>1903</dcterms:issued>
+      <dc:extent>1036p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000908590</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">53012656</dc:identifier>
+      <dc:subject>日本小説--小説集</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">913.5</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-kopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000787162"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100885183"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190509301"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103015866"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010285376/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10134490"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10200728"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/378803"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/9410044512/"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100149436"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.fukuoka.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1104110401"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104366173"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1132117377"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000908590"/>
+      <rdfs:seeAlso rdf:resource="https://lib-finder.net/sanko/"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970023484877591963"/>
+      <dc:description> 1903</dc:description>
+    </item>
+    <item>
+      <title>雪國ひとり</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I026008590</link>
+      <description><![CDATA[<p>King Record,2015,<p><ul><li>タイトル：雪國ひとり</li><li>タイトル（読み）：ユキグニ ヒトリ</li><li>責任表示：永井裕子</li></ul>]]></description>
+      <author>永井裕子</author>
+      <category>録音資料</category>
+      <category>記録メディア</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I026008590</guid>
+      <pubDate>Sat, 14 Sep 2024 06:06:40 +0900</pubDate>
+      <dc:title>雪國ひとり</dc:title>
+      <dcndl:titleTranscription>ユキグニ ヒトリ</dcndl:titleTranscription>
+      <dc:publisher>King Record</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2015</dc:date>
+      <dcterms:issued>2015.2</dcterms:issued>
+      <dcndl:price>1204円</dcndl:price>
+      <dc:extent>録音ディスク 1枚 (28分)</dc:extent>
+      <dc:identifier xsi:type="dcndl:RIS502">KICM-30637</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NDLBibID">026008590</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">22548927</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">YMC11</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I026008590"/>
+      <dc:description> 2015</dc:description>
+    </item>
+  </channel>
+</rss>
