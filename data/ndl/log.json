@@ -1,0 +1,449 @@
+[
+ {
+  "search": "論語と算盤",
+  "status": 200
+ },
+ {
+  "search": "渋沢栄一訓言集",
+  "status": 200
+ },
+ {
+  "search": "雨夜譚",
+  "status": 200
+ },
+ {
+  "name": "論語講義_乾_1925",
+  "pid": "970987",
+  "item_status": 200,
+  "rights": "pdm",
+  "permission": "internet",
+  "meta": {
+   "0311Dtct": [
+    "ロンゴ コウギ"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 著"
+   ],
+   "0058Dod": [
+    "大正14"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0321Dtct": [
+    "00010"
+   ],
+   "0007Dtct": [
+    "乾"
+   ],
+   "0020Dtct": [
+    "二松学舎出版部"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "ニショウ ガクシャ シュッパンブ"
+   ],
+   "0001Dtct": [
+    "論語講義"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ"
+   ]
+  },
+  "fulltextPath": "contents/970987/1a7b1efb-27f0-4dc7-977f-7aebd2769f7b/extra/fulltext.json",
+  "tries": [
+   [
+    "https://dl.ndl.go.jp/contents/970987/1a7b1efb-27f0-4dc7-977f-7aebd2769f7b/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/contents/970987/1a7b1efb-27f0-4dc7-977f-7aebd2769f7b/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/fulltext/970987",
+    null,
+    28
+   ]
+  ]
+ },
+ {
+  "name": "論語講義_坤_1925",
+  "pid": "970988",
+  "item_status": 200,
+  "rights": "pdm",
+  "permission": "internet",
+  "meta": {
+   "0311Dtct": [
+    "ロンゴ コウギ"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 著"
+   ],
+   "0058Dod": [
+    "大正14"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0321Dtct": [
+    "00020"
+   ],
+   "0007Dtct": [
+    "坤"
+   ],
+   "0020Dtct": [
+    "二松学舎出版部"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "ニショウ ガクシャ シュッパンブ"
+   ],
+   "0001Dtct": [
+    "論語講義"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ"
+   ]
+  },
+  "fulltextPath": "contents/970988/6d2b19ff-b5c3-4531-9ac0-1a130b6e15f1/extra/fulltext.json",
+  "tries": [
+   [
+    "https://dl.ndl.go.jp/contents/970988/6d2b19ff-b5c3-4531-9ac0-1a130b6e15f1/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/contents/970988/6d2b19ff-b5c3-4531-9ac0-1a130b6e15f1/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/fulltext/970988",
+    null,
+    28
+   ]
+  ]
+ },
+ {
+  "name": "青淵百話_乾_1912",
+  "pid": "781539",
+  "item_status": 200,
+  "rights": "pdm",
+  "permission": "internet",
+  "meta": {
+   "0311Dtct": [
+    "セイエン ヒャクワ"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 著"
+   ],
+   "0058Dod": [
+    "明45.6"
+   ],
+   "0030Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0321Dtct": [
+    "00001"
+   ],
+   "0007Dtct": [
+    "乾"
+   ],
+   "0020Dtct": [
+    "同文館"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "ドウブンカン"
+   ],
+   "0040Dtct": [
+    "附録: 渋沢青淵先生小伝 (大沢正道)"
+   ],
+   "0001Dtct": [
+    "青淵百話"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ"
+   ]
+  },
+  "fulltextPath": "contents/781539/76439fb1-9fbd-42c4-8b3d-b3605288056b/extra/fulltext.json",
+  "tries": [
+   [
+    "https://dl.ndl.go.jp/contents/781539/76439fb1-9fbd-42c4-8b3d-b3605288056b/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/contents/781539/76439fb1-9fbd-42c4-8b3d-b3605288056b/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/fulltext/781539",
+    null,
+    28
+   ]
+  ]
+ },
+ {
+  "name": "青淵百話_坤_1912",
+  "pid": "781540",
+  "item_status": 200,
+  "rights": "pdm",
+  "permission": "internet",
+  "meta": {
+   "0311Dtct": [
+    "セイエン ヒャクワ"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 著"
+   ],
+   "0058Dod": [
+    "明45.6"
+   ],
+   "0030Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0321Dtct": [
+    "00002"
+   ],
+   "0007Dtct": [
+    "坤"
+   ],
+   "0020Dtct": [
+    "同文館"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "ドウブンカン"
+   ],
+   "0040Dtct": [
+    "附録: 渋沢青淵先生小伝 (大沢正道)"
+   ],
+   "0001Dtct": [
+    "青淵百話"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ"
+   ]
+  },
+  "fulltextPath": "contents/781540/98ad0a9e-aa2e-40e5-be80-0829c7f8dd82/extra/fulltext.json",
+  "tries": [
+   [
+    "https://dl.ndl.go.jp/contents/781540/98ad0a9e-aa2e-40e5-be80-0829c7f8dd82/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/contents/781540/98ad0a9e-aa2e-40e5-be80-0829c7f8dd82/extra/fulltext.json",
+    null,
+    28
+   ],
+   [
+    "https://dl.ndl.go.jp/api/fulltext/781540",
+    null,
+    28
+   ]
+  ]
+ },
+ {
+  "name": "青淵回顧録_1927_a",
+  "pid": "1034825",
+  "item_status": 200,
+  "rights": null,
+  "permission": "ooc",
+  "meta": {
+   "0311Dtct": [
+    "セイエン カイコロク"
+   ],
+   "0020Dtct": [
+    "青淵回顧録刊行会"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 述",
+    "小貫修一郎 編著",
+    "高橋重治 編纂"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0058Dod": [
+    "昭和2"
+   ],
+   "0331Dtct": [
+    "セイエン カイコロク カンコウカイ"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931",
+    "小貫, 修一郎, 1893-1958",
+    "高橋, 重治"
+   ],
+   "0001Dtct": [
+    "青淵回顧録"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ",
+    "オヌキ, シュウイチロウ",
+    "タカハシ, シゲハル"
+   ]
+  },
+  "skipped": "not public-domain/internet"
+ },
+ {
+  "name": "青淵回顧録_1927_b",
+  "pid": "1224583",
+  "item_status": 200,
+  "rights": null,
+  "permission": "ooc",
+  "meta": {
+   "0311Dtct": [
+    "セイエン カイコロク"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 述",
+    "小貫修一郎 編著"
+   ],
+   "0058Dod": [
+    "昭和2"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931",
+    "小貫, 修一郎, 1893-1958"
+   ],
+   "0321Dtct": [
+    "00010"
+   ],
+   "0007Dtct": [
+    "上巻"
+   ],
+   "0020Dtct": [
+    "青淵回顧録刊行会"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "セイエン カイコロク カンコウカイ"
+   ],
+   "0001Dtct": [
+    "青淵回顧録"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ",
+    "オヌキ, シュウイチロウ"
+   ]
+  },
+  "skipped": "not public-domain/internet"
+ },
+ {
+  "name": "青淵回顧録_1927_c",
+  "pid": "1908667",
+  "item_status": 200,
+  "rights": null,
+  "permission": "ooc",
+  "meta": {
+   "0311Dtct": [
+    "セイエン カイコロク"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 述"
+   ],
+   "0058Dod": [
+    "1927"
+   ],
+   "0030Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931"
+   ],
+   "0321Dtct": [
+    "00010"
+   ],
+   "0007Dtct": [
+    "上巻"
+   ],
+   "0020Dtct": [
+    "青淵回顧録刊行会"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0040Dtct": [
+    "資料形態 : テキストデータ プレーンテキスト",
+    "コレクション : 国立国会図書館デジタルコレクション > デジタル化資料 > 図書",
+    "編著者: 小貫修一郎"
+   ],
+   "0001Dtct": [
+    "青淵回顧録"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ, 1840-1931"
+   ]
+  },
+  "skipped": "not public-domain/internet"
+ },
+ {
+  "name": "青淵回顧録_1927_d",
+  "pid": "1224604",
+  "item_status": 200,
+  "rights": null,
+  "permission": "ooc",
+  "meta": {
+   "0311Dtct": [
+    "セイエン カイコロク"
+   ],
+   "0010Dtct": [
+    "渋沢栄一 述",
+    "小貫修一郎 編著"
+   ],
+   "0058Dod": [
+    "昭和2"
+   ],
+   "0011Dtct": [
+    "渋沢, 栄一, 1840-1931",
+    "小貫, 修一郎, 1893-1958"
+   ],
+   "0321Dtct": [
+    "00020"
+   ],
+   "0007Dtct": [
+    "下巻"
+   ],
+   "0020Dtct": [
+    "青淵回顧録刊行会"
+   ],
+   "0021Dtct": [
+    "東京"
+   ],
+   "0331Dtct": [
+    "セイエン カイコロク カンコウカイ"
+   ],
+   "0001Dtct": [
+    "青淵回顧録"
+   ],
+   "0388Dtct": [
+    "シブサワ, エイイチ",
+    "オヌキ, シュウイチロウ"
+   ]
+  },
+  "skipped": "not public-domain/internet"
+ }
+]
