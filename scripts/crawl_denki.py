@@ -64,7 +64,9 @@ def crawl_volume(v):
     if os.path.exists(path):
         print("skip", path); return
     idx = get(f"{v:02d}")
-    kids = sorted(set(re.findall(rf"\?(DK{v:02d}\d{{4}}k)\b", idx or "")))
+    kids = sorted(set(re.findall(rf"\?(DK{v:02d}\d{{4}}k)", idx or "")))
+    if not kids:
+        print("no kobun found; not writing", v, flush=True); return
     print(f"vol {v}: {len(kids)} kobun", flush=True)
     rows = []
     for kid in kids:
