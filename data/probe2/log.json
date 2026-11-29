@@ -1,0 +1,116 @@
+[
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?DK010001k_text",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 311116
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?DK010001k_list",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 18293
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?01",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 53424
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?volumelink",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 156999
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?preface",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 31019
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?B1",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 20648
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?58",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 49464
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/denkishiryo/digital/main/index.php?search",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "bytes": 20215
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/features/jikkenrongo/asset/js/main.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 4741
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/features/jikkenrongo/asset/js/lib.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 173401
+ },
+ {
+  "url": "https://eiichi.shibusawa.or.jp/features/jikkenrongo/asset/js/wordcloud.js",
+  "status": 200,
+  "ctype": "application/javascript",
+  "bytes": 2424
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E8%AB%96%E8%AA%9E%E3%81%A8%E7%AE%97%E7%9B%A4&cnt=40",
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9D%92%E6%B7%B5%E7%99%BE%E8%A9%B1&cnt=40",
+  "status": 200,
+  "ctype": "text/xml;charset=UTF-8",
+  "bytes": 78199
+ },
+ {
+  "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80%E8%A8%93%E8%A8%80%E9%9B%86&cnt=40",
+  "error": "<HTTPError 429: 'Too Many Requests'>"
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/book/970987",
+  "status": 200,
+  "ctype": "application/json",
+  "bytes": 1415
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/book/fulltext-json/970987",
+  "status": 200,
+  "ctype": "application/octet-stream",
+  "bytes": 0
+ },
+ {
+  "url": "https://lab.ndl.go.jp/dl/api/page/970987_1",
+  "error": "<HTTPError 500: 'Internal Server Error'>"
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/iiif/970987/manifest.json",
+  "status": 200,
+  "ctype": "application/json; charset=utf-8",
+  "bytes": 171370
+ },
+ {
+  "url": "https://dl.ndl.go.jp/pid/970987",
+  "status": 200,
+  "ctype": "text/html",
+  "bytes": 4298
+ },
+ {
+  "url": "https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/970987",
+  "status": 200,
+  "ctype": "application/json",
+  "bytes": 250571
+ }
+]

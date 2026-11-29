@@ -1,0 +1,1101 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:openSearch="http://a9.com/-/spec/opensearchrss/1.0/" xmlns:dcndl="http://ndl.go.jp/dcndl/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+  <channel>
+    <title>青淵百話 - 国立国会図書館サーチ OpenSearch</title>
+    <link>https://ios-v2-prod-eks-alb.ndlsearch.ndl.go.jp/api/opensearch?title=%E9%9D%92%E6%B7%B5%E7%99%BE%E8%A9%B1&amp;cnt=40</link>
+    <description>Search results for title=青淵百話 cnt=40</description>
+    <language>ja</language>
+    <openSearch:totalResults>48</openSearch:totalResults>
+    <openSearch:startIndex>1</openSearch:startIndex>
+    <openSearch:itemsPerPage>40</openSearch:itemsPerPage>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000134-IB01166181</link>
+      <description><![CDATA[<p>同文館,1915-05-03,<p><ul><li>タイトル：青淵百話</li><li>責任表示：澁澤榮一 著</li></ul>]]></description>
+      <author>渋沢栄一,澁澤榮一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000134-IB01166181</guid>
+      <pubDate>Thu, 28 Mar 2024 20:53:25 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dcndl:edition>縮刷</dcndl:edition>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1915-05-03</dc:date>
+      <dcterms:issued>1915.5.3(大4)（１７版）</dcterms:issued>
+      <dc:extent>[1050]p ; 17cm</dc:extent>
+      <dc:description>初版［初刷］：大２．７．１８</dc:description>
+      <dc:description>渋沢栄一の肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B01166181"/>
+      <dc:description> 1915-05-03</dc:description>
+    </item>
+    <item>
+      <title>現代日本思想大系</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000874451</link>
+      <description><![CDATA[<p>第11,筑摩書房,1964,<p><ul><li>タイトル：現代日本思想大系</li><li>タイトル（読み）：ゲンダイ ニホン シソウ タイケイ</li></ul>]]></description>
+      <author/>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000874451</guid>
+      <pubDate>Thu, 19 Nov 1992 09:00:00 +0900</pubDate>
+      <dc:title>現代日本思想大系</dc:title>
+      <dcndl:titleTranscription>ゲンダイ ニホン シソウ タイケイ</dcndl:titleTranscription>
+      <dcndl:volume>第11</dcndl:volume>
+      <dc:publisher>筑摩書房</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1964</dc:date>
+      <dcterms:issued>1964</dcterms:issued>
+      <dc:extent>438p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000874451</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">51001875</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">081.6</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.iwate.jp/opac/advanced-search"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104019014"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.ibaraki.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000279275"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100473898"/>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1101814378"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1548573&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp/licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000331053"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.chiba.jp/licsxp-opac/WOpacTifSchCmpdDispAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1190316553"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.kawasaki.jp/bookdetail?num=702683&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010069170/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library-archives.pref.fukui.lg.jp/wo/opc_srh/srh_detail/1103246023/"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010041306"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102195044"/>
+      <rdfs:seeAlso rdf:resource="https://www.tosyokan.pref.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010041623"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.shizuoka.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001101640381"/>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1100124568"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009210000406"/>
+      <rdfs:seeAlso rdf:resource="http://opac1.library.pref.mie.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1102849295"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0027240/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10203960"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10569711"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000080037489"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000001346216"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101669767"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100301049"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100432800"/>
+      <rdfs:seeAlso rdf:resource="https://www2.hplibra.pref.hiroshima.jp/bib/?B10911100"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/1000725740/"/>
+      <rdfs:seeAlso rdf:resource="https://alislibopac.bunmori.tokushima.jp/winj/opac/switch-detail-iccap.do?bibid=1100000087"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101074113"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100234326"/>
+      <rdfs:seeAlso rdf:resource="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1108013799"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.fukuoka.jp/winj/opac/switch-detail-iccap.do?bibid=1105244712"/>
+      <rdfs:seeAlso rdf:resource="https://www.toshokan.city.fukuoka.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103301793"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1100840599"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001000205644"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kumamoto.jp/winj/opac/switch-detail-iccap.do?bibid=1150074841"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1103125067"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.kagoshima.jp/kento/opac/switch-detail-iccap.do?bibid=1111165679"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.okinawa.jp/winj/opac/switch-detail-iccap.do?bibid=1105006124"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000874451"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/2940611"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00138903"/>
+      <dc:description> 1964</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一「青淵百話」--名著・その人と時代-14-</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000004-I802218</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：渋沢栄一「青淵百話」--名著・その人と時代-14-</li><li>タイトル（読み）：シブサワ エイイチ アオ エン ヒャクワ メイチョ ソノ ヒト ト ジダイ 14</li><li>責任表示：長 幸男</li></ul>]]></description>
+      <author>長 幸男,長 幸男</author>
+      <category>記事</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000004-I802218</guid>
+      <pubDate>Fri, 8 Jul 2005 22:44:46 +0900</pubDate>
+      <dc:title>渋沢栄一「青淵百話」--名著・その人と時代-14-</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ アオ エン ヒャクワ メイチョ ソノ ヒト ト ジダイ 14</dcndl:titleTranscription>
+      <dc:creator>長 幸男</dc:creator>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:identifier xsi:type="dcndl:NDLBibID">802218</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">ZD1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I802218"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1521699231164325120"/>
+      <dc:description>掲載誌：エコノミスト 29 p.76～79</dc:description>
+    </item>
+    <item>
+      <title>澁澤栄一全集 : 青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I09111100473699</link>
+      <description><![CDATA[<p>１,平凡社,1930,<p><ul><li>タイトル：澁澤栄一全集 : 青淵百話</li><li>タイトル（読み）：シブサワ　エイイチ　ゼンシユウ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I09111100473699</guid>
+      <pubDate>Wed, 16 Feb 2000 00:00:00 +0900</pubDate>
+      <dc:title>澁澤栄一全集 : 青淵百話</dc:title>
+      <dcndl:titleTranscription>シブサワ　エイイチ　ゼンシユウ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>１</dcndl:volume>
+      <dc:publisher>平凡社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1930</dc:date>
+      <dcterms:issued>1930</dcterms:issued>
+      <dc:extent>６５７ｐ ; ２２㎝</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC8">081</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100473699"/>
+      <dc:description> 1930</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一全集</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000890309</link>
+      <description><![CDATA[<p>第1-6巻,平凡社,1930,<p><ul><li>タイトル：渋沢栄一全集</li><li>タイトル（読み）：シブサワ エイイチ ゼンシュウ</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931</author>
+      <category>図書</category>
+      <category>紙</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000890309</guid>
+      <pubDate>Tue, 2 Sep 2003 23:38:10 +0900</pubDate>
+      <dc:title>渋沢栄一全集</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ゼンシュウ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dcndl:volume>第1-6巻</dcndl:volume>
+      <dc:publisher>平凡社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1930</dc:date>
+      <dcterms:issued>1930</dcterms:issued>
+      <dc:extent>6冊 図版</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000890309</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">52007342</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">081.8</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000890309"/>
+      <dc:description> 1930</dc:description>
+    </item>
+    <item>
+      <title>渋沢栄一の実業思想--「青淵百話」にみる</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R000000004-I3471895</link>
+      <description><![CDATA[<p><p><ul><li>タイトル：渋沢栄一の実業思想--「青淵百話」にみる</li><li>タイトル（読み）：シブサワ エイイチ ノ ジツギョウ シソウ セイエン ヒャクワ ニ ミル</li><li>責任表示：小松 章</li></ul>]]></description>
+      <author>小松 章,小松 章</author>
+      <category>記事</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R000000004-I3471895</guid>
+      <pubDate>Sat, 6 Feb 1999 13:50:56 +0900</pubDate>
+      <dc:title>渋沢栄一の実業思想--「青淵百話」にみる</dc:title>
+      <dcndl:titleTranscription>シブサワ エイイチ ノ ジツギョウ シソウ セイエン ヒャクワ ニ ミル</dcndl:titleTranscription>
+      <dc:creator>小松 章</dc:creator>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:identifier xsi:type="dcndl:NDLBibID">3471895</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">ZD11</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I3471895"/>
+      <rdfs:seeAlso rdf:resource="http://hdl.handle.net/10086/12374"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1390009224865370624"/>
+      <dc:description>掲載誌：一橋論叢 = The Hitotsubashi review / 一橋大学一橋学会一橋論叢編集所 編 5 p.p700～717</dc:description>
+    </item>
+    <item>
+      <title>渋沢翁と青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000736128</link>
+      <description><![CDATA[<p>日本放送出版協会,1940,<p><ul><li>タイトル：渋沢翁と青淵百話</li><li>タイトル（読み）：シブサワ オウ ト セイエン 100ワ</li><li>責任表示：白石喜太郎 著</li><li>シリーズ名：ラヂオ新書 ; 第33</li><li>シリーズ名（読み）：ラジオ シンショ ; 33</li></ul>]]></description>
+      <author>白石, 喜太郎, 1888-1945,白石喜太郎 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000736128</guid>
+      <pubDate>Fri, 13 Oct 2023 17:48:16 +0900</pubDate>
+      <dc:title>渋沢翁と青淵百話</dc:title>
+      <dcndl:titleTranscription>シブサワ オウ ト セイエン 100ワ</dcndl:titleTranscription>
+      <dc:creator>白石, 喜太郎, 1888-1945</dc:creator>
+      <dcndl:creatorTranscription>シライシ, キタロウ, 1888-1945</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>ラヂオ新書 ; 第33</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>ラジオ シンショ ; 33</dcndl:seriesTitleTranscription>
+      <dc:publisher>日本放送出版協会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1940</dc:date>
+      <dcterms:issued>昭15</dcterms:issued>
+      <dc:extent>177p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000736128</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">46075903</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hokkaido.jp/wo/opc_srh/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.iwate.jp/opac/advanced-search"/>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009310008003"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100706672"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100428369"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1116393701"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100847357"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10318492"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100842943"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000736128"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/1688065"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971712334744785828"/>
+      <dc:description> 1940</dc:description>
+    </item>
+    <item>
+      <title>渋沢男爵の青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000546110</link>
+      <description><![CDATA[<p>名著評論社,1915,<p><ul><li>タイトル：渋沢男爵の青淵百話</li><li>タイトル（読み）：シブサワ ダンシャク ノ セイエン 100ワ</li><li>責任表示：蘆川忠雄 著</li><li>シリーズ名：名著梗概及評論 ; 第27編</li><li>シリーズ名（読み）：メイチョ コウガイ オヨビ ヒョウロン ; 27</li></ul>]]></description>
+      <author>蘆川, 忠雄,蘆川忠雄 著</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000546110</guid>
+      <pubDate>Sun, 26 Aug 2007 08:59:59 +0900</pubDate>
+      <dc:title>渋沢男爵の青淵百話</dc:title>
+      <dcndl:titleTranscription>シブサワ ダンシャク ノ セイエン 100ワ</dcndl:titleTranscription>
+      <dc:creator>蘆川, 忠雄</dc:creator>
+      <dcndl:creatorTranscription>アシカワ, タダオ</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>名著梗概及評論 ; 第27編</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>メイチョ コウガイ オヨビ ヒョウロン ; 27</dcndl:seriesTitleTranscription>
+      <dc:publisher>名著評論社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1915</dc:date>
+      <dcterms:issued>大正4</dcterms:issued>
+      <dc:extent>170p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000546110</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">42021307</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">304</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000546110"/>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/925136"/>
+      <dc:description> 1915</dc:description>
+    </item>
+    <item>
+      <title>渋沢百訓 : 論語・人生・経営</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809711613087</link>
+      <description><![CDATA[<p>角川学芸出版,2010,9784044090029<p><ul><li>タイトル：渋沢百訓 : 論語・人生・経営</li><li>タイトル（読み）：シブサワ ヒャックン : ロンゴ ジンセイ ケイエイ</li><li>責任表示：渋沢栄一 [著]</li><li>NDC(9)：041</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 [著]</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809711613087</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>渋沢百訓 : 論語・人生・経営</dc:title>
+      <dcndl:titleTranscription>シブサワ ヒャックン : ロンゴ ジンセイ ケイエイ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:edition>初版</dcndl:edition>
+      <dc:publisher>角川学芸出版</dc:publisher>
+      <dc:publisher>角川グループパブリッシング (発売)</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2010</dc:date>
+      <dcterms:issued>2010.10</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:ISBN">9784044090029</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">9784044090029</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB03919663</dc:identifier>
+      <dc:subject>人生訓</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">041</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <dc:description>明治45年6月同文館発行の「青淵百話」を底本として57話を抽出し「渋沢百訓 論語・人生・経営」と題したもの</dc:description>
+      <dc:description>奥付に「SP G-104-2」の表示あり</dc:description>
+      <dc:description>ブックジャケットに「角川ソフィア文庫」の表示あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971993809711613087"/>
+      <dc:description> 2010</dc:description>
+    </item>
+    <item>
+      <title>新編青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015016106</link>
+      <description><![CDATA[<p>平凡社,1930,<p><ul><li>タイトル：新編青淵百話</li><li>タイトル（読み）：シンペン セイエン ヒヤクワ</li><li>責任表示：山本勇夫／編</li><li>シリーズ名：澁澤栄一全集　：　第1巻</li><li>シリーズ名（読み）：シブサワエイイチ ゼンシユウ　1001-00</li><li>NDC(9)：081</li></ul>]]></description>
+      <author>山本 勇夫,山本勇夫／編</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015016106</guid>
+      <pubDate>Tue, 13 Jun 2023 05:00:43 +0900</pubDate>
+      <dc:title>新編青淵百話</dc:title>
+      <dcndl:titleTranscription>シンペン セイエン ヒヤクワ</dcndl:titleTranscription>
+      <dc:creator>山本 勇夫</dc:creator>
+      <dcndl:creatorTranscription>ヤマモト イサオ</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>澁澤栄一全集　：　第1巻</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>シブサワエイイチ ゼンシユウ　1001-00</dcndl:seriesTitleTranscription>
+      <dc:publisher>平凡社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1930</dc:date>
+      <dcterms:issued>1930.</dcterms:issued>
+      <dc:extent>8,657p</dc:extent>
+      <dc:subject>叢書．全集 日本語叢書</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">081</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015016106"/>
+      <dc:description> 1930</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I10111100148307</link>
+      <description><![CDATA[<p>同文館,1914,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒャクワ</li><li>責任表示：渋沢栄一 著</li><li>NDC(9)：041</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I10111100148307</guid>
+      <pubDate>Mon, 1 Jan 1900 20:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1914</dc:date>
+      <dcterms:issued>1914</dcterms:issued>
+      <dcndl:price>頒価不明</dcndl:price>
+      <dc:extent>1016p ; 18cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">89122653</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC9">041</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www1.library.pref.gunma.jp/winj/opac/switch-detail-iccap.do?bibid=1100148307"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001010089406"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10462773"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100963696"/>
+      <rdfs:seeAlso rdf:resource="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1108049616"/>
+      <dc:description> 1914</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I20111005010085510</link>
+      <description><![CDATA[<p>同文館,1929,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒャクワ</li><li>責任表示：渋沢　栄一／著</li><li>NDC(9)：159</li></ul>]]></description>
+      <author>渋沢 栄一,渋沢　栄一／著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I20111005010085510</guid>
+      <pubDate>Mon, 9 Mar 2026 21:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1929</dc:date>
+      <dcterms:issued>１９２９</dcterms:issued>
+      <dc:extent>７５６ｐ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">159</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1005010085510"/>
+      <dc:description> 1929</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015024805</link>
+      <description><![CDATA[<p>同文館,1913,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒヤクワ</li><li>責任表示：渋沢栄一／著</li><li>NDC(9)：159</li></ul>]]></description>
+      <author>渋沢 栄一,渋沢栄一／著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I42111007015024805</guid>
+      <pubDate>Sun, 11 Jun 2023 05:00:42 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒヤクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1913</dc:date>
+      <dcterms:issued>1913</dcterms:issued>
+      <dc:extent>1016p</dc:extent>
+      <dc:subject>人生訓</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">159</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015024805"/>
+      <dc:description> 1913</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000000436080</link>
+      <description><![CDATA[<p>同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>マイクロ</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000000436080</guid>
+      <pubDate>Fri, 13 Oct 2023 17:16:04 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>明45.6</dcterms:issued>
+      <dc:extent>2冊 (上・下1052p) 図版</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000000436080</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">40018485</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:description>附録: 渋沢青淵先生小伝 (大沢正道)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000000436080"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I000001799425</link>
+      <description><![CDATA[<p>国書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I000001799425</guid>
+      <pubDate>Thu, 29 Sep 1994 09:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ, 1840-1931</dcndl:creatorTranscription>
+      <dc:publisher>国書刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>1986.4</dcterms:issued>
+      <dcndl:price>全15000円 (税込)</dcndl:price>
+      <dc:extent>2冊</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">000001799425</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">86038277</dc:identifier>
+      <dc:subject>渋沢, 栄一, 1840-1931</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">US51</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">159</dc:subject>
+      <dc:description>解説: 渋沢青淵記念財団竜門社</dc:description>
+      <dc:description>同文館明治45年刊の複製</dc:description>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I000001799425"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384882309564</link>
+      <description><![CDATA[<p>東京雄文会,1927,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：澁澤榮一著</li></ul>]]></description>
+      <author>渋沢, 栄一,澁澤榮一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971149384882309564</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>東京雄文会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1927</dc:date>
+      <dcterms:issued>1927</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BA38605551</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:description>***記述は遡及データによる</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971149384882309564"/>
+      <dc:description> 1927</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859858482998</link>
+      <description><![CDATA[<p>図書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一著</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971430859858482998</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>図書刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>1986.4</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN02034836</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">US51</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">159</dc:subject>
+      <dc:description>同文館明治45年刊の複製</dc:description>
+      <dc:description>解説: 渋沢青淵記念財団竜門社</dc:description>
+      <dc:description>附録: 澁澤青淵先生小傳 / 大澤正道編: 坤p[963]-1052</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971430859858482998"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809729221160</link>
+      <description><![CDATA[<p>同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：澁澤榮一著</li></ul>]]></description>
+      <author>渋沢, 栄一,澁澤榮一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809729221160</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>1912</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN09944384</dc:identifier>
+      <dc:description>その他のタイトルは巻末の表示による</dc:description>
+      <rdfs:seeAlso rdf:resource="http://www.lib.pref.tochigi.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101334622"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/86957"/>
+      <rdfs:seeAlso rdf:resource="https://opacsvr01.library.pref.nara.jp/opac/volume/86956"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100009289"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/9610038213/"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.yamaguchi.lg.jp//wo/opc_srh/srh_detail/9610038215/"/>
+      <rdfs:seeAlso rdf:resource="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1100170248"/>
+      <rdfs:seeAlso rdf:resource="https://lib-finder.net/sanko/"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971993809729221160"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I13131100542077</link>
+      <description><![CDATA[<p>乾,図書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I13131100542077</guid>
+      <pubDate>Fri, 31 Jan 2025 09:30:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>図書刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>1986.4</dcterms:issued>
+      <dc:extent>506p ; 22cm</dc:extent>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100542077"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵 百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I23111110046264</link>
+      <description><![CDATA[<p>乾,同友館,1911,<p><ul><li>タイトル：青淵 百話</li><li>タイトル（読み）：ｾｲｴﾝ ﾋﾔｸﾜ</li><li>責任表示：渋沢栄一</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I23111110046264</guid>
+      <pubDate>Tue, 24 Apr 2018 00:00:00 +0900</pubDate>
+      <dc:title>青淵 百話</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ﾋﾔｸﾜ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>ｼﾌﾞｻﾜ, ｴｲｲﾁ</dcndl:creatorTranscription>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>同友館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1911</dc:date>
+      <dcterms:issued>1911.6</dcterms:issued>
+      <dc:extent>26,506p 23㎝</dc:extent>
+      <dc:subject>ｼﾌﾞｻﾜ ｴｲｲﾁ</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289</dc:subject>
+      <dc:description>著者の肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1110046264"/>
+      <dc:description> 1911</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I12413929</link>
+      <description><![CDATA[<p>乾,国書刊行会,1986-04,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I12413929</guid>
+      <pubDate>Thu, 7 Aug 2025 11:25:19 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>国書刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1986-04</dc:date>
+      <dcterms:issued>1986.4.</dcterms:issued>
+      <dcndl:price>全15000円 (税込)</dcndl:price>
+      <dc:extent>2冊 ; 22cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/12413929</dc:identifier>
+      <dc:subject>人生観</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">US51</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">159</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>コレクション : 国立国会図書館デジタルコレクション &gt; デジタル化資料 &gt; 図書</dc:description>
+      <dc:description>解説: 渋沢青淵記念財団竜門社</dc:description>
+      <dc:description>同文館明治45年刊の複製</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12413929"/>
+      <dc:description> 1986-04</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I31111100325285</link>
+      <description><![CDATA[<p>乾,国書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I31111100325285</guid>
+      <pubDate>Tue, 29 Jul 1997 00:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>国書刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>198604</dcterms:issued>
+      <dcndl:price>１５０００円</dcndl:price>
+      <dc:extent>５０６ｐ　図版１２枚 ; ２２ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">86-13492</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <dc:description>解説：渋沢青淵記念財団竜門社　　　　　　同文館　明治４５年刊の復刻</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1107091594"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1124419684"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1791727&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100699249"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1196049262"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0250649/"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100325285"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I02111100003970</link>
+      <description><![CDATA[<p>乾　１‐６７,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：ｾｲｴﾝ ﾋｬｸﾜ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I02111100003970</guid>
+      <pubDate>Sun, 16 Jan 2022 12:18:44 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ﾋｬｸﾜ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>乾　１‐６７</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>１９１２</dcterms:issued>
+      <dc:extent>５０６ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC8">049</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.plib.pref.aomori.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100003970"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青渕百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I02111100002440</link>
+      <description><![CDATA[<p>坤　６８‐１００,同文館,1912,<p><ul><li>タイトル：青渕百話</li><li>タイトル（読み）：ｾｲｴﾝ ﾋｬｸﾜ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I02111100002440</guid>
+      <pubDate>Sun, 16 Jan 2022 12:18:44 +0900</pubDate>
+      <dc:title>青渕百話</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ﾋｬｸﾜ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>坤　６８‐１００</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>１９１２</dcterms:issued>
+      <dcndl:price>￥３．００</dcndl:price>
+      <dc:extent>５４６ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC8">049</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.plib.pref.aomori.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100002440"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909795037572</link>
+      <description><![CDATA[<p>同文館,1926,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：澁澤榮一著</li></ul>]]></description>
+      <author>渋沢, 栄一,澁澤榮一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1970867909795037572</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:edition>再版</dcndl:edition>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:publisher>國民教育會(発売)</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1926</dc:date>
+      <dcterms:issued>1926</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BN08677715</dc:identifier>
+      <dc:description>著者の肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970867909795037572"/>
+      <dc:description> 1926</dc:description>
+    </item>
+    <item>
+      <title>靑淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000002-I024282067</link>
+      <description><![CDATA[<p>同文館,1913,<p><ul><li>タイトル：靑淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：澁澤榮一 著</li></ul>]]></description>
+      <author>澁澤榮一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000002-I024282067</guid>
+      <pubDate>Tue, 5 Mar 2013 19:55:10 +0900</pubDate>
+      <dc:title>靑淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dcndl:edition>縮刷</dcndl:edition>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1913</dc:date>
+      <dcterms:issued>1913.7</dcterms:issued>
+      <dc:extent>1016p</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLBibID">024282067</dc:identifier>
+      <dc:identifier xsi:type="dcndl:JPNO">22206189</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDLC">Y994</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1100678324"/>
+      <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000002-I024282067"/>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1970867909788415490"/>
+      <dc:description> 1913</dc:description>
+    </item>
+    <item>
+      <title>青淵百話 : 縮刷 : 「伝記」渋沢栄一</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809708856982</link>
+      <description><![CDATA[<p>: 第34回配本セット,大空社,2011,9784283008380<p><ul><li>タイトル：青淵百話 : 縮刷 : 「伝記」渋沢栄一</li><li>タイトル（読み）：セイエン ヒャクワ : シュクサツ : デンキ シブサワ エイイチ</li><li>責任表示：渋沢栄一著</li><li>NDC(9)：041</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000136-I1971993809708856982</guid>
+      <pubDate>Fri, 25 Sep 2026 11:13:32 +0900</pubDate>
+      <dc:title>青淵百話 : 縮刷 : 「伝記」渋沢栄一</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ : シュクサツ : デンキ シブサワ エイイチ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>: 第34回配本セット</dcndl:volume>
+      <dc:publisher>大空社</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">2011</dc:date>
+      <dcterms:issued>2011.6</dcterms:issued>
+      <dc:identifier xsi:type="dcndl:ISBN">9784283008380</dc:identifier>
+      <dc:identifier xsi:type="dcndl:ISBN13">9784283008380</dc:identifier>
+      <dc:identifier xsi:type="dcndl:NIIBibID">BB06219861</dc:identifier>
+      <dc:subject>渋沢, 栄一(1840-1931)</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">US51</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">041</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <dc:description>同文館, 大正2年(9版)発行の復刻</dc:description>
+      <dc:description>原本の本扉から最終広告頁までの全頁を128%に拡大して収録したもの</dc:description>
+      <dc:description>参考文献: 巻末</dc:description>
+      <dc:description>著者の肖像あり</dc:description>
+      <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1971993809708856982"/>
+      <dc:description> 2011</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I31111100325290</link>
+      <description><![CDATA[<p>坤,国書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I31111100325290</guid>
+      <pubDate>Tue, 29 Jul 1997 00:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ，エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>国書刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>198604</dcterms:issued>
+      <dcndl:price>１５０００円</dcndl:price>
+      <dc:extent>ｐ５０７～１０５２ ; ２２ｃｍ</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">86-13493</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <dc:description>解説：渋沢青淵記念財団竜門社　　　　　　同文館　明治４５年刊の復刻</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1107091595"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1124419683"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.city.saitama.jp/bookdetail?num=1791728&amp;ctg=1"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.city.yokohama.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1196049263"/>
+      <rdfs:seeAlso rdf:resource="https://www.shiga-pref-library.jp/wo/opc_srh/srh_detail/0250650/"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100325290"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I13131100542078</link>
+      <description><![CDATA[<p>坤,図書刊行会,1986,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I13131100542078</guid>
+      <pubDate>Fri, 31 Jan 2025 09:30:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>図書刊行会</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1986</dc:date>
+      <dcterms:issued>1986.4</dcterms:issued>
+      <dc:extent>p507〜1052 ; 22cm</dc:extent>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100542078"/>
+      <dc:description> 1986</dc:description>
+    </item>
+    <item>
+      <title>青淵 百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I23111110046265</link>
+      <description><![CDATA[<p>坤,同友館,1911,<p><ul><li>タイトル：青淵 百話</li><li>タイトル（読み）：ｾｲｴﾝ ﾋﾔｸﾜ</li><li>責任表示：渋沢栄一</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I23111110046265</guid>
+      <pubDate>Tue, 24 Apr 2018 00:00:00 +0900</pubDate>
+      <dc:title>青淵 百話</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ﾋﾔｸﾜ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>ｼﾌﾞｻﾜ, ｴｲｲﾁ</dcndl:creatorTranscription>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>同友館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1911</dc:date>
+      <dcterms:issued>1911.6</dcterms:issued>
+      <dc:extent>p507-1052 23㎝</dc:extent>
+      <dc:subject>ｼﾌﾞｻﾜ ｴｲｲﾁ</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">289</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://websv.aichi-pref-library.jp/winj/opac/switch-detail-iccap.do?bibid=1110046265"/>
+      <dc:description> 1911</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I12413930</link>
+      <description><![CDATA[<p>坤,国書刊行会,1986-04,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I12413930</guid>
+      <pubDate>Thu, 7 Aug 2025 11:25:20 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>国書刊行会</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1986-04</dc:date>
+      <dcterms:issued>1986.4.</dcterms:issued>
+      <dcndl:price>全15000円 (税込)</dcndl:price>
+      <dc:extent>2冊 ; 22cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/12413930</dc:identifier>
+      <dc:subject>人生観</dc:subject>
+      <dc:subject xsi:type="dcndl:NDLC">US51</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">159</dc:subject>
+      <dc:description>資料形態 : テキストデータ プレーンテキスト</dc:description>
+      <dc:description>コレクション : 国立国会図書館デジタルコレクション &gt; デジタル化資料 &gt; 図書</dc:description>
+      <dc:description>解説: 渋沢青淵記念財団竜門社</dc:description>
+      <dc:description>同文館明治45年刊の複製</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/12413930"/>
+      <dc:description> 1986-04</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I06111100049090</link>
+      <description><![CDATA[<p>名著評論社,1915,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒヤクワ</li><li>責任表示：蘆川忠雄 著</li><li>シリーズ名：名著梗概及評論 ; 第２７編</li><li>シリーズ名（読み）：メイチヨ　コウガイ　オヨビ　ヒヨウロン</li><li>NDC(9)：289.1</li></ul>]]></description>
+      <author>蘆川忠雄,蘆川忠雄 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I06111100049090</guid>
+      <pubDate>Mon, 14 Feb 2005 17:14:03 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒヤクワ</dcndl:titleTranscription>
+      <dc:creator>蘆川忠雄</dc:creator>
+      <dcndl:creatorTranscription>アシカワ, タダオ</dcndl:creatorTranscription>
+      <dcndl:seriesTitle>名著梗概及評論 ; 第２７編</dcndl:seriesTitle>
+      <dcndl:seriesTitleTranscription>メイチヨ　コウガイ　オヨビ　ヒヨウロン</dcndl:seriesTitleTranscription>
+      <dc:publisher>名著評論社</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1915</dc:date>
+      <dcterms:issued>１９１５</dcterms:issued>
+      <dc:extent>１７０ｐ ; １６ｃｍ</dc:extent>
+      <dc:subject>渋沢栄一</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">289.1</dc:subject>
+      <dc:description>被伝者：渋沢栄一　表紙書名：澁沢男爵の青淵百話</dc:description>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1100049090"/>
+      <dc:description> 1915</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I781539</link>
+      <description><![CDATA[<p>乾,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I781539</guid>
+      <pubDate>Thu, 23 Oct 2025 03:47:35 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>明45.6</dcterms:issued>
+      <dc:extent>2冊 (上・下1052p) 図版 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/781539</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:description>附録: 渋沢青淵先生小伝 (大沢正道)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/781539"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000039-I781540</link>
+      <description><![CDATA[<p>坤,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン ヒャクワ</li><li>責任表示：渋沢栄一 著</li></ul>]]></description>
+      <author>渋沢, 栄一, 1840-1931,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>デジタル</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000039-I781540</guid>
+      <pubDate>Thu, 23 Oct 2025 03:47:36 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一, 1840-1931</dc:creator>
+      <dcndl:volume>坤</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dcndl:publicationPlace>JP</dcndl:publicationPlace>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>明45.6</dcterms:issued>
+      <dc:extent>2冊 (上・下1052p) 図版 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:NDLJP">info:ndljp/pid/781540</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC">289.1</dc:subject>
+      <dc:description>附録: 渋沢青淵先生小伝 (大沢正道)</dc:description>
+      <rdfs:seeAlso rdf:resource="https://dl.ndl.go.jp/pid/781540"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話 . [乾]</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I04111104236043</link>
+      <description><![CDATA[<p>[乾],同文館,1912,<p><ul><li>タイトル：青淵百話 . [乾]</li><li>タイトル（読み）：セイエン ヒャクワ , 000100</li><li>責任表示：渋沢栄一 著</li><li>NDC(10)：041</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I04111104236043</guid>
+      <pubDate>Sat, 24 Feb 2001 00:00:00 +0900</pubDate>
+      <dc:title>青淵百話 . [乾]</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ , 000100</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>[乾]</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>1912</dcterms:issued>
+      <dcndl:price>¥1.50</dcndl:price>
+      <dc:extent>506p 図版10枚 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">93330442</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC10">041</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104236043"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000919758"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100883047"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103004289"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010269700/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000791985"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10398418"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10245111"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007000068891"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103381702"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100963894"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100257827"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話 . [坤]</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I04111104236044</link>
+      <description><![CDATA[<p>[坤],同文館,1912,<p><ul><li>タイトル：青淵百話 . [坤]</li><li>タイトル（読み）：セイエン ヒャクワ , 000200</li><li>責任表示：渋沢栄一 著</li><li>NDC(10)：041</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I04111104236044</guid>
+      <pubDate>Sat, 24 Feb 2001 00:00:00 +0900</pubDate>
+      <dc:title>青淵百話 . [坤]</dc:title>
+      <dcndl:titleTranscription>セイエン ヒャクワ , 000200</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>[坤]</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>1912</dcterms:issued>
+      <dcndl:price>¥1.50</dcndl:price>
+      <dc:extent>p507〜1052 ; 23cm</dc:extent>
+      <dc:identifier xsi:type="dcndl:TRCMARCNO">93330443</dc:identifier>
+      <dc:subject xsi:type="dcndl:NDC10">041</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">041</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.miyagi.jp/winj/opac/switch-detail-iccap.do?bibid=1104236044"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.chiba.lg.jp//licsxp-iopac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000919759"/>
+      <rdfs:seeAlso rdf:resource="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1100883048"/>
+      <rdfs:seeAlso rdf:resource="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103004290"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.ishikawa.lg.jp/wo/opc_srh/srh_detail/1005010269701/"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.nagano.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000000791986"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.kyoto.jp/bib/?B10130818"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.osaka.jp/bib/?B10245112"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib-sakai.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007000068892"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.hyogo.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1103381703"/>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.tottori.jp/winj/opac/switch-detail-iccap.do?bibid=1100963898"/>
+      <rdfs:seeAlso rdf:resource="https://www.ehimetosyokan.jp/winj/opac/switch-detail-iccap.do?bibid=1100257829"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I06111100113325</link>
+      <description><![CDATA[<p>１,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒヤクワ</li><li>責任表示：澁澤榮一 著</li><li>NDC(9)：049</li></ul>]]></description>
+      <author>澁澤榮一,澁澤榮一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I06111100113325</guid>
+      <pubDate>Tue, 15 Feb 2005 13:28:02 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒヤクワ</dcndl:titleTranscription>
+      <dc:creator>澁澤榮一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>１</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>１９１２</dcterms:issued>
+      <dc:extent>５０６ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">049</dc:subject>
+      <dc:description>付録：渋沢青渕先生小伝（大沢正道）</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009610021570"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1100113325"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100371907"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00210189"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I11121100259156</link>
+      <description><![CDATA[<p>乾,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒャクワ</li><li>責任表示：渋沢栄一 著</li><li>NDC(9)：159</li></ul>]]></description>
+      <author>渋沢, 栄一,渋沢栄一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I11121100259156</guid>
+      <pubDate>Sun, 2 Jan 2000 00:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒャクワ</dcndl:titleTranscription>
+      <dc:creator>渋沢, 栄一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>乾</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>１９１２</dcterms:issued>
+      <dc:extent>ｐ５０６ ; ２３ｃｍ</dc:extent>
+      <dc:subject>深谷市</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC9">159</dc:subject>
+      <dc:subject xsi:type="dcndl:NDC8">159</dc:subject>
+      <rdfs:seeAlso rdf:resource="https://www.library.pref.iwate.jp/opac/advanced-search"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.fcs.ed.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001100693533"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.saitama.jp//winj/opac/switch-detail-iccap.do?bibid=1100259156"/>
+      <rdfs:seeAlso rdf:resource="https://www.lib.pref.yamanashi.jp/licsxp-opac/WOpacMnuTopInitAction.do"/>
+      <rdfs:seeAlso rdf:resource="https://www.library.city.nagoya.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1001110066040"/>
+      <rdfs:seeAlso rdf:resource="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1000080286489"/>
+      <rdfs:seeAlso rdf:resource="http://www.lib.wakayama-c.ed.jp/winj/opac/switch-detail-iccap.do?bibid=1100027698"/>
+      <rdfs:seeAlso rdf:resource="https://opac.miraionlibrary.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1007015024808"/>
+      <rdfs:seeAlso rdf:resource="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1104388085"/>
+      <rdfs:seeAlso rdf:resource="https://shisei.opac.jp/opac/Holding_list/search?rgtn=1144222"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I21111101487262</link>
+      <description><![CDATA[<p>上,同文舘,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：ｾｲｴﾝ ﾋｬｸﾜ</li><li>責任表示：渋沢栄一/著</li></ul>]]></description>
+      <author>渋沢栄一/著,渋沢栄一/著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I21111101487262</guid>
+      <pubDate>Tue, 26 Mar 2019 09:00:00 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>ｾｲｴﾝ ﾋｬｸﾜ</dcndl:titleTranscription>
+      <dc:creator>渋沢栄一/著</dc:creator>
+      <dcndl:creatorTranscription>ｼﾌﾞｻﾜ, ｴｲｲﾁ</dcndl:creatorTranscription>
+      <dcndl:volume>上</dcndl:volume>
+      <dc:publisher>同文舘</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>1912</dcterms:issued>
+      <dc:extent>506p 図版 ; 22cm</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC8">049.1</dc:subject>
+      <rdfs:seeAlso rdf:resource="http://www.library.pref.gifu.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1101487262"/>
+      <dc:description> 1912</dc:description>
+    </item>
+    <item>
+      <title>青淵百話</title>
+      <link>https://ndlsearch.ndl.go.jp/books/R100000001-I06111100113326</link>
+      <description><![CDATA[<p>２,同文館,1912,<p><ul><li>タイトル：青淵百話</li><li>タイトル（読み）：セイエン　ヒヤクワ</li><li>責任表示：澁澤榮一 著</li><li>NDC(9)：049</li></ul>]]></description>
+      <author>澁澤榮一,澁澤榮一 著</author>
+      <category>図書</category>
+      <category>紙</category>
+      <guid isPermaLink="true">https://ndlsearch.ndl.go.jp/books/R100000001-I06111100113326</guid>
+      <pubDate>Tue, 15 Feb 2005 13:28:02 +0900</pubDate>
+      <dc:title>青淵百話</dc:title>
+      <dcndl:titleTranscription>セイエン　ヒヤクワ</dcndl:titleTranscription>
+      <dc:creator>澁澤榮一</dc:creator>
+      <dcndl:creatorTranscription>シブサワ, エイイチ</dcndl:creatorTranscription>
+      <dcndl:volume>２</dcndl:volume>
+      <dc:publisher>同文館</dc:publisher>
+      <dc:date xsi:type="dcterms:W3CDTF">1912</dc:date>
+      <dcterms:issued>１９１２</dcterms:issued>
+      <dc:extent>１０５２ｐ ; ２２ｃｍ</dc:extent>
+      <dc:subject xsi:type="dcndl:NDC9">049</dc:subject>
+      <dc:description>付録：渋沢青渕先生小伝（大沢正道）</dc:description>
+      <rdfs:seeAlso rdf:resource="https://www.apl.pref.akita.jp/licsxp-opac/WOpacMsgNewListToTifTilDetailAction.do?tilcod=1009610021571"/>
+      <rdfs:seeAlso rdf:resource="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1100113326"/>
+      <rdfs:seeAlso rdf:resource="https://www2.library.pref.shimane.lg.jp/opac/switch-detail-iccap.do?bibid=1100371910"/>
+      <rdfs:seeAlso rdf:resource="https://www.kanabun.or.jp/CARIN/CARINOPACLINK.HTM?ID=B00210190"/>
+      <dc:description> 1912</dc:description>
+    </item>
+  </channel>
+</rss>
