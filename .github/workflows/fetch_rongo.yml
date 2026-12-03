@@ -1,0 +1,28 @@
+name: fetch_rongo
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -e
+          B=https://eiichi.shibusawa.or.jp/features/rongotosoroban
+          mkdir -p data/rongo
+          cd data/rongo
+          UA="shibusawa-letter-research (non-commercial; github actions)"
+          curl -fsSL -A "$UA" -o rongotosoroban.xml "$B/tei/rongotosoroban.xml"
+          # 凡例・TEI公開ページ（ライセンス確認用）は財団の著作物なのでリポジトリには保存しない
+          sha256sum rongotosoroban.xml > SHA256SUMS
+          date -u +%Y-%m-%dT%H:%M:%SZ > FETCHED_AT
+          ls -la
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/rongo
+          git commit -m "fetch: 論語と算盤 TEI/XML (渋沢栄一記念財団, CC BY 4.0)" || echo "no changes"
+          for i in 1 2 3 4; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((i*10)); done
