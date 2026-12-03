@@ -1,0 +1,63 @@
+"""試作した手紙を機械で点検する（引用の一字一句・禁則の語）。
+
+使い方: python scripts/check_letters.py trials/v2/letters
+出力: 手紙ごとの点検結果（JSON）を標準出力へ。
+"""
+import json, re, sys, pathlib, unicodedata
+N = lambda x: unicodedata.normalize("NFKC", x)
+
+ev = [json.loads(l) for l in open("canon/evidence_v2.jsonl", encoding="utf-8")]
+qd = {e["id"]: e["quote_display"] for e in ev}
+allq = list(qd.values())
+
+MODERN = ["イノベーション", "ステークホルダー", "ガバナンス", "コンプライアンス", "サステナ", "ESG", "SDGs",
+          "マーケティング", "KPI", "DX", "ビジネスモデル", "ブランド", "プラットフォーム", "グローバル", "リスク",
+          "スタートアップ", "CEO", "ユーザー", "テクノロジー", "デジタル", "マネジメント", "パーパス"]
+UNVERIFIED = ["民間外交", "約500社", "五百社", "500社", "約五百"]
+PROCESS = ["persona", "evidence", "人格定義", "版", "照合"]
+
+def main(d):
+    out = []
+    for p in sorted(pathlib.Path(d).glob("*.md")):
+        t = p.read_text(encoding="utf-8")
+        body, _, tail = t.partition("この手紙はAIによる創作")
+        # 本文（署名まで）
+        sig = body.rfind("渋沢栄一")
+        main_text = body[:sig] if sig > 0 else body
+        quotes = re.findall(r"「([^「」]{12,})」", main_text)
+        # 引用ブロック（> で始まり、出典の（ ）行でないもの）
+        quotes += [l[1:].strip() for l in main_text.splitlines()
+                   if l.startswith(">") and not l[1:].strip().startswith(("（", "(", "—", "―"))
+                   and len(l[1:].strip()) >= 12 and "「" not in l]
+        bad, compat_only = [], []
+        for q in quotes:
+            qn = re.sub(r"（[^（）]*）$", "", q.strip()).strip()
+            if any(qn in a for a in allq):
+                continue
+            if any(N(qn) in N(a) for a in allq):
+                compat_only.append(qn)  # 異体字・互換漢字の正規化だけが違う
+            else:
+                bad.append(qn)
+        ids = sorted(set(re.findall(r"\b([VJBRS]\d+[a-z]?)\b", t)))
+        unknown_ids = [i for i in ids if i not in qd]
+        r = {
+            "file": p.name,
+            "chars_body": len(re.sub(r"\s", "", main_text)),
+            "quotes_checked": len(quotes),
+            "quotes_not_in_evidence": bad,
+            "quotes_compat_char_only": compat_only,
+            "cited_ids": ids,
+            "unknown_ids": unknown_ids,
+            "shikon_shosai": main_text.count("士魂商才"),
+            "dewa_arumaika": main_text.count("ではあるまいか"),
+            "kokka_shakai": main_text.count("国家社会"),
+            "sorobun_候": main_text.count("候"),
+            "modern_words": [w for w in MODERN if w in main_text],
+            "unverified_claims": [w for w in UNVERIFIED if w in main_text],
+            "process_words": [w for w in PROCESS if w in main_text],
+            "ends_with_kunshi": ("君子の商人" in main_text[-300:]) or ("小人の商売人" in main_text[-300:]),
+        }
+        out.append(r)
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+main(sys.argv[1])
