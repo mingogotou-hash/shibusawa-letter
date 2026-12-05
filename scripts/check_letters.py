@@ -64,6 +64,12 @@ def main(d):
             "nasai": main_text.count("なさい"),
             "kokka_or_kuni": len(re.findall(r"国家|国を|国の|一国", main_text)),
             "humble_S2": "別に学問がある訳ではない" in main_text,
+            "death_or_time_gap": re.findall(r"[^。]{0,20}(?:没し|没後|歿|世を去|死後|亡くな|百年の後|百年後|今の世)[^。]{0,15}", main_text),
+            "numbered_points": re.findall(r"第[一二三四五]に", main_text),
+            "count_summary": re.findall(r"(?:この|以上の|右の|此の)[二三四五]つ|[二三四]点", main_text),
+            "mie_boseki": ("三重紡績" in main_text) or ("綿花" in main_text),
+            "dotoku_keizai_goitsu": main_text.count("道徳経済合一"),
+            "odo": main_text.count("王道"),
             "ends_with_kunshi": ("君子の商人" in main_text[-300:]) or ("小人の商売人" in main_text[-300:]),
         }
         out.append(r)
