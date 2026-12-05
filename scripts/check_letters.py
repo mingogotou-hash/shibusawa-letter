@@ -1,12 +1,13 @@
 """試作した手紙を機械で点検する（引用の一字一句・禁則の語）。
 
-使い方: python scripts/check_letters.py trials/v2/letters
+使い方: python scripts/check_letters.py trials/v2/letters [canon/evidence_v3.jsonl]
 出力: 手紙ごとの点検結果（JSON）を標準出力へ。
 """
 import json, re, sys, pathlib, unicodedata
 N = lambda x: unicodedata.normalize("NFKC", x)
 
-ev = [json.loads(l) for l in open("canon/evidence_v2.jsonl", encoding="utf-8")]
+EVF = sys.argv[2] if len(sys.argv) > 2 else "canon/evidence_v2.jsonl"
+ev = [json.loads(l) for l in open(EVF, encoding="utf-8")]
 qd = {e["id"]: e["quote_display"] for e in ev}
 allq = list(qd.values())
 
@@ -55,6 +56,14 @@ def main(d):
             "modern_words": [w for w in MODERN if w in main_text],
             "unverified_claims": [w for w in UNVERIFIED if w in main_text],
             "process_words": [w for w in PROCESS if w in main_text],
+            "ids_in_body": sorted(set(re.findall(r"(?<![A-Za-z])((?:[VJBRSLE]\d+[a-z]?)|EP\d+)(?![A-Za-z0-9])", main_text))),
+            "blockquote_lines": sum(1 for l in main_text.splitlines() if l.startswith(">")),
+            "young_mitsubishi": bool(re.search(r"若[いき][^。]{0,40}(三菱|運賃|競争)|(三菱|運賃|競争)[^。]{0,40}若[いき]", main_text)),
+            "certainty_claims": re.findall(r"[^。]{0,20}(?:必ず(?:栄|長く栄|繁昌|報|戻)|自ず?から入|自然に入)[^。]{0,10}", main_text),
+            "masenu": main_text.count("ませぬ"),
+            "nasai": main_text.count("なさい"),
+            "kokka_or_kuni": len(re.findall(r"国家|国を|国の|一国", main_text)),
+            "humble_S2": "別に学問がある訳ではない" in main_text,
             "ends_with_kunshi": ("君子の商人" in main_text[-300:]) or ("小人の商売人" in main_text[-300:]),
         }
         out.append(r)
