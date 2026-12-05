@@ -21,7 +21,10 @@ jobs:
         shard: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v4
+      - id: n
+        run: echo "n=$(python3 -c "import pathlib;print(len(sorted(pathlib.Path('trials/grade/queue').glob('*.md'))[${{ matrix.shard }}::4]))")" >> $GITHUB_OUTPUT
       - name: build llama-server (CPU) and download the model
+        if: steps.n.outputs.n != '0'
         run: |
           set -e
           curl -fsSL -o /tmp/model.gguf "${{ matrix.model.url }}" &
@@ -31,11 +34,13 @@ jobs:
           wait
           ls -la /tmp/model.gguf; nproc; free -g
       - name: start server
+        if: steps.n.outputs.n != '0'
         run: |
           nohup /tmp/ll/build/bin/llama-server -m /tmp/model.gguf -c 8192 -t $(nproc) --port 8080 > /tmp/server.log 2>&1 &
           for i in $(seq 1 120); do curl -sf http://127.0.0.1:8080/health && break; sleep 5; done
           tail -3 /tmp/server.log
       - name: grade
+        if: steps.n.outputs.n != '0'
         run: |
           python3 scripts/grade_local.py ${{ matrix.model.label }} ${{ matrix.shard }} 4
           echo "=====RESULTS_BEGIN====="
