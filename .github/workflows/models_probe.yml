@@ -1,0 +1,22 @@
+name: models_probe
+on:
+  push:
+    branches: [claude/project-thread-lr8jnd]
+    paths: [.github/workflows/models_probe.yml]
+permissions:
+  contents: read
+  models: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          curl -sS https://models.github.ai/catalog/models -H "Authorization: Bearer $T" | jq -r '.[] | [.id, .rate_limit_tier, (.limits.max_input_tokens|tostring), (.limits.max_output_tokens|tostring)] | @tsv' | sort
+          for m in openai/gpt-4.1 openai/gpt-4.1-mini deepseek/DeepSeek-V3-0324 meta/Llama-4-Maverick-17B-128E-Instruct-FP8 mistral-ai/mistral-medium-2505 xai/grok-3-mini google/gemini; do
+            echo "== $m"
+            curl -sS https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $T" -H "Content-Type: application/json" \
+              -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"渋沢栄一の生年を数字だけで答えて\"}],\"max_tokens\":20}" | head -c 400; echo
+          done
+        env:
+          T: ${{ secrets.GITHUB_TOKEN }}
