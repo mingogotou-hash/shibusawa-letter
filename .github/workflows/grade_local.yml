@@ -27,8 +27,11 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           set -e
-          gh release download -R ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.zip' -D /tmp/ll
-          cd /tmp/ll && unzip -q *.zip
+          gh release view -R ggml-org/llama.cpp --json tagName,assets --jq '.tagName, (.assets[].name)' | grep -i ubuntu || true
+          A=$(gh release view -R ggml-org/llama.cpp --json assets --jq '.assets[].name' | grep -i 'ubuntu' | grep -i 'x64' | grep -viE 'vulkan|rocm|sycl|cuda|openvino|s390|arm' | head -1)
+          echo "asset: $A"
+          gh release download -R ggml-org/llama.cpp --pattern "$A" -D /tmp/ll
+          cd /tmp/ll && (unzip -q *.zip 2>/dev/null || tar xzf *.tar.gz)
           curl -fsSL -o /tmp/model.gguf "${{ matrix.model.url }}"
           ls -la /tmp/model.gguf; nproc; free -g
           SRV=$(find /tmp/ll -name llama-server -type f | head -1); chmod +x "$SRV"
