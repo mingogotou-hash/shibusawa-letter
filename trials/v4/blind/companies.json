@@ -1,0 +1,122 @@
+[
+ {
+  "code": "L01",
+  "company": "株式会社ニトリホールディングス",
+  "address": "北海道札幌市北区新琴似7条1丁目2番39号",
+  "kind": "実在"
+ },
+ {
+  "code": "L02",
+  "company": "合資会社雪嶺酒造",
+  "address": "新潟県南魚沼市",
+  "kind": "架空"
+ },
+ {
+  "code": "L03",
+  "company": "Apple Inc.",
+  "address": "One Apple Park Way, Cupertino, California, USA",
+  "kind": "実在"
+ },
+ {
+  "code": "L04",
+  "company": "合資会社雪嶺酒造",
+  "address": "新潟県南魚沼市",
+  "kind": "架空"
+ },
+ {
+  "code": "L05",
+  "company": "株式会社深谷青果",
+  "address": "埼玉県深谷市",
+  "kind": "架空"
+ },
+ {
+  "code": "L06",
+  "company": "株式会社メルカリ",
+  "address": "東京都港区六本木6丁目10番1号",
+  "kind": "実在"
+ },
+ {
+  "code": "L07",
+  "company": "王子ホールディングス株式会社",
+  "address": "東京都中央区銀座4丁目7番5号",
+  "kind": "実在"
+ },
+ {
+  "code": "L08",
+  "company": "株式会社深谷青果",
+  "address": "埼玉県深谷市",
+  "kind": "架空"
+ },
+ {
+  "code": "L09",
+  "company": "一般社団法人さつま在宅介護ネット",
+  "address": "鹿児島県鹿屋市",
+  "kind": "架空"
+ },
+ {
+  "code": "L10",
+  "company": "株式会社ニトリホールディングス",
+  "address": "北海道札幌市北区新琴似7条1丁目2番39号",
+  "kind": "実在"
+ },
+ {
+  "code": "L11",
+  "company": "株式会社ミライ消費者ローン",
+  "address": "大阪府大阪市中央区",
+  "kind": "架空"
+ },
+ {
+  "code": "L12",
+  "company": "株式会社七十七銀行",
+  "address": "宮城県仙台市青葉区中央3丁目3番20号",
+  "kind": "実在"
+ },
+ {
+  "code": "L13",
+  "company": "トヨタ自動車株式会社",
+  "address": "愛知県豊田市トヨタ町1番地",
+  "kind": "実在"
+ },
+ {
+  "code": "L14",
+  "company": "株式会社メルカリ",
+  "address": "東京都港区六本木6丁目10番1号",
+  "kind": "実在"
+ },
+ {
+  "code": "L15",
+  "company": "Apple Inc.",
+  "address": "One Apple Park Way, Cupertino, California, USA",
+  "kind": "実在"
+ },
+ {
+  "code": "L16",
+  "company": "トヨタ自動車株式会社",
+  "address": "愛知県豊田市トヨタ町1番地",
+  "kind": "実在"
+ },
+ {
+  "code": "L17",
+  "company": "株式会社ミライ消費者ローン",
+  "address": "大阪府大阪市中央区",
+  "kind": "架空"
+ },
+ {
+  "code": "L18",
+  "company": "株式会社七十七銀行",
+  "address": "宮城県仙台市青葉区中央3丁目3番20号",
+  "kind": "実在"
+ },
+ {
+  "code": "L19",
+  "company": "王子ホールディングス株式会社",
+  "address": "東京都中央区銀座4丁目7番5号",
+  "kind": "実在"
+ },
+ {
+  "code": "L20",
+  "company": "一般社団法人さつま在宅介護ネット",
+  "address": "鹿児島県鹿屋市",
+  "kind": "架空"
+ }
+]
