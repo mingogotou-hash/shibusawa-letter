@@ -70,6 +70,14 @@ def main(d):
             "mie_boseki": ("三重紡績" in main_text) or ("綿花" in main_text),
             "dotoku_keizai_goitsu": main_text.count("道徳経済合一"),
             "odo": main_text.count("王道"),
+            "paren_cite_after_quote": len(re.findall(r"」（[^）]{1,40}）", main_text)),
+            "denki_in_body": main_text.count("伝記資料"),
+            "markdown": [l for l in main_text.splitlines() if re.match(r"\s*(#|\*\*|- |\* )", l)],
+            "disclaimers": re.findall(r"[^。]{0,25}(?:請け合|指図する|指図では|目安を申す|内情を(?:存|知)らぬ)[^。]{0,10}", main_text),
+            "self_correction": re.findall(r"[^。、]{0,8}ならぬ(?:明治|大正|昭和)[^。、]{0,8}", main_text),
+            "closing_overused": [w for w in ("君子の商人", "小人の商", "真正の利殖", "この三つ", "この二つ") if w in main_text[-350:]],
+            "overused_quotes_in_body": sum(main_text.count(w) for w in ("真正の利殖", "君子の商人", "小人の商売人", "有無相通")),
+            "nenrai_goitsu": len(re.findall(r"年来[^。]{0,6}道徳経済合一", main_text)),
             "ends_with_kunshi": ("君子の商人" in main_text[-300:]) or ("小人の商売人" in main_text[-300:]),
         }
         out.append(r)
