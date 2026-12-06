@@ -1,0 +1,26 @@
+name: grade_gemini
+# Google Gemini の無料枠 API で手紙を採点する（ユーザー承認 2026-12-06）。
+# API キーはリポジトリの Secret（GEMINI_API_KEY）。読み取り専用で、結果はジョブのログに出す（リポジトリへは書き込まない）。
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-lr8jnd]
+    paths: [trials/grade/gemini_queue/**, scripts/grade_gemini.py, .github/workflows/grade_gemini.yml]
+permissions:
+  contents: read
+concurrency: { group: grade_gemini, cancel-in-progress: true }
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: grade
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "GEMINI_API_KEY is not set yet; skipping"; exit 0; fi
+          ls trials/grade/gemini_queue/*.md >/dev/null 2>&1 || { echo "queue is empty"; exit 0; }
+          echo "=====RESULTS_BEGIN====="
+          python3 scripts/grade_gemini.py
+          echo "=====RESULTS_END====="
