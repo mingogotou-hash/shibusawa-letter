@@ -13,7 +13,7 @@ import json, os, pathlib, re, sys, time, urllib.error, urllib.request
 
 KEY = os.environ["GEMINI_API_KEY"]
 BASE = "https://generativelanguage.googleapis.com/v1beta"
-PREFER = os.environ.get("GEMINI_MODELS", "gemini-2.5-pro,gemini-2.5-flash,gemini-2.0-flash").split(",")
+PREFER = os.environ.get("GEMINI_MODELS", "gemini-pro-latest,gemini-3.1-pro-preview,gemini-3.8-flash,gemini-flash-latest,gemini-2.5-flash").split(",")
 GAP = float(os.environ.get("GEMINI_GAP_SECONDS", "15"))
 
 
@@ -55,6 +55,9 @@ def generate(model, system, user):
                 print(f"HTTP {e.code}, retry in {wait}s: {msg}", file=sys.stderr)
                 time.sleep(wait)
                 continue
+            if e.code in (403, 404):  # このキーでは使えないモデル → 次のモデルへ
+                print(f"HTTP {e.code} for {model}: {msg}", file=sys.stderr)
+                raise RuntimeError("unavailable")
             raise SystemExit(f"HTTP {e.code}: {msg}")
     raise RuntimeError("quota")
 
@@ -73,7 +76,7 @@ def main():
                 raw = generate(models[0], rub_pair if pair else rub, text if pair else "## 採点する手紙\n\n" + text)
                 break
             except RuntimeError:
-                print(f"{models[0]} keeps hitting the quota; switching", file=sys.stderr)
+                print(f"{models[0]} is unavailable or out of quota; switching", file=sys.stderr)
                 models.pop(0)
                 if not models:
                     sys.exit("all models out of quota")
