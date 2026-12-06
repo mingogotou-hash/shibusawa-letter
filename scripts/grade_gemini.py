@@ -8,7 +8,8 @@
 
 モデルは、API が返す一覧から GEMINI_MODELS の順に、使えるものを選ぶ。
 無料枠の毎分の上限を超えないよう、呼び出しの間を空ける。429 のときは待って再試行する。
-2026-12-06 の初回: Pro 系は無料枠が使えず（429）、Flash 系は1モデルにつき1日20回前後で日次の上限に当たった。
+2026-12-06: Pro 系は無料枠が使えず（429）。Flash 系は1モデルにつき1日20回（GenerateRequestsPerDayPerProjectPerModel-FreeTier）。
+2通並べの比較で順番に引きずられにくかったのは gemini-flash-latest（v4/v5 で5社とも両順で一致）。3-flash-preview は20回中18回Aを選んだ。
 日次の上限（PerDay）に当たったら待たずに次のモデルへ移る。どのモデルで採点したかは結果の "model" に残る。
 処理の順は GEMINI_ORDER の接頭辞の順（大事なものから）。
 """
@@ -16,7 +17,7 @@ import json, os, pathlib, re, sys, time, urllib.error, urllib.request
 
 KEY = os.environ["GEMINI_API_KEY"]
 BASE = "https://generativelanguage.googleapis.com/v1beta"
-PREFER = os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3-flash-preview,gemini-flash-latest,gemma-4-31b-it").split(",")
+PREFER = os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3-flash-preview,gemma-4-31b-it").split(",")
 GAP = float(os.environ.get("GEMINI_GAP_SECONDS", "15"))
 ORDER = os.environ.get("GEMINI_ORDER", "PC,PW,LW,PV,L").split(",")
 
@@ -98,7 +99,9 @@ def main():
                 print(f"{models[0]} is unavailable or out of quota; switching", file=sys.stderr)
                 models.pop(0)
                 if not models:
-                    sys.exit("all models out of quota")
+                    # 無料枠の1日の上限。ここまでの結果は出力済みなので、失敗にはしない（残りは翌日に回す）
+                    print("all models out of quota; stopping here (remaining files: run again tomorrow)", file=sys.stderr)
+                    return
         model = models[0]
         try:
             res = json.loads(re.search(r"\{.*\}", raw, re.S).group(0)); ok = True
