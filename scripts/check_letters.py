@@ -78,6 +78,12 @@ def main(d):
             "closing_overused": [w for w in ("君子の商人", "小人の商", "真正の利殖", "この三つ", "この二つ") if w in main_text[-350:]],
             "overused_quotes_in_body": sum(main_text.count(w) for w in ("真正の利殖", "君子の商人", "小人の商売人", "有無相通")),
             "nenrai_goitsu": len(re.findall(r"年来[^。]{0,6}道徳経済合一", main_text)),
+            # v6: persona の例文が決まり文句になったもの、説明くさい出典の言い方
+            "stock_phrases": {w: main_text.count(w) for w in ("次に申したいのは", "道徳と経済を一致させ", "がよろしい", "要するに", "故に", "例えば") if main_text.count(w)},
+            "media_explained": re.findall(r"[^。、]{0,10}(?:竜門社の雑誌|竜門雑誌|銀行通信録|へ載った|に載った|へ寄せた一文)[^。、]{0,6}", main_text),
+            "taisho2_danwa": main_text.count("大正二年の談話"),
+            "kourii_consumer": bool(re.search(r"高利", main_text)) and bool(re.search(r"消費者|個人|カード|ローン|貸金", main_text)),
+            "mansai_age": re.findall(r"[0-9０-９]{2}歳", main_text),
             "ends_with_kunshi": ("君子の商人" in main_text[-300:]) or ("小人の商売人" in main_text[-300:]),
         }
         out.append(r)
