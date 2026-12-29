@@ -26,7 +26,32 @@ def hit_any(words, text):
     return any(w and w in text for w in words)
 
 
-def check(path, stock, marks=None, to="", industry=""):
+EX_NOUNS = ["三本木", "広沢", "宮喜八", "開墾", "斯文会", "服部", "独逸", "民無信不立", "商店雑誌", "労働組合", "中間性"]
+
+
+def exemplar_hits(body, exdir, n=8):
+    """手本（canon/exemplars_v9）の字句や中身を写していないかを見る。"""
+    import glob
+    flat = re.sub(r"\s", "", body)
+    hits = []
+    grams = set()
+    for f in glob.glob(f"{exdir}/*.md"):
+        t = open(f, encoding="utf-8").read().split("---", 1)[-1]
+        t = re.sub(r"\s", "", t)
+        grams |= {t[i:i + n] for i in range(len(t) - n + 1)}
+    copied = sorted({flat[i:i + n] for i in range(len(flat) - n + 1)} & grams)
+    copied = [c for c in copied if len(re.findall(r"[\u4e00-\u9fff]", c)) >= 3]
+    if copied:
+        hits.append({"kind": "手本の字句を写した", "what": "、".join(copied[:5]),
+                     "fix": "手本は語り口と論の運びを見るためのもので、字句を写さない。自分の言葉で書き直す。"})
+    nouns = [w for w in EX_NOUNS if w in flat]
+    if nouns:
+        hits.append({"kind": "手本の中身を持ち込んだ", "what": "、".join(nouns),
+                     "fix": "手本の出来事や話題（三本木の開墾、斯文会の講演、労働組合の談話）を手紙の材料にしない。宛先に当たる台帳の話で書く。宛先が本当にその話を要するときだけ残す。"})
+    return hits
+
+
+def check(path, stock, marks=None, to="", industry="", exdir=None):
     body, tail = split(path)
     ids = set(re.findall(r"(?<![A-Za-z0-9])((?:[VJBRSLE]\d+[a-z]?))(?![A-Za-z0-9])", tail))
     quotes_in_body = re.findall(r"「([^」]{6,})」", body)
@@ -79,6 +104,8 @@ def check(path, stock, marks=None, to="", industry=""):
         elif found:
             hits.append({"kind": name, "what": "、".join(sorted(set(found)))[:60],
                          "fix": "現代の制度や企業倫理の語で処置を書いている。本人の言葉（道理、信用、合本、公益、帳面、約定など）と、本人の時代にもあった手立てで書き直す。" if name.startswith("現代") else "persona の禁則にある型。書き直す。"})
+    if exdir:
+        hits += exemplar_hits(body, exdir)
     return hits
 
 
@@ -89,11 +116,12 @@ def main():
     ap.add_argument("--marks")
     ap.add_argument("--to", default="")
     ap.add_argument("--industry", default="")
+    ap.add_argument("--exemplars", help="手本のディレクトリ（v9 以降）")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     stock = json.load(open(a.stock, encoding="utf-8"))
     marks = json.load(open(a.marks, encoding="utf-8")) if a.marks else None
-    hits = check(a.path, stock, marks, a.to, a.industry)
+    hits = check(a.path, stock, marks, a.to, a.industry, a.exemplars)
     if a.json:
         print(json.dumps({"file": a.path, "rewrite": bool(hits), "hits": hits}, ensure_ascii=False, indent=1))
     else:
