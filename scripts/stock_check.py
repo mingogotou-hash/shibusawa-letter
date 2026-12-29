@@ -1,14 +1,18 @@
-"""書いた手紙1通を、これまでの試作の「使い回し」（canon/stock_v7.json）と照らし、書き直しの指示を出す。
+"""書いた手紙1通を、これまでの試作の「使い回し」と照らし、書き直しの指示を出す。
 
-使い方: python scripts/stock_check.py <手紙.md> [--json]
-終了コード: 書き直しが要らなければ 0、要れば 1。
+使い方:
+  v7: python scripts/stock_check.py <手紙.md>
+  v8: python scripts/stock_check.py <手紙.md> --stock canon/stock_v8.json --marks canon/episode_marks_v8.json \
+        --to "<社名 所在地>" --industry "<業種>"
+  --json を付けると JSON で出す。終了コード: 書き直しが要らなければ 0、要れば 1。
 
-手紙を書くAIは、書き終えたらこれを走らせ、指示に従って書き直す（persona_v7「書く前の手順」5）。
-1通だけを見ても使い回しは分からないので、過去の手紙で宛先をまたいで繰り返し出たものを物差しにする。
+1通だけを見ても使い回しは分からないので、過去の手紙で宛先をまたいで繰り返し出たもの（stock_vN.json）を物差しにする。
+v8 では、経験談（台帳の EP）ごとの目印の語と当たりの宛先（episode_marks_v8.json）も使い、
+  - 当たりでない宛先に経験談を持ち込んだら（縁のこじつけ）指摘する
+  - 社名・所在地・業種で当たる話があるのに、どれも使っていなければ指摘する
+  - その宛先で当たりの経験談に結びついた引用は、使い回しの引用として数えない
 """
-import json, re, sys
-
-STOCK = json.load(open("canon/stock_v7.json", encoding="utf-8"))
+import argparse, json, re, sys
 
 
 def split(path):
@@ -18,38 +22,80 @@ def split(path):
     return "\n".join(lines[:last]), "\n".join(lines[last:])
 
 
-def check(path):
+def hit_any(words, text):
+    return any(w and w in text for w in words)
+
+
+def check(path, stock, marks=None, to="", industry=""):
     body, tail = split(path)
     ids = set(re.findall(r"(?<![A-Za-z0-9])((?:[VJBRSLE]\d+[a-z]?))(?![A-Za-z0-9])", tail))
     quotes_in_body = re.findall(r"「([^」]{6,})」", body)
     flat = re.sub(r"\s", "", body)
     hits = []
-    for i in sorted(ids & set(STOCK["quotes"])):
+    home_quotes, used, home = set(), {}, {}
+    if marks:
+        for ep, m in marks.items():
+            if ep.startswith("_"):
+                continue
+            by_place, by_ind = hit_any(m["place"], to), hit_any(m["industry"], industry + " " + to)
+            home[ep] = "place" if by_place else ("industry" if by_ind else None)
+            n = sum(flat.count(w) for w in m["marks"])
+            if n:
+                used[ep] = n
+            if home[ep]:
+                home_quotes |= set(m.get("quotes", []))
+        for ep, n in used.items():
+            if not home[ep]:
+                hits.append({"kind": "宛先の外の経験談", "what": f"{ep} {marks[ep]['name']}",
+                             "fix": "この話は、この宛先の社名・所在地・業種のどれにも当たらない。縁を作らず、宛先の業に一番近い台帳の話に替える（episodes の接点表と「向いている宛先」を見直す）。"})
+            elif home[ep] == "place" and not hit_any(marks[ep]["industry"], industry + " " + to) and n >= 3:
+                hits.append({"kind": "所在地だけの縁を広げすぎ", "what": f"{ep} {marks[ep]['name']}",
+                             "fix": "所在地が同じというだけの縁で、話の中心にしている。一言触れるにとどめ、論は宛先の業に近い話で進める。"})
+        for kind in ("place", "industry"):
+            req = [ep for ep, m in marks.items() if not ep.startswith("_") and m.get("required_if") == kind and home.get(ep) == kind]
+            if req and not any(ep in used for ep in req):
+                hits.append({"kind": "当たりの接点を使っていない", "what": "、".join(f"{ep} {marks[ep]['name']}" for ep in req),
+                             "fix": "この宛先には台帳の接点表で当たる話がある。少なくとも1つを本文に入れる（史実は台帳どおりに）。"})
+    for i in sorted(ids & set(stock["quotes"]) - home_quotes):
         hits.append({"kind": "使い回しの引用", "what": i,
-                     "fix": f"{i} はこれまでの試作で10通に{STOCK['quotes'][i]}通の割で出た。宛先の事情がこの語を必要としているのでなければ、宛先の業や土地に結びつく別の引用に替えるか、引用をやめて自分の経験で語る。"})
-    if len(quotes_in_body) > STOCK["max_quotes"]:
+                     "fix": f"{i} はこれまでの試作で10通に{stock['quotes'][i]}通の割で出た。宛先の事情がこの語を必要としているのでなければ、宛先の業や土地に結びつく別の引用に替えるか、引用をやめて自分の経験で語る。"})
+    if len(quotes_in_body) > stock["max_quotes"]:
         hits.append({"kind": "引用が多い", "what": f"{len(quotes_in_body)}か所",
-                     "fix": f"引用は{STOCK['max_quotes']}つまで。宛先に一番効くものを残し、他は地の文にするか削る。"})
-    for ph in STOCK["phrases"]:
+                     "fix": f"引用は{stock['max_quotes']}つまで。宛先に一番効くものを残し、他は地の文にするか削る。"})
+    for ph in stock["phrases"]:
         if re.sub(r"\s", "", ph) in flat:
             hits.append({"kind": "使い回しの言い回し", "what": ph, "fix": "これまでの手紙に何度も出た言い回し。同じ中身を、この宛先の事情に引き付けた別の言葉で書く。"})
-    for name, rx in STOCK["patterns"].items():
+    for name, rx in stock["patterns"].items():
         found = re.findall(rx, body)
         found = [f if isinstance(f, str) else "".join(f) for f in found]
         if name == "重役会への定期報告":
-            if len(found) > STOCK["max_report_pattern"]:
+            if len(found) > stock["max_report_pattern"]:
                 hits.append({"kind": name, "what": f"{len(found)}か所",
                              "fix": "処置が「定期に重役会へ報告」の型に寄っている。2つまでにし、他は業の現場の単位（店・車種・一件の貸付・仕込み・職員一人の受け持ちなど）での取り決めに書き直す。"})
+        elif name == "自分の言葉を年つきで引く":
+            if len(found) > stock.get("max_dated_self_quote", 1):
+                hits.append({"kind": name, "what": f"{len(found)}か所",
+                             "fix": "「何年の何々で私は『…』と申しました」の形が重なっている。年と場面を添えるのは1か所だけにし、他は年を言わずに語るか、引用をやめて地の文にする。"})
         elif found:
-            hits.append({"kind": name, "what": "、".join(sorted(set(found)))[:60], "fix": "persona の禁則にある型。書き直す。"})
+            hits.append({"kind": name, "what": "、".join(sorted(set(found)))[:60],
+                         "fix": "現代の制度や企業倫理の語で処置を書いている。本人の言葉（道理、信用、合本、公益、帳面、約定など）と、本人の時代にもあった手立てで書き直す。" if name.startswith("現代") else "persona の禁則にある型。書き直す。"})
     return hits
 
 
 def main():
-    path = sys.argv[1]
-    hits = check(path)
-    if "--json" in sys.argv:
-        print(json.dumps({"file": path, "rewrite": bool(hits), "hits": hits}, ensure_ascii=False, indent=1))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("path")
+    ap.add_argument("--stock", default="canon/stock_v7.json")
+    ap.add_argument("--marks")
+    ap.add_argument("--to", default="")
+    ap.add_argument("--industry", default="")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args()
+    stock = json.load(open(a.stock, encoding="utf-8"))
+    marks = json.load(open(a.marks, encoding="utf-8")) if a.marks else None
+    hits = check(a.path, stock, marks, a.to, a.industry)
+    if a.json:
+        print(json.dumps({"file": a.path, "rewrite": bool(hits), "hits": hits}, ensure_ascii=False, indent=1))
     else:
         if not hits:
             print("書き直し不要")
