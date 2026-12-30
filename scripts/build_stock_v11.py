@@ -93,7 +93,8 @@ def main():
         "max_report_pattern": 2,
         "max_dated_self_quote": 1,
     }
-    out["quotes"].setdefault("J12d", 0.3)  # v10 の下書きで3通に出た（清書で2通から外した）
+    out["quotes"].setdefault("J12d", 0.3)
+    out["quotes"].setdefault("J12a", 0.3)  # J12d と同じ文（版違い）。v11 の清書で2通に出た  # v10 の下書きで3通に出た（清書で2通から外した）
     json.dump(out, open("canon/stock_v11.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("quotes", out["quotes"])
     print("phrases", len(out["phrases"]))
