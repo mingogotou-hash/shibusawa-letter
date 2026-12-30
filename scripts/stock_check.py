@@ -76,6 +76,16 @@ def check(path, stock, marks=None, to="", industry="", exdir=None):
             elif home[ep] == "place" and not hit_any(marks[ep]["industry"], industry + " " + to) and n >= 3:
                 hits.append({"kind": "所在地だけの縁を広げすぎ", "what": f"{ep} {marks[ep]['name']}",
                              "fix": "所在地が同じというだけの縁で、話の中心にしている。一言触れるにとどめ、論は宛先の業に近い話で進める。"})
+        paras = [x for x in body.split("\n") if x.strip()]
+        if len(paras) > 3:
+            head = re.sub(r"\s", "", paras[1])  # paras[0] は宛名。最初の段落だけで触れた縁を見る
+            rest = re.sub(r"\s", "", "".join(paras[2:]))
+            for ep, m in marks.items():
+                if ep.startswith("_"):
+                    continue
+                if hit_any(m["marks"], head) and not hit_any(m["marks"], rest):
+                    hits.append({"kind": "書き出しの縁が本題に効いていない", "what": f"{ep} {m['name']}",
+                                 "fix": "書き出しで触れた縁の話が、本文の論にも処置にも出てこない（v10 の採点で、札幌・新潟・大阪の縁が付け足しと読まれた）。その話を本文の論に使うか、書き出しから外して宛先の業の話から入る。"})
         for kind in ("place", "industry"):
             req = [ep for ep, m in marks.items() if not ep.startswith("_") and m.get("required_if") == kind and home.get(ep) == kind]
             if req and not any(ep in used for ep in req):
@@ -105,6 +115,13 @@ def check(path, stock, marks=None, to="", industry="", exdir=None):
             if found:
                 hits.append({"kind": name, "what": "、".join(found)[:80],
                              "fix": "宛先の内情を知らないと断る文を消す。知らない事柄は「承るところでは」で受けるか、書かない（persona 手順0の ex3）。"})
+        elif name.startswith("結びの望み型"):
+            paras = [x for x in body.split("\n") if x.strip()]
+            last2 = "".join(paras[-2:]) if len(paras) > 2 else ""
+            fin = re.findall(rx, last2)
+            if fin:
+                hits.append({"kind": name, "what": "、".join(fin)[:80],
+                             "fix": "結びが「〜であってほしい／願っております」と宛先の理想の姿を描く型になっている（v10 で大半の手紙がこの形）。望みを述べずに、入力の結びの型の番号どおりに締める（最初の一歩を頼む、経験談の結末、持論とその限り、筆を執った次第など）。"})
         elif name.startswith("論語と算盤の地の文"):
             if found:
                 hits.append({"kind": name, "what": "、".join(found)[:80],
