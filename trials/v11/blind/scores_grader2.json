@@ -1,0 +1,242 @@
+[
+ {
+  "code": "L01",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 4
+  },
+  "total_0_100": 83
+ },
+ {
+  "code": "L02",
+  "scores": {
+   "thought": 5,
+   "voice": 4,
+   "quotes": 3,
+   "practical": 5,
+   "fit": 5,
+   "history": 4
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L03",
+  "scores": {
+   "thought": 5,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 5
+  },
+  "total_0_100": 90
+ },
+ {
+  "code": "L04",
+  "scores": {
+   "thought": 5,
+   "voice": 4,
+   "quotes": 3,
+   "practical": 5,
+   "fit": 5,
+   "history": 5
+  },
+  "total_0_100": 90
+ },
+ {
+  "code": "L05",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 5,
+   "history": 5
+  },
+  "total_0_100": 90
+ },
+ {
+  "code": "L06",
+  "scores": {
+   "thought": 4,
+   "voice": 3,
+   "quotes": 3,
+   "practical": 4,
+   "fit": 4,
+   "history": 4
+  },
+  "total_0_100": 73
+ },
+ {
+  "code": "L07",
+  "scores": {
+   "thought": 5,
+   "voice": 3,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 5,
+   "history": 4
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L08",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 3,
+   "fit": 4,
+   "history": 3
+  },
+  "total_0_100": 73
+ },
+ {
+  "code": "L09",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 3,
+   "history": 4
+  },
+  "total_0_100": 80
+ },
+ {
+  "code": "L10",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 4
+  },
+  "total_0_100": 83
+ },
+ {
+  "code": "L11",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 5,
+   "history": 3
+  },
+  "total_0_100": 83
+ },
+ {
+  "code": "L12",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 3,
+   "practical": 5,
+   "fit": 3,
+   "history": 4
+  },
+  "total_0_100": 77
+ },
+ {
+  "code": "L13",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 4,
+   "fit": 3,
+   "history": 5
+  },
+  "total_0_100": 80
+ },
+ {
+  "code": "L14",
+  "scores": {
+   "thought": 5,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 4,
+   "fit": 5,
+   "history": 4
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L15",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 5,
+   "history": 4
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L16",
+  "scores": {
+   "thought": 5,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 5
+  },
+  "total_0_100": 90
+ },
+ {
+  "code": "L17",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 5,
+   "history": 4
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L18",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 5
+  },
+  "total_0_100": 87
+ },
+ {
+  "code": "L19",
+  "scores": {
+   "thought": 5,
+   "voice": 3,
+   "quotes": 4,
+   "practical": 5,
+   "fit": 4,
+   "history": 4
+  },
+  "total_0_100": 83
+ },
+ {
+  "code": "L20",
+  "scores": {
+   "thought": 4,
+   "voice": 4,
+   "quotes": 5,
+   "practical": 5,
+   "fit": 5,
+   "history": 5
+  },
+  "total_0_100": 93
+ }
+]
