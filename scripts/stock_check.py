@@ -101,6 +101,14 @@ def check(path, stock, marks=None, to="", industry="", exdir=None):
             if len(found) > stock.get("max_dated_self_quote", 1):
                 hits.append({"kind": name, "what": f"{len(found)}か所",
                              "fix": "「何年の何々で私は『…』と申しました」の形が重なっている。年と場面を添えるのは1か所だけにし、他は年を言わずに語るか、引用をやめて地の文にする。"})
+        elif name.startswith("断り書き"):
+            if found:
+                hits.append({"kind": name, "what": "、".join(found)[:80],
+                             "fix": "宛先の内情を知らないと断る文を消す。知らない事柄は「承るところでは」で受けるか、書かない（persona 手順0の ex3）。"})
+        elif name.startswith("論語と算盤の地の文"):
+            if found:
+                hits.append({"kind": name, "what": "、".join(found)[:80],
+                             "fix": "章句だけを「 」に入れる。「…といふ句がある」まで括弧に入れない。"})
         elif found:
             hits.append({"kind": name, "what": "、".join(sorted(set(found)))[:60],
                          "fix": "現代の制度や企業倫理の語で処置を書いている。本人の言葉（道理、信用、合本、公益、帳面、約定など）と、本人の時代にもあった手立てで書き直す。" if name.startswith("現代") else "persona の禁則にある型。書き直す。"})
