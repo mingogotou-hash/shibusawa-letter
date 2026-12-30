@@ -122,6 +122,10 @@ def check(path, stock, marks=None, to="", industry="", exdir=None):
             if fin:
                 hits.append({"kind": name, "what": "、".join(fin)[:80],
                              "fix": "結びが「〜であってほしい／願っております」と宛先の理想の姿を描く型になっている（v10 で大半の手紙がこの形）。望みを述べずに、入力の結びの型の番号どおりに締める（最初の一歩を頼む、経験談の結末、持論とその限り、筆を執った次第など）。"})
+        elif name.startswith("道理と利益の言い直し"):
+            if found:
+                hits.append({"kind": name, "what": "、".join(found)[:100],
+                             "fix": "道理と利益（経済）が一つだ、離れぬ、と結論を言い直す一文。v11 で7通に出た定型。この文を削り、その前の経験談で本人が何を選び何を捨てたか、その理由の側を厚くする（persona 禁則23）。"})
         elif name.startswith("論語と算盤の地の文"):
             if found:
                 hits.append({"kind": name, "what": "、".join(found)[:80],
