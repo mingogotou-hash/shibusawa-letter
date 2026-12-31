@@ -8,6 +8,6 @@ const lists = process.argv.slice(2).length ? process.argv.slice(2).map((a) => a.
 await Promise.all(lists.flatMap((l) => cs.map((c) => [c, l])).map(async ([c, l], i) => {
   await new Promise((r) => setTimeout(r, i * 2000));
   const t = Date.now(), logs = [];
-  const r = await makeLetter({ date: "2027年1月1日", ...c }, call, (m) => logs.push(m.slice(0, 1200)), l);
+  const r = await makeLetter({ date: "2027年1月1日", ...c }, call, (m) => logs.push(m.slice(0, 1200)), l ? { writerList: l } : {});
   console.log("RESULT " + JSON.stringify({ company: c.company, sec: Math.round((Date.now() - t) / 1000), ...r, logs }));
 }));

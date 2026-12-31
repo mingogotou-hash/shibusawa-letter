@@ -48,8 +48,8 @@ function show(l) {
 form.addEventListener("submit", async (ev) => {
   ev.preventDefault();
   button.disabled = true;
-  say("手紙を書いています。1分ほどかかることがあります。");
-  const slow = setTimeout(() => say("まだ書いています。書いた助言を点検し、必要なら書き直しています。"), 45000);
+  say("手紙を書いています。1分ほど、混んでいると3分ほどかかります。");
+  const slow = setTimeout(() => say("まだ書いています。このままお待ちください。"), 45000);
   try {
     const r = await fetch("/api/letter", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ company: $("#company").value, address: $("#address").value, industry: sel.value }) });
     const d = await r.json();

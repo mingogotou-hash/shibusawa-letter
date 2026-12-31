@@ -85,32 +85,41 @@ export function compose(req, d) {
     episode: { original: e.original, gist: e.gist, sources: e.sources }, outlook: { sources: o.sources } };
 }
 
-// call(model, {system,user}, opts) は文字列を返すか、例外を投げる
+// call(model, {system,user}, opts) は文字列を返すか、例外を投げる。
+// 混雑（503）は数秒で空くことがあるので、期限まで順に回して待つ。上限（429）に当たったモデルは飛ばす。
 export async function firstWorking(models, prompt, call, opts) {
-  for (const m of models) {
-    try { return { model: m, data: parseJson(await call(m, prompt, opts)) }; } catch (e) { opts?.log?.(`${m}: ${e.message}`); }
+  let left = [...models];
+  for (let pass = 0; left.length; pass++) {
+    if (pass) await new Promise((r) => setTimeout(r, opts.wait ?? 6000));
+    for (const m of [...left]) {
+      const remain = opts.deadline - Date.now();
+      if (remain < 5000) return null;
+      try { return { model: m, data: parseJson(await call(m, prompt, { ...opts, timeout: Math.min(opts.timeout, remain) })) }; }
+      catch (e) { opts.log?.(`${m}: ${e.message}`); if (/HTTP 4/.test(e.message)) left = left.filter((x) => x !== m); }
+    }
   }
   return null;
 }
 
-export async function review(req, d, call, log) {
-  const r = await firstWorking(REVIEWERS, reviewPrompt(req, d), call, { temperature: 0, timeout: 25000, log });
+export async function review(req, d, call, log, deadline = Date.now() + 60000, wait) {
+  const r = await firstWorking(REVIEWERS, reviewPrompt(req, d), call, { temperature: 0, timeout: 25000, log, deadline, wait });
   if (!r || !Array.isArray(r.data.problems)) return null; // 点検できないときは出さない
   return r.data.problems;
 }
 
-export async function makeLetter(input, call, log = () => {}, writerList = WRITERS) {
+export async function makeLetter(input, call, log = () => {}, { writerList = WRITERS, limit = 170000, wait } = {}) {
+  const deadline = Date.now() + limit;
   const req = { company: cleanInput(input.company, 60), address: cleanInput(input.address, 80), date: input.date };
   req.industry = INDUSTRIES.includes(input.industry) ? input.industry : guessIndustry(req.company);
   if (!req.company || !req.address) return { error: "input" };
   let writers = [...writerList], problems = [];
   for (let round = 0; round < 3 && writers.length; round++) {
-    const w = await firstWorking(writers, writerPrompt(req, problems), call, { temperature: 0.9, timeout: 60000, log });
+    const w = await firstWorking(writers, writerPrompt(req, problems), call, { temperature: 0.9, timeout: 60000, log, deadline: deadline - 20000, wait });
     if (!w) return { error: "busy" };
     writers = [...writers.slice(writers.indexOf(w.model) + 1), w.model]; // 書き直しは次のモデルから
     problems = mechanicalProblems(req, w.data);
     if (!problems.length) {
-      const r = await review(req, w.data, call, log);
+      const r = await review(req, w.data, call, log, deadline, wait);
       if (!r) return { error: "busy" };
       problems = r.map((x) => `${x.quote}：${x.reason}`);
       if (!problems.length) return { letter: compose(req, w.data), meta: { model: w.model, round, ...w.data, industry: req.industry } };
