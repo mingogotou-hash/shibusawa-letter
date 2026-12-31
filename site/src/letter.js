@@ -99,11 +99,11 @@ export async function review(req, d, call, log) {
   return r.data.problems;
 }
 
-export async function makeLetter(input, call, log = () => {}) {
+export async function makeLetter(input, call, log = () => {}, writerList = WRITERS) {
   const req = { company: cleanInput(input.company, 60), address: cleanInput(input.address, 80), date: input.date };
   req.industry = INDUSTRIES.includes(input.industry) ? input.industry : guessIndustry(req.company);
   if (!req.company || !req.address) return { error: "input" };
-  let writers = [...WRITERS], problems = [];
+  let writers = [...writerList], problems = [];
   for (let round = 0; round < 3 && writers.length; round++) {
     const w = await firstWorking(writers, writerPrompt(req, problems), call, { temperature: 0.9, timeout: 60000, log });
     if (!w) return { error: "busy" };

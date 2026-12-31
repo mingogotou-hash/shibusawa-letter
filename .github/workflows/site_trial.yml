@@ -16,4 +16,4 @@ jobs:
         with: { node-version: 22 }
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: for t in $(cat site/test/run.txt); do echo "== $t"; node "site/test/$t.mjs"; done
+        run: while read -r t a; do echo "== $t $a"; node "site/test/$t.mjs" $a; done < site/test/run.txt
