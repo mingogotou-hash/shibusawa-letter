@@ -1,7 +1,7 @@
 """会社名と所在地から、その場で手紙を書かせる試し書き（Gemini 無料枠、GitHub Actions 用）。結果はログに1行1件の JSON。
 slot: AI は話と見通しを選び、挨拶と助言だけを書く。話と見通しの段落は照合済みの文をそのまま差し込む。
 free: 同じ資料を渡し、手紙全体を AI が書く。"""
-import json, os, pathlib, re, sys, time, urllib.error, urllib.request
+import concurrent.futures as cf, json, os, pathlib, re, sys, time, urllib.error, urllib.request
 D = pathlib.Path("trials/live"); KEY = os.environ["GEMINI_API_KEY"]
 BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 LIB = json.loads((D/"library.json").read_text()); C = json.loads((D/"config.json").read_text())
@@ -11,9 +11,18 @@ OUT = "\n".join(f"[{k}]（向く宛先: {v['for']}）{v['text']}" for k, v in LI
 MAT = f"\n# 使ってよい話（原文と照合済み）\n{EPS}\n\n# 使ってよい見通し（国の資料で確認済み）\n{OUT}\n"
 SLOT = """
 # 書き方
-この会社に一番効く話と見通しを一つずつ選ぶ。話と見通しの段落は、選んだ文がそのまま手紙に入る。あなたが書くのは挨拶と助言だけ。話や見通しの中身を助言で繰り返さず、つなげる。
+この会社に一番効く話と見通しを一つずつ選ぶ。話と見通しの段落は、選んだ文がそのまま手紙に入る。あなたが書くのは挨拶と助言だけ。話と見通しの文はすでに手紙に入っているので、書き写さない。宛名も書かない。
 次の JSON だけを出す。
 {"industry":"名前から分かる仕事。分からなければ空","episode":"E..","outlook":"O..","why":"選んだ理由を一文","greeting":"挨拶。60〜120字。日付の季節と土地の様子、相手の仕事へのねぎらい","advice":"助言。230〜330字。見通しがこの会社の仕事に何をもたらすかを一文で受けてから、手放すものを言う"}
+"""
+REVISE = """
+# 直し
+下の下書きを厳しく読み、次に当たるところを直して、同じ JSON の形で greeting と advice を出し直す。
+- 手放すものが、別の業種の会社にもそのまま言えるほどぼんやりしている（この仕事の現場の物や場面の言葉で言い直す）
+- 話のどこが助言につながるのか読み取れない
+- 手本の文を写している（「まず反対の声が上がるはずです」「他社にない強みを手放すことになります」など）
+- 見通しや話を書き写している。渡された話にない史実を足している。会社の内情を知っているように書いている
+- 失うものを書いていない。言い切っていない
 """
 FREE = """
 # 書き方
@@ -35,16 +44,22 @@ def gen(model, system, user):
             return None, {}
     return None, {}
 def main():
-    for model in C["models"]:
+    with cf.ThreadPoolExecutor(8) as ex: list(ex.map(run, C["models"]))
+def run(model):
+    if True:
         for c in C["companies"]:
             if c["id"] not in C["ids"]: continue
-            for mode in C["modes"]:
+            for mode in C["models"][model]:
                 t = time.time()
-                raw, u = gen(model, COMMON+MAT+(SLOT if mode == "slot" else FREE), f"会社名: {c['name']}\n本社所在地: {c['address']}\n手紙の日付: {c['date']}")
+                raw, u = gen(model, COMMON+MAT+(FREE if mode == "free" else SLOT), f"会社名: {c['name']}\n本社所在地: {c['address']}\n手紙の日付: {c['date']}")
                 r = {"id": c["id"], "name": c["name"], "model": model, "mode": mode, "sec": round(time.time()-t, 1), "in": u.get("promptTokenCount"), "out": u.get("candidatesTokenCount"), "think": u.get("thoughtsTokenCount")}
+                if mode == "slot2" and raw:
+                    first = raw
+                    raw, u2 = gen(model, COMMON+MAT+SLOT+REVISE, f"会社名: {c['name']}\n本社所在地: {c['address']}\n手紙の日付: {c['date']}\n\n下書き:\n{first}")
+                    r["sec"] = round(time.time()-t, 1)
                 try:
                     d = json.loads(re.search(r"\{.*\}", raw, re.S).group(0)); r.update(d)
-                    if mode == "slot": r["letter"] = "\n\n".join([d["greeting"], LIB["episodes"][d["episode"]]["text"], LIB["outlooks"][d["outlook"]]["text"], d["advice"]])
+                    if mode != "free": r["letter"] = "\n\n".join([d["greeting"], LIB["episodes"][d["episode"]]["text"], LIB["outlooks"][d["outlook"]]["text"], d["advice"]])
                 except Exception as e: r["error"] = repr(e); r["raw"] = (raw or "")[:500]
-                print("RESULT "+json.dumps(r, ensure_ascii=False), flush=True); time.sleep(8)
+                print("RESULT "+json.dumps(r, ensure_ascii=False), flush=True); time.sleep(5)
 main()
