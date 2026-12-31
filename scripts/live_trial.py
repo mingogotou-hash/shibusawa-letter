@@ -36,11 +36,11 @@ def gen(model, system, user):
     for a in range(3):
         try:
             r = urllib.request.Request(f"{BASE}/{model}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": KEY})
-            with urllib.request.urlopen(r, timeout=300) as h: d = json.load(h)
+            with urllib.request.urlopen(r, timeout=90) as h: d = json.load(h)
             return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"]), d.get("usageMetadata", {})
         except urllib.error.HTTPError as e:
             m = e.read().decode(errors="replace"); print(model, e.code, " ".join(m[:300].split()), file=sys.stderr)
-            if e.code in (500, 503) or (e.code == 429 and "PerDay" not in m and "limit: 0" not in m): time.sleep(25*(a+1)); continue
+            if e.code in (500, 503) or (e.code == 429 and "PerDay" not in m and "limit: 0" not in m): time.sleep(8*(a+1)); continue
             return None, {}
     return None, {}
 def main():
@@ -61,5 +61,5 @@ def run(model):
                     d = json.loads(re.search(r"\{.*\}", raw, re.S).group(0)); r.update(d)
                     if mode != "free": r["letter"] = "\n\n".join([d["greeting"], LIB["episodes"][d["episode"]]["text"], LIB["outlooks"][d["outlook"]]["text"], d["advice"]])
                 except Exception as e: r["error"] = repr(e); r["raw"] = (raw or "")[:500]
-                print("RESULT "+json.dumps(r, ensure_ascii=False), flush=True); time.sleep(5)
+                print("RESULT "+json.dumps(r, ensure_ascii=False), flush=True); time.sleep(2)
 main()

@@ -6,7 +6,7 @@ on:
     paths: [trials/live/config.json]
 permissions:
   contents: read
-concurrency: { group: live_trial, cancel-in-progress: false }
+concurrency: { group: "live_trial-${{ github.sha }}", cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
