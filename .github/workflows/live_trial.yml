@@ -1,0 +1,21 @@
+name: live_trial
+# その場で手紙を書かせる試し書き。Gemini 無料枠、読み取り専用、結果はジョブのログだけに出す。
+on:
+  push:
+    branches: [claude/project-thread-ug9pgd]
+    paths: [trials/live/config.json]
+permissions:
+  contents: read
+concurrency: { group: live_trial, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          curl -s -H "x-goog-api-key: $GEMINI_API_KEY" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" | grep '"name"' | tr -d '\n '
+          echo
+          python3 scripts/live_trial.py
