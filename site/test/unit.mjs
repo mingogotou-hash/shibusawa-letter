@@ -1,5 +1,6 @@
 import assert from "node:assert/strict"; import test from "node:test";
 import { makeLetter, cleanInput, mechanicalProblems, REVIEWERS } from "../src/letter.js"; import { guessIndustry } from "../public/industry.js";
+import { readFileSync } from "node:fs"; const cases = JSON.parse(readFileSync(new URL("./reviewer_cases.json", import.meta.url)));
 const good = { episode: "E07", outlook: "O11", greeting: "年の瀬を迎え、浜松の町も慌ただしい頃と思います。日々のお仕事に、まず敬意を表します。", advice: "働き手が減れば、一社では現場が回りません。" + "施工の手順を同業にも開いてください。".repeat(9) };
 const input = { company: "株式会社北斗建設", address: "静岡県浜松市", date: "2027年1月1日" };
 const stub = (w, r) => async (m) => JSON.stringify(REVIEWERS.includes(m) ? r() : w());
@@ -10,3 +11,4 @@ test("点検で落ち続けたら出さない", async () => { const r = await ma
 test("点検係が動かなければ出さない", async () => { const r = await makeLetter(input, async (m) => { if (REVIEWERS.includes(m)) throw new Error("503"); return JSON.stringify(good); }); assert.deepEqual(r, { error: "busy" }); });
 test("書き手がすべて上限なら busy", async () => { const r = await makeLetter(input, async () => { throw new Error("429"); }); assert.deepEqual(r, { error: "busy" }); });
 test("仕事がわからない会社に合併の話を使わない", () => { const q = { ...input, company: "株式会社アオバ", industry: "" }; assert.ok(mechanicalProblems(q, { ...good, episode: "E08", outlook: "O05" }).length); assert.ok(mechanicalProblems(q, { ...good, outlook: "O05", advice: good.advice + "看板を下ろしてください。" }).length); assert.equal(mechanicalProblems(q, { ...good, outlook: "O05" }).length, 0); });
+test("助言で昔の体験を語ったら落とす", () => { for (const id of ["ng_entrusted", "ng_invent"]) { const c = cases.find((x) => x.id === id); assert.ok(mechanicalProblems(c.req, c.draft).some((p) => /体験|人や会社/.test(p)), id); } for (const c of cases.filter((x) => x.expect === "ok")) assert.deepEqual(mechanicalProblems(c.req, c.draft).filter((p) => /体験|人や会社/.test(p)), [], c.id); });

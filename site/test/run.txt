@@ -1,1 +1,1 @@
-reviewer
+reviewer generate
