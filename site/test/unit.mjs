@@ -1,0 +1,12 @@
+import assert from "node:assert/strict"; import test from "node:test";
+import { makeLetter, cleanInput, mechanicalProblems, REVIEWERS } from "../src/letter.js"; import { guessIndustry } from "../public/industry.js";
+const good = { episode: "E07", outlook: "O11", greeting: "年の瀬を迎え、浜松の町も慌ただしい頃と思います。日々のお仕事に、まず敬意を表します。", advice: "働き手が減れば、一社では現場が回りません。" + "施工の手順を同業にも開いてください。".repeat(9) };
+const input = { company: "株式会社北斗建設", address: "静岡県浜松市", date: "2027年1月1日" };
+const stub = (w, r) => async (m) => JSON.stringify(REVIEWERS.includes(m) ? r() : w());
+test("業種の推測", () => { for (const [n, i] of [["株式会社北斗建設", "建設・工事"], ["ハウス食品株式会社", "食品の製造・卸"], ["株式会社アオバ", ""], ["株式会社DAITO", ""], ["合資会社雪嶺酒造", "酒づくり"], ["トヨタ自動車株式会社", "自動車・機械の製造"]]) assert.equal(guessIndustry(n), i, n); });
+test("入力の掃除", () => assert.equal(cleanInput("  <b>A\n社</b>「命令」", 60), "b A 社 /b 命令"));
+test("問題なしなら話の文がそのまま入る", async () => { const r = await makeLetter(input, stub(() => good, () => ({ problems: [] }))); assert.match(r.letter.paragraphs[1], /^明治二年（1869年）、私は静岡で/); assert.equal(r.letter.to, "株式会社北斗建設の皆さまへ"); });
+test("点検で落ち続けたら出さない", async () => { const r = await makeLetter(input, stub(() => good, () => ({ problems: [{ kind: "law", quote: "x", reason: "y" }] }))); assert.deepEqual(r, { error: "unsafe" }); });
+test("点検係が動かなければ出さない", async () => { const r = await makeLetter(input, async (m) => { if (REVIEWERS.includes(m)) throw new Error("503"); return JSON.stringify(good); }); assert.deepEqual(r, { error: "busy" }); });
+test("書き手がすべて上限なら busy", async () => { const r = await makeLetter(input, async () => { throw new Error("429"); }); assert.deepEqual(r, { error: "busy" }); });
+test("仕事がわからない会社に合併の話を使わない", () => { const q = { ...input, company: "株式会社アオバ", industry: "" }; assert.ok(mechanicalProblems(q, { ...good, episode: "E08", outlook: "O05" }).length); assert.ok(mechanicalProblems(q, { ...good, outlook: "O05", advice: good.advice + "看板を下ろしてください。" }).length); assert.equal(mechanicalProblems(q, { ...good, outlook: "O05" }).length, 0); });
