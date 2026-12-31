@@ -36,19 +36,21 @@ def gen(model, system, user):
     for a in range(3):
         try:
             r = urllib.request.Request(f"{BASE}/{model}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": KEY})
-            with urllib.request.urlopen(r, timeout=90) as h: d = json.load(h)
+            with urllib.request.urlopen(r, timeout=60) as h: d = json.load(h)
             return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"]), d.get("usageMetadata", {})
         except urllib.error.HTTPError as e:
             m = e.read().decode(errors="replace"); print(model, e.code, " ".join(m[:300].split()), file=sys.stderr)
             if e.code in (500, 503) or (e.code == 429 and "PerDay" not in m and "limit: 0" not in m): time.sleep(8*(a+1)); continue
             return None, {}
+        except Exception as e:
+            print(model, repr(e), file=sys.stderr); return None, {}
     return None, {}
 def main():
-    with cf.ThreadPoolExecutor(8) as ex: list(ex.map(run, C["models"]))
-def run(model):
+    with cf.ThreadPoolExecutor(12) as ex: list(ex.map(run, [(m, c) for m in C["models"] for c in C["companies"] if c["id"] in C["ids"]]))
+def run(mc):
+    model, c = mc
     if True:
-        for c in C["companies"]:
-            if c["id"] not in C["ids"]: continue
+        if True:
             for mode in C["models"][model]:
                 t = time.time()
                 raw, u = gen(model, COMMON+MAT+(FREE if mode == "free" else SLOT), f"会社名: {c['name']}\n本社所在地: {c['address']}\n手紙の日付: {c['date']}")

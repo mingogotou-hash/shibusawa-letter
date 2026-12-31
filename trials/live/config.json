@@ -1,12 +1,12 @@
 {
  "models": {
-  "gemma-4-31b-it": [
-   "slot"
-  ],
-  "gemini-4-hydrogen": [
+  "gemini-3.8-flash": [
    "slot"
   ],
   "gemini-3.6-flash": [
+   "slot"
+  ],
+  "gemini-4-hydrogen": [
    "slot"
   ],
   "gemini-helium": [
@@ -16,8 +16,7 @@
  "ids": [
   "A1",
   "A2",
-  "A3",
-  "B2"
+  "A4"
  ],
  "companies": [
   {
