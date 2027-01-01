@@ -10,6 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
+      - name: 登録された名前だけを出す（値は出さない）
+        env:
+          S: ${{ toJSON(secrets) }}
+          V: ${{ toJSON(vars) }}
+        run: |
+          echo "RESULT secret names: $(jq -rc 'keys' <<<"$S")"
+          echo "RESULT variable names: $(jq -rc 'keys' <<<"$V")"
       - env:
           T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
