@@ -30,3 +30,4 @@ jobs:
           echo "::add-mask::$A"
           api "accounts/$A/workers/scripts" | say scripts
           api "accounts/$A/workers/subdomain" | jq -r '"RESULT subdomain success=\(.success) registered=\((.result.subdomain // "")!="")"'
+          api "accounts/$A/workers/scripts" | jq -r '"RESULT name_taken=\([.result[].id]|index("shibusawa-letter")!=null)"'
