@@ -17,7 +17,9 @@ showJob();
 
 const ERR = {
   input: "会社名と所在地を確かめて、もう一度押してください。",
-  busy: "いまは手紙を書けません。混み合っているか、今日書ける数に達しました。時間をおいて、もう一度押してください。",
+  busy: "混み合っていて、手紙を書けませんでした。時間をおいて、もう一度押してください。",
+  full: "今日書ける数に達しました。夕方5時を過ぎると、また書けます。",
+  gone: "手紙を預かる時間が過ぎました。もう一度押すと、新しく書きます。",
   unsafe: "お届けできる手紙が書けませんでした。もう一度押すと、書き直します。",
   slow: "続けて受け取れるのは1分に3通までです。1分ほど待って、もう一度押してください。",
   region: "お使いの地域では、このサイトの手紙を受け取れません。",
@@ -45,18 +47,44 @@ function show(l) {
   $("#letter").focus(); $("#letter").scrollIntoView({ block: "start" });
 }
 
+// 手紙はサーバーで書き続ける。画面は番号だけを覚えておき、戻ったときや開き直したときに受け取る。
+const KEY = "letter-id";
+const memo = { get: () => { try { return localStorage.getItem(KEY); } catch { return null; } },
+  set: (v) => { try { v ? localStorage.setItem(KEY, v) : localStorage.removeItem(KEY); } catch { /* 覚えられなくても、開いている間は受け取れる */ } } };
+let waiting = null, timer, asking = false, reopened = false;
+function finish() { waiting = null; clearTimeout(timer); button.disabled = false; }
+
+async function ask() {
+  const id = waiting;
+  if (!id || asking) return;
+  asking = true; clearTimeout(timer);
+  try {
+    const r = await fetch(`/api/letter/${id}`, { signal: AbortSignal.timeout(15000) });
+    const d = await r.json();
+    if (id !== waiting) return;
+    if (d.letter) { finish(); show(d.letter); }
+    else if (d.error) { finish(); memo.set(null); if (d.error === "gone" && reopened) say(""); else say(ERR[d.error] ?? ERR.busy, true); }
+  } catch { /* 通信が切れても手紙は書き続けている。次にまた聞く */ }
+  finally { asking = false; if (waiting) timer = setTimeout(ask, 4000); }
+}
+function wait(id) {
+  waiting = id; button.disabled = true;
+  say("手紙を書いています。2分ほど、混んでいると10分ほどかかります。ほかのアプリに移っても、この画面に戻れば受け取れます。");
+  ask();
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) ask(); });
+addEventListener("pageshow", ask);
+
 form.addEventListener("submit", async (ev) => {
   ev.preventDefault();
-  button.disabled = true;
-  say("手紙を書いています。1分ほど、混んでいると3分ほどかかります。");
-  const slow = setTimeout(() => say("まだ書いています。このままお待ちください。"), 45000);
+  button.disabled = true; say("手紙を頼んでいます。");
   try {
     const r = await fetch("/api/letter", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ company: $("#company").value, address: $("#address").value, industry: sel.value }) });
     const d = await r.json();
-    if (d.letter) show(d.letter); else say(ERR[d.error] ?? ERR.busy, true);
-  } catch { say("手紙を受け取れませんでした。通信を確かめて、もう一度押してください。", true); }
-  finally { clearTimeout(slow); button.disabled = false; }
+    if (d.id) { memo.set(d.id); reopened = false; wait(d.id); } else { button.disabled = false; say(ERR[d.error] ?? ERR.busy, true); }
+  } catch { button.disabled = false; say("手紙を頼めませんでした。通信を確かめて、もう一度押してください。", true); }
 });
+if (memo.get()) { reopened = true; wait(memo.get()); }
 $("#again").addEventListener("click", () => {
-  $("#letter").hidden = true; $("#after").hidden = true; form.hidden = false; form.reset(); touched = false; showJob(); $("#company").focus();
+  memo.set(null); say(""); $("#letter").hidden = true; $("#after").hidden = true; form.hidden = false; form.reset(); touched = false; showJob(); $("#company").focus();
 });

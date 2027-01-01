@@ -31,3 +31,12 @@ jobs:
           api "accounts/$A/workers/scripts" | say scripts
           api "accounts/$A/workers/subdomain" | jq -r '"RESULT subdomain success=\(.success) registered=\((.result.subdomain // "")!="")"'
           api "accounts/$A/workers/scripts" | jq -r '"RESULT name_taken=\([.result[].id]|index("shibusawa-letter")!=null)"'
+          S=$(date -u -d '3 hours ago' +%FT%TZ); N=$(date -u +%FT%TZ)
+          Q='query($a:String!,$s:Time!,$n:Time!){viewer{accounts(filter:{accountTag:$a}){workersInvocationsAdaptive(limit:100,filter:{scriptName:"shibusawa-letter",datetime_geq:$s,datetime_leq:$n}){dimensions{datetimeMinute status} sum{requests errors subrequests} quantiles{wallTimeP99}}}}}'
+          jq -n --arg q "$Q" --arg a "$A" --arg s "$S" --arg n "$N" '{query:$q,variables:{a:$a,s:$s,n:$n}}' | curl -s -m 20 -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- https://api.cloudflare.com/client/v4/graphql > /tmp/g.json
+          jq -r '.errors[]?|"RESULT gql error \(.message[0:150])"' /tmp/g.json
+          jq -r '.data.viewer.accounts[]?.workersInvocationsAdaptive[]?|"RESULT inv \(.dimensions.datetimeMinute) \(.dimensions.status) n=\(.sum.requests) sub=\(.sum.subrequests) wall=\(.quantiles.wallTimeP99)"' /tmp/g.json
+          jq -n --argjson f "$(date -d '3 hours ago' +%s)000" --argjson t "$(date +%s)000" '{queryId:"x",view:"events",limit:100,timeframe:{from:$f,to:$t},parameters:{datasets:["cloudflare-workers"]}}' | curl -s -m 20 -H "Authorization: Bearer $T" -H 'Content-Type: application/json' -d @- "https://api.cloudflare.com/client/v4/accounts/$A/workers/observability/telemetry/query" > /tmp/o.json
+          jq -r '"RESULT logs success=\(.success) errors=\([.errors[]?.message]|join(",")|.[0:150])"' /tmp/o.json
+          # 出すのは時刻・モデル名・失敗の種類・応答の状態だけ
+          jq -r '.result.events.events[]?|"RESULT log \(.timestamp/1000|todate) \(."$workers".outcome // "") \(."$workers".event.response.status // "") \(."$workers".wallTimeMs // "") \((."$metadata".message // "")|tostring|select(test("^(gemini|round)"))|.[0:110])"' /tmp/o.json

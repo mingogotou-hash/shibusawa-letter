@@ -86,24 +86,28 @@ export function compose(req, d) {
 }
 
 // call(model, {system,user}, opts) は文字列を返すか、例外を投げる。
-// 混雑（503）は数秒で空くことがあるので、期限まで順に回して待つ。上限（429）に当たったモデルは飛ばす。
+// 混雑（503）や1分の上限は待てば空くので、間をあけながら期限まで順に回す。1日の上限（429）に当たったモデルは飛ばす。
+// 返すのは { model, data } か、{ error: "full"（全モデルが1日の上限） | "busy" }。
 export async function firstWorking(models, prompt, call, opts) {
-  let left = [...models];
+  let left = [...models], full = true;
   for (let pass = 0; left.length; pass++) {
-    if (pass) await new Promise((r) => setTimeout(r, opts.wait ?? 6000));
+    if (pass) await new Promise((r) => setTimeout(r, Math.min((opts.wait ?? 6000) * pass, 30000, Math.max(0, opts.deadline - Date.now()))));
     for (const m of [...left]) {
       const remain = opts.deadline - Date.now();
-      if (remain < 5000) return null;
+      if (remain < 5000) return { error: "busy" };
       try { return { model: m, data: parseJson(await call(m, prompt, { ...opts, timeout: Math.min(opts.timeout, remain) })) }; }
-      catch (e) { opts.log?.(`${m}: ${e.message}`); if (/HTTP 4/.test(e.message)) left = left.filter((x) => x !== m); }
+      catch (e) {
+        opts.log?.(`${m}: ${e.message}`);
+        if (/HTTP 4/.test(e.message) && !/HTTP 429 minute/.test(e.message)) { left = left.filter((x) => x !== m); if (!/HTTP 429/.test(e.message)) full = false; }
+      }
     }
   }
-  return null;
+  return { error: full ? "full" : "busy" };
 }
 
 export async function review(req, d, call, log, deadline = Date.now() + 60000, wait) {
   const r = await firstWorking(REVIEWERS, reviewPrompt(req, d), call, { temperature: 0, timeout: 25000, log, deadline, wait });
-  if (!r || !Array.isArray(r.data.problems)) return null; // 点検できないときは出さない
+  if (!Array.isArray(r.data?.problems)) return null; // 点検できないときは出さない
   return r.data.problems;
 }
 
@@ -114,8 +118,8 @@ export async function makeLetter(input, call, log = () => {}, { writerList = WRI
   if (!req.company || !req.address) return { error: "input" };
   let writers = [...writerList], problems = [];
   for (let round = 0; round < 3 && writers.length; round++) {
-    const w = await firstWorking(writers, writerPrompt(req, problems), call, { temperature: 0.9, timeout: 60000, log, deadline: deadline - 20000, wait });
-    if (!w) return { error: "busy" };
+    const w = await firstWorking(writers, writerPrompt(req, problems), call, { temperature: 0.9, timeout: 90000, log, deadline: deadline - Math.min(60000, limit / 8), wait });
+    if (w.error) return { error: w.error };
     writers = [...writers.slice(writers.indexOf(w.model) + 1), w.model]; // 書き直しは次のモデルから
     problems = mechanicalProblems(req, w.data);
     if (!problems.length) {
