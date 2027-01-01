@@ -16,11 +16,17 @@ jobs:
         run: |
           echo "RESULT variable names: $(jq -rc 'keys' <<<"$V")"
       - env:
-          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.SHIBUSAWA }}
           A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          [ -n "$T" ] && echo "RESULT token set" || echo "RESULT token MISSING"
-          echo "$A" | grep -qE '^[0-9a-f]{32}$' && echo "RESULT account id format ok" || echo "RESULT account id format BAD"
-          for p in workers/scripts workers/subdomain; do
-            curl -s -m 20 -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/$p" | jq -r --arg p "$p" '"RESULT \($p) success=\(.success) errors=\([.errors[]?|"\(.code) \(.message)"]|join("; ")) " + (if $p=="workers/scripts" then "count=\(.result|length)" else "has_subdomain=\((.result.subdomain // "")!="")" end)'
-          done
+          api() { curl -s -m 20 -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/$1"; }
+          say() { jq -r --arg p "$1" '"RESULT \($p) success=\(.success) errors=\([.errors[]?.code]|join(",")) count=\(.result|if type=="array" then length else 1 end)"'; }
+          echo "RESULT token set=$([ -n "$T" ] && echo yes || echo no) looks_like_account_id=$(grep -qE '^[0-9a-f]{32}$' <<<"$T" && echo yes || echo no)"
+          echo "RESULT account id set=$([ -n "$A" ] && echo yes || echo no)"
+          api user/tokens/verify | say verify
+          api accounts | say accounts
+          [ -n "$A" ] || A=$(api accounts | jq -r 'if (.result|length)==1 then .result[0].id else "" end')
+          [ -n "$A" ] || { echo "RESULT no account id"; exit 0; }
+          echo "::add-mask::$A"
+          api "accounts/$A/workers/scripts" | say scripts
+          api "accounts/$A/workers/subdomain" | jq -r '"RESULT subdomain success=\(.success) registered=\((.result.subdomain // "")!="")"'
