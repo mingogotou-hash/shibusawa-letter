@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渋沢栄一からの手紙（AIによる創作）</title>
+<meta name="description" content="会社名と本社所在地を入れると、渋沢栄一の記録をもとにAIが書いた経営の手紙が届きます。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>渋沢栄一からの手紙</h1>
+    <p>会社名と本社の所在地を入れると、経営の助言を書いた手紙が届きます。渋沢栄一の著作と記録をもとにAIが書く創作で、本人の言葉ではありません。</p>
+  </header>
+
+  <form id="form">
+    <label for="company">会社名</label>
+    <input id="company" name="company" required maxlength="60" autocomplete="organization">
+    <label for="address">本社の所在地</label>
+    <input id="address" name="address" required maxlength="80" autocomplete="off" aria-describedby="address-hint">
+    <p class="hint" id="address-hint">市区町村まででかまいません。</p>
+    <div id="job" hidden>
+      <label for="industry">お仕事</label>
+      <select id="industry" name="industry"></select>
+      <p class="hint" id="job-hint"></p>
+    </div>
+    <button type="submit">手紙を受け取る</button>
+    <p class="note">入力した内容は、手紙を書くためにGoogleのAI（Gemini）へ送られます。Googleの製品の改善に使われ、人が読むこともあります。このサイトには保存しません。公にしていない情報は入れないでください。18歳以上の方が対象です。</p>
+  </form>
+
+  <p id="status" role="status" aria-live="polite"></p>
+
+  <article id="letter" hidden tabindex="-1">
+    <p class="to"></p>
+    <div class="body"></div>
+    <p class="sign">渋沢栄一<span>（AIによる創作）</span></p>
+  </article>
+
+  <section id="after" hidden>
+    <p>入力された会社を調べて書いたものではありません。その会社とも、渋沢栄一記念財団とも関係ありません。経営・投資・法律の判断の根拠にはしないでください。</p>
+    <details>
+      <summary>この手紙のもとになった記録と資料</summary>
+      <div id="sources"></div>
+    </details>
+    <button type="button" id="again">別の会社で受け取る</button>
+  </section>
+</main>
+<footer>
+  <p>体験談は『渋沢栄一伝記資料』と戦前の著作の原文に照らし、見通しは国や自治体、日本銀行の公表資料で確かめた文を使い、今の言葉に書き直しています。AIが書くのは、挨拶と助言です。</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

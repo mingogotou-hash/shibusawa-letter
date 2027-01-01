@@ -1,0 +1,19 @@
+name: site_trial
+# サイトの芯（点検係と、本番と同じ流れの生成）を Gemini 無料枠で試す。読み取り専用、結果はログだけ。
+on:
+  push:
+    branches: [claude/project-thread-ug9pgd]
+    paths: [site/test/run.txt]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: while read -r t a; do echo "== $t $a"; node "site/test/$t.mjs" $a; done < site/test/run.txt

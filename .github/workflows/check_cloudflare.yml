@@ -1,0 +1,33 @@
+name: check_cloudflare
+# 公開の前に、Cloudflare の Secret が使えるかを読み取りだけで確かめる。何も作らない。ID やトークンは出さない。
+on:
+  push:
+    branches: [claude/project-thread-ug9pgd]
+    paths: [.github/workflows/check_cloudflare.yml]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Secret ではなく Variable に入っていないか、名前だけを見る
+        env:
+          V: ${{ toJSON(vars) }}
+        run: |
+          echo "RESULT variable names: $(jq -rc 'keys' <<<"$V")"
+      - env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.SHIBUSAWA }}
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          api() { curl -s -m 20 -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/$1"; }
+          say() { jq -r --arg p "$1" '"RESULT \($p) success=\(.success) errors=\([.errors[]?.code]|join(",")) count=\(.result|if type=="array" then length else 1 end)"'; }
+          echo "RESULT token set=$([ -n "$T" ] && echo yes || echo no) looks_like_account_id=$(grep -qE '^[0-9a-f]{32}$' <<<"$T" && echo yes || echo no)"
+          echo "RESULT account id set=$([ -n "$A" ] && echo yes || echo no)"
+          api user/tokens/verify | say verify
+          api accounts | say accounts
+          [ -n "$A" ] || A=$(api accounts | jq -r 'if (.result|length)==1 then .result[0].id else "" end')
+          [ -n "$A" ] || { echo "RESULT no account id"; exit 0; }
+          echo "::add-mask::$A"
+          api "accounts/$A/workers/scripts" | say scripts
+          api "accounts/$A/workers/subdomain" | jq -r '"RESULT subdomain success=\(.success) registered=\((.result.subdomain // "")!="")"'
+          api "accounts/$A/workers/scripts" | jq -r '"RESULT name_taken=\([.result[].id]|index("shibusawa-letter")!=null)"'
