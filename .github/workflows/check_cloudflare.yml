@@ -1,0 +1,21 @@
+name: check_cloudflare
+# 公開の前に、Cloudflare の Secret が使えるかを読み取りだけで確かめる。何も作らない。ID やトークンは出さない。
+on:
+  push:
+    branches: [claude/project-thread-ug9pgd]
+    paths: [.github/workflows/check_cloudflare.yml]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [ -n "$T" ] && echo "RESULT token set" || echo "RESULT token MISSING"
+          echo "$A" | grep -qE '^[0-9a-f]{32}$' && echo "RESULT account id format ok" || echo "RESULT account id format BAD"
+          for p in workers/scripts workers/subdomain; do
+            curl -s -m 20 -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/$p" | jq -r --arg p "$p" '"RESULT \($p) success=\(.success) errors=\([.errors[]?|"\(.code) \(.message)"]|join("; ")) " + (if $p=="workers/scripts" then "count=\(.result|length)" else "has_subdomain=\((.result.subdomain // "")!="")" end)'
+          done
